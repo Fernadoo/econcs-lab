@@ -1,0 +1,15 @@
+**/.lake/
+**/__pycache__/
+*.pyc
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+.DS_Store
+/efx_4agents_10goods/paper/*
+!/efx_4agents_10goods/paper/main.pdf
