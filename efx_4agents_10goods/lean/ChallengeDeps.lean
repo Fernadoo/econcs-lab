@@ -1,17 +1,17 @@
 import EconCSLib.OpenProblem.EFXExistence
 
 /-!
-# EconCS 题集：EFX 存在性的阶段性目标（可信，题面的一部分）
+# EconCS problem set — Special cases of EFX existence
 
-与 `EFXExistenceStatement`（EconCSLib，四个及以上 agent）同一套定义：`AdditiveInstance`、`feasible`（完整分配：
-两两不交、并起来恰好是 `allGoods`）、`IsEFX`。
+These trusted statements use the definitions from EconCSLib’s `EFXExistenceStatement` for four or more agents.
+For an `AdditiveInstance`, `feasible` means the bundles partition `allGoods`, and `IsEFX` means envy-freeness up to any good.
 -/
 
 namespace SocialChoice
 namespace FairDivision
 namespace Indivisible
 
-/-- 恰好四个 agent、物品任意多：每个可加非负估值的实例都有完整的 EFX 分配。 -/
+/-- Complete EFX for exactly four agents, any number of goods and nonnegative additive valuations. -/
 def EFXFourAgentsStatement : Prop :=
   ∀ (N G : Type*) [Fintype N] [Fintype G] [DecidableEq G],
     Fintype.card N = 4 →
@@ -19,7 +19,7 @@ def EFXFourAgentsStatement : Prop :=
         (∀ i g, 0 ≤ I.weight i g) →
           ∃ A : Allocation N G, I.feasible A ∧ I.IsEFX A
 
-/-- 四个 agent、至多十件物品（`allGoods` 至多十个元素）：每个可加非负估值的实例都有完整的 EFX 分配。 -/
+/-- Complete EFX for four agents with nonnegative additive valuations when `allGoods` has at most ten elements. -/
 def EFXFourAgentsTenGoodsStatement : Prop :=
   ∀ (N G : Type*) [Fintype N] [Fintype G] [DecidableEq G],
     Fintype.card N = 4 →
@@ -28,8 +28,8 @@ def EFXFourAgentsTenGoodsStatement : Prop :=
           (∀ i g, 0 ≤ I.weight i g) →
             ∃ A : Allocation N G, I.feasible A ∧ I.IsEFX A
 
-/-- 至多四种估值（agent 任意多，但至少一个）：存在 `τ : N → Fin 4`，同一种的 agent 估值完全相同。每个这样的可加
-非负估值的实例都有完整的 EFX 分配。（没有 agent 时，有物品就根本没有完整分配，所以要 `0 < Fintype.card N`。） -/
+/-- Complete EFX for nonnegative additive valuations of at most four types. Agents of the same type under `τ : N → Fin 4` have identical valuations.
+We require `0 < Fintype.card N` because a nonempty set of goods cannot be allocated completely without agents. -/
 def EFXFourTypesStatement : Prop :=
   ∀ (N G : Type*) [Fintype N] [Fintype G] [DecidableEq G],
     0 < Fintype.card N →
