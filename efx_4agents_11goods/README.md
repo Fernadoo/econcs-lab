@@ -8,7 +8,7 @@ $$v_i(X_i) \ge v_i(X_j \setminus \{x\}).$$
 
 The deletion test applies even if the observer values the removed good at zero. Empty bundles and ties are allowed. There is no normalization requirement.
 
-The [manuscript](../papers/efx4x11/main.pdf) by Fengming Zhu explains the proof and works through an arithmetic certificate. The Lean project includes the ten-good base and all five branches of the eleven-good step. It can be built independently of the [ten-good directory](../efx_4agents_10goods/).
+The [manuscript](../papers/efx4x11/main.pdf) by Fengming Zhu derives a counterexample-guided algorithm for covering regions of valuations and explains how Lean checks the resulting certificates. The Lean project includes the ten-good base and all five branches of the eleven-good step. It can be built independently of the [ten-good directory](../efx_4agents_10goods/).
 
 ## Reading the proof
 
@@ -26,7 +26,11 @@ Start with [the specification](lean/ChallengeDeps.lean#L42), the [EFX definition
 | 4, 3, 2, 1 | [finish4321](lean/Submission/Eleven/Assembly/Finish4321.lean) | [Remaining cycle](lean/Submission/Eleven/Assembly/OnlyCycle.lean) |
 | 3, 3, 3, 1 | [finish3331](lean/Submission/Eleven/Assembly/Finish3331.lean) | [Middle configuration](lean/Submission/Eleven/Assembly/Middle.lean) |
 
-For the worked example in Section 5, follow [the valuation bounds](lean/Submission/Eleven/Cert/Rates.lean), [the comparisons](lean/Submission/Eleven/Cert/Atoms.lean), [proposal 1](lean/Submission/Eleven/Cert/Candidates.lean), [the arithmetic implications](lean/Submission/Eleven/Cert/BansD.lean) and [the proof of coverage](lean/Submission/Eleven/Cert/Resolution.lean).
+Section 5 studies a direct three-cycle in the 4222 branch. Its 23 proposals use two verification rules. One tests completion and 22 test priority improvement. Three of the latter also assign all eleven goods. The other 19 leave goods unassigned.
+
+Run `python3 check_cover.py` here to recompute the certificate counts and verify the [integer witnesses](cover_witnesses.txt) using only the Python standard library. Each witness satisfies the 44 strict bundle comparisons and positivity, passes one proposal's tests strictly and fails every other proposal. This proves irredundancy for the stated tests and region. A smaller cover using different proposals might exist. The Lean existence proof is independent of this additional check.
+
+For the worked example, follow [the valuation bounds](lean/Submission/Eleven/Cert/Rates.lean), [the comparisons](lean/Submission/Eleven/Cert/Atoms.lean), [proposal 1](lean/Submission/Eleven/Cert/Candidates.lean), [the arithmetic implications](lean/Submission/Eleven/Cert/BansD.lean) and [the proof of coverage](lean/Submission/Eleven/Cert/Resolution.lean).
 
 ## Replay the proof
 
