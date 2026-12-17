@@ -11,5 +11,5 @@
 *.synctex.gz
 *.toc
 .DS_Store
-/efx_4agents_10goods/paper/*
-!/efx_4agents_10goods/paper/main.pdf
+/papers/*/*
+!/papers/*/main.pdf

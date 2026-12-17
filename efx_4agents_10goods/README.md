@@ -1,6 +1,6 @@
 # Complete EFX for four agents and ten goods
 
-[Paper (PDF)](paper/main.pdf) · [Theorem statement](lean/ChallengeDeps.lean#L23) · [Lean proof](lean/Submission.lean) · [Replay instructions](#replay-the-proof)
+[Paper (PDF)](../papers/efx4x10/main.pdf) · [Theorem statement](lean/ChallengeDeps.lean#L23) · [Lean proof](lean/Submission.lean) · [Replay instructions](#replay-the-proof)
 
 **Theorem.** Four agents with nonnegative additive real valuations can divide any set of at most ten indivisible goods completely and envy-freely up to any good (EFX). Each good is assigned exactly once. For every pair of distinct agents $i,j$ and **every** good $g$ in $X_j$, the allocation satisfies
 
@@ -42,7 +42,7 @@ The two counts refer to different levels of the proofs. Eight branches can still
 
 ## Replay the proof
 
-Use Git, [elan](https://github.com/leanprover/elan), Python 3.9 or later and a 64-bit machine with ample memory and disk space. The Python scripts use only the standard library. Network access is needed to obtain the toolchain, dependencies and Mathlib cache on a fresh machine. The private repository requires read access.
+Use Git, [elan](https://github.com/leanprover/elan), Python 3.9 or later and a 64-bit machine with ample memory and disk space. The Python scripts use only the standard library. Network access is needed to obtain the toolchain, dependencies and Mathlib cache on a fresh machine.
 
 ```sh
 git clone https://github.com/Fernadoo/econcs-lab.git
@@ -71,17 +71,17 @@ The check verifies the type of the exported theorem and reports its transitive a
 1. Read [the specification](lean/ChallengeDeps.lean#L23), the [all-goods EFX predicate](lean/EconCSLib/SocialChoice/FairDivision/Indivisible/Fairness.lean#L85) and the [public wrapper](lean/Solution.lean).
 2. Follow [Glue](lean/Submission/A9/Glue.lean) for generic perturbation and [Core](lean/Submission/A9/Core.lean) for the ten-good contradiction.
 3. Read [Terminal](lean/Submission/A9/Terminal.lean) for the graph and counting bounds, then [Funded](lean/Submission/A9/Funded.lean) for completion by reassignment.
-4. Inspect [Case3321s2](lean/Submission/A9/Case3321s2.lean) and the [worked search pattern](lean/Submission/A9/Case3321s2_b_a_c_b.lean) alongside Section 5 of the paper. [Appendix C](paper/main.pdf#page=14) maps the case names to the formal development.
+4. Inspect [Case3321s2](lean/Submission/A9/Case3321s2.lean) and the [worked search pattern](lean/Submission/A9/Case3321s2_b_a_c_b.lean) alongside Section 5 of the paper. [Appendix C](../papers/efx4x10/main.pdf#page=14) maps the case names to the formal development.
 
 Run `python3 audit.py` from this directory to recount the 2,155,898 lines of reachable submission sources and the allocation statistics in the paper. This counts generated and ported proof code. It excludes Mathlib, statement infrastructure and unused drafts. The repository supports replay of the finished proof. Regenerating the original agent sessions and their search trees is outside this package.
 
 ## Paper
 
-The [paper](paper/main.pdf) is an anonymous EC-format draft. Appendix C maps the proof to the Lean modules in this directory. The historical archive digest there identifies the original verification snapshot. Use the checked-in Lean sources for replay.
+The [paper](../papers/efx4x10/main.pdf) is an anonymous EC-format draft. Appendix C maps the proof to the Lean modules in this directory. The historical archive digest there identifies the original verification snapshot. Use the checked-in Lean sources for replay.
 
 ## Source provenance
 
 - The formal definitions use a subset of [EconCSLib at 7cf3a05](https://github.com/gametheoryinlean/EconCSLib/tree/7cf3a05abbad108bdda61e018444aa58995e47cc) ported to the pinned Lean environment. The [Apache 2.0 license](lean/EconCSLib/LICENSE) accompanies that code.
 - The nine-good proof port retains attribution in its [source header](lean/Submission/FC/FundedCut.lean). It removes trailing diagnostic commands. Historical paths in comments refer to the research workspace and are unnecessary for the build.
 - The manuscript describes the use of Claude Opus 5.5 and GPT-6.3 Astra for proof planning, search and formalization. The proof is checked from the supplied Lean sources.
-- This repository is private. Third-party sources retain their respective terms. Check redistribution rights for the nine-good port before any public release.
+- Third-party sources retain their respective terms. See the source attributions above before redistributing the nine-good port.

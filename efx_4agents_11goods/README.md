@@ -1,6 +1,6 @@
 # Complete EFX for four agents and eleven goods
 
-[Paper (PDF)](paper/main.pdf) · [Statement](lean/ChallengeDeps.lean#L42) · [Proof](lean/Submission/Eleven/Assembly/Eleven.lean#L11) · [Replay](#replay-the-proof)
+[Paper (PDF)](../papers/efx4x11/main.pdf) · [Statement](lean/ChallengeDeps.lean#L42) · [Proof](lean/Submission/Eleven/Assembly/Eleven.lean#L11) · [Replay](#replay-the-proof)
 
 **Theorem.** For four agents with nonnegative additive real valuations, every set of at most eleven indivisible goods has a complete EFX allocation. The bundles partition the goods, and for each pair of distinct agents $i,j$ and each $x\in X_j$,
 
@@ -8,7 +8,7 @@ $$v_i(X_i) \ge v_i(X_j \setminus \{x\}).$$
 
 The deletion test applies even if the observer values the removed good at zero. Empty bundles and ties are allowed. There is no normalization requirement.
 
-The [manuscript](paper/main.pdf) by Fengming Zhu explains the proof and works through an arithmetic certificate. The Lean project includes the ten-good base and all five branches of the eleven-good step. It can be built independently of the [ten-good directory](../efx_4agents_10goods/).
+The [manuscript](../papers/efx4x11/main.pdf) by Fengming Zhu explains the proof and works through an arithmetic certificate. The Lean project includes the ten-good base and all five branches of the eleven-good step. It can be built independently of the [ten-good directory](../efx_4agents_10goods/).
 
 ## Reading the proof
 
