@@ -1,0 +1,42 @@
+import Submission.Eleven.Deals.Menu
+
+open Submission.Eleven.Deals
+
+namespace Submission.Eleven.Proxyhead
+
+structure Prices (q : Rates) : Prop where
+  nonneg : ∀ row index, 0 ≤ q row index
+  capA : ∀ index, q 0 index ≤ q 0 0 + (q 0 1 + (q 0 2 + (q 0 3)))
+  capB : ∀ index, q 1 index ≤ q 1 4 + (q 1 5)
+  capC : ∀ index, q 2 index ≤ q 2 6 + (q 2 7)
+  capD : ∀ index, q 3 index ≤ q 3 8 + (q 3 9)
+  A_second : q 0 4 + (q 0 5) ≤ q 0 0 + (q 0 1 + (q 0 2 + (q 0 3)))
+  B_first : q 1 0 + (q 1 1 + (q 1 2 + (q 1 3))) ≤ q 1 4 + (q 1 5)
+  B_tail : q 1 10 ≤ q 1 5
+  C_first : q 2 0 + (q 2 1 + (q 2 2 + (q 2 3))) ≤ q 2 6 + (q 2 7)
+  C_tail : q 2 10 ≤ q 2 7
+  D_first : q 3 0 + (q 3 1 + (q 3 2 + (q 3 3))) ≤ q 3 8 + (q 3 9)
+  D_one : q 3 10 ≤ q 3 8
+  D_two : q 3 10 ≤ q 3 9
+  A_refuse : q 0 10 + (q 0 0) ≤ q 0 0 + (q 0 1 + (q 0 2 + (q 0 3)))
+  B_refuse : q 1 10 + (q 1 1) ≤ q 1 4 + (q 1 5)
+  D_refuse : q 3 10 + (q 3 4) ≤ q 3 8 + (q 3 9)
+  B_upper : q 1 9 ≤ q 1 4
+  D_rest : q 3 0 + (q 3 5) ≤ q 3 8 + (q 3 9)
+  C_last : q 2 8 + (q 2 9) ≤ q 2 6 + (q 2 7)
+  A_bid : q 0 0 + (q 0 1 + (q 0 2 + (q 0 3))) ≤ q 0 4 + (q 0 10)
+  D_bid : q 3 8 + (q 3 9) ≤ q 3 0 + (q 3 10)
+  B_rise : q 1 4 + (q 1 5) ≤ q 1 8 + (q 1 9)
+  A_high : q 0 8 + (q 0 9) ≤ q 0 6
+  A_mix : q 0 4 + (q 0 1) ≤ q 0 6
+  A_best : q 0 7 ≤ q 0 6
+  C_v : q 2 1 ≤ q 2 6
+  C_x : q 2 2 ≤ q 2 6
+  C_w : q 2 3 ≤ q 2 6
+  C_d : q 2 8 ≤ q 2 6
+  C_e : q 2 9 ≤ q 2 6
+  A_stock : q 0 1 + (q 0 2 + (q 0 3 + (q 0 5))) ≤ q 0 6
+  A_order : q 0 2 ≤ q 0 1
+  A_sort : q 0 3 ≤ q 0 2
+
+end Submission.Eleven.Proxyhead

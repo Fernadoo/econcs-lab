@@ -1,0 +1,9497 @@
+import Submission.Eleven.Thinb34231kb.Rates
+import Submission.Eleven.Deals.Menu
+
+open EFXSeed.Mahara.SG.Mahara Submission.FinishFunded Submission.Eleven.Deals
+
+namespace Submission.Eleven.Thinb34231kb
+
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 4096
+
+theorem cost_a (q : Rates) (row : Fin 4) :
+    val q row {0} = q row 0 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_ab (q : Rates) (row : Fin 4) :
+    val q row {0, 1} = q row 0 + (q row 1) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abc (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 2} = q row 0 + (q row 1 + (q row 2)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abce (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 2, 4} = q row 0 + (q row 1 + (q row 2 + (q row 4))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abcf (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 2, 5} = q row 0 + (q row 1 + (q row 2 + (q row 5))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abch (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 2, 6} = q row 0 + (q row 1 + (q row 2 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abe (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 4} = q row 0 + (q row 1 + (q row 4)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abf (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 5} = q row 0 + (q row 1 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abg (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 10} = q row 0 + (q row 1 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_abh (q : Rates) (row : Fin 4) :
+    val q row {0, 1, 6} = q row 0 + (q row 1 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ac (q : Rates) (row : Fin 4) :
+    val q row {0, 2} = q row 0 + (q row 2) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ace (q : Rates) (row : Fin 4) :
+    val q row {0, 2, 4} = q row 0 + (q row 2 + (q row 4)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_aceh (q : Rates) (row : Fin 4) :
+    val q row {0, 2, 4, 6} = q row 0 + (q row 2 + (q row 4 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_acf (q : Rates) (row : Fin 4) :
+    val q row {0, 2, 5} = q row 0 + (q row 2 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_acfh (q : Rates) (row : Fin 4) :
+    val q row {0, 2, 5, 6} = q row 0 + (q row 2 + (q row 5 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_acg (q : Rates) (row : Fin 4) :
+    val q row {0, 2, 10} = q row 0 + (q row 2 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ach (q : Rates) (row : Fin 4) :
+    val q row {0, 2, 6} = q row 0 + (q row 2 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ad (q : Rates) (row : Fin 4) :
+    val q row {0, 3} = q row 0 + (q row 3) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ae (q : Rates) (row : Fin 4) :
+    val q row {0, 4} = q row 0 + (q row 4) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_aeg (q : Rates) (row : Fin 4) :
+    val q row {0, 4, 10} = q row 0 + (q row 4 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_aeh (q : Rates) (row : Fin 4) :
+    val q row {0, 4, 6} = q row 0 + (q row 4 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_af (q : Rates) (row : Fin 4) :
+    val q row {0, 5} = q row 0 + (q row 5) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_afg (q : Rates) (row : Fin 4) :
+    val q row {0, 5, 10} = q row 0 + (q row 5 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_afh (q : Rates) (row : Fin 4) :
+    val q row {0, 5, 6} = q row 0 + (q row 5 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ag (q : Rates) (row : Fin 4) :
+    val q row {0, 10} = q row 0 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ah (q : Rates) (row : Fin 4) :
+    val q row {0, 6} = q row 0 + (q row 6) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ahg (q : Rates) (row : Fin 4) :
+    val q row {0, 6, 10} = q row 0 + (q row 6 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ai (q : Rates) (row : Fin 4) :
+    val q row {0, 7} = q row 0 + (q row 7) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_aj (q : Rates) (row : Fin 4) :
+    val q row {0, 8} = q row 0 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_b (q : Rates) (row : Fin 4) :
+    val q row {1} = q row 1 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_bc (q : Rates) (row : Fin 4) :
+    val q row {1, 2} = q row 1 + (q row 2) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcd (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3} = q row 1 + (q row 2 + (q row 3)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcde (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3, 4} = q row 1 + (q row 2 + (q row 3 + (q row 4))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcdef (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3, 4, 5} = q row 1 + (q row 2 + (q row 3 + (q row 4 + (q row 5)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcdeh (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3, 4, 6} = q row 1 + (q row 2 + (q row 3 + (q row 4 + (q row 6)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcdf (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3, 5} = q row 1 + (q row 2 + (q row 3 + (q row 5))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcdfh (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3, 5, 6} = q row 1 + (q row 2 + (q row 3 + (q row 5 + (q row 6)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcdg (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3, 10} = q row 1 + (q row 2 + (q row 3 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcdh (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 3, 6} = q row 1 + (q row 2 + (q row 3 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bce (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 4} = q row 1 + (q row 2 + (q row 4)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcef (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 4, 5} = q row 1 + (q row 2 + (q row 4 + (q row 5))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcefh (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 4, 5, 6} = q row 1 + (q row 2 + (q row 4 + (q row 5 + (q row 6)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bceh (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 4, 6} = q row 1 + (q row 2 + (q row 4 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcei (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 4, 7} = q row 1 + (q row 2 + (q row 4 + (q row 7))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcf (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 5} = q row 1 + (q row 2 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcfh (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 5, 6} = q row 1 + (q row 2 + (q row 5 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcfhi (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 5, 6, 7} = q row 1 + (q row 2 + (q row 5 + (q row 6 + (q row 7)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcfi (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 5, 7} = q row 1 + (q row 2 + (q row 5 + (q row 7))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcg (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 10} = q row 1 + (q row 2 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bch (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 6} = q row 1 + (q row 2 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bchi (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 6, 7} = q row 1 + (q row 2 + (q row 6 + (q row 7))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bchj (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 6, 8} = q row 1 + (q row 2 + (q row 6 + (q row 8))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bci (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 7} = q row 1 + (q row 2 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcig (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 7, 10} = q row 1 + (q row 2 + (q row 7 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcj (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 8} = q row 1 + (q row 2 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bcjg (q : Rates) (row : Fin 4) :
+    val q row {1, 2, 8, 10} = q row 1 + (q row 2 + (q row 8 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bd (q : Rates) (row : Fin 4) :
+    val q row {1, 3} = q row 1 + (q row 3) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bde (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 4} = q row 1 + (q row 3 + (q row 4)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdef (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 4, 5} = q row 1 + (q row 3 + (q row 4 + (q row 5))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdefh (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 4, 5, 6} = q row 1 + (q row 3 + (q row 4 + (q row 5 + (q row 6)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdeg (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 4, 10} = q row 1 + (q row 3 + (q row 4 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdeh (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 4, 6} = q row 1 + (q row 3 + (q row 4 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdf (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 5} = q row 1 + (q row 3 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdfg (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 5, 10} = q row 1 + (q row 3 + (q row 5 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdfh (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 5, 6} = q row 1 + (q row 3 + (q row 5 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdg (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 10} = q row 1 + (q row 3 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdh (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 6} = q row 1 + (q row 3 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdi (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 7} = q row 1 + (q row 3 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bdj (q : Rates) (row : Fin 4) :
+    val q row {1, 3, 8} = q row 1 + (q row 3 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_be (q : Rates) (row : Fin 4) :
+    val q row {1, 4} = q row 1 + (q row 4) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bef (q : Rates) (row : Fin 4) :
+    val q row {1, 4, 5} = q row 1 + (q row 4 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_befg (q : Rates) (row : Fin 4) :
+    val q row {1, 4, 5, 10} = q row 1 + (q row 4 + (q row 5 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_befh (q : Rates) (row : Fin 4) :
+    val q row {1, 4, 5, 6} = q row 1 + (q row 4 + (q row 5 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_beg (q : Rates) (row : Fin 4) :
+    val q row {1, 4, 10} = q row 1 + (q row 4 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_beh (q : Rates) (row : Fin 4) :
+    val q row {1, 4, 6} = q row 1 + (q row 4 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bei (q : Rates) (row : Fin 4) :
+    val q row {1, 4, 7} = q row 1 + (q row 4 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bf (q : Rates) (row : Fin 4) :
+    val q row {1, 5} = q row 1 + (q row 5) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bfg (q : Rates) (row : Fin 4) :
+    val q row {1, 5, 10} = q row 1 + (q row 5 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bfh (q : Rates) (row : Fin 4) :
+    val q row {1, 5, 6} = q row 1 + (q row 5 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bfhi (q : Rates) (row : Fin 4) :
+    val q row {1, 5, 6, 7} = q row 1 + (q row 5 + (q row 6 + (q row 7))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bg (q : Rates) (row : Fin 4) :
+    val q row {1, 10} = q row 1 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bh (q : Rates) (row : Fin 4) :
+    val q row {1, 6} = q row 1 + (q row 6) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bhi (q : Rates) (row : Fin 4) :
+    val q row {1, 6, 7} = q row 1 + (q row 6 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bhj (q : Rates) (row : Fin 4) :
+    val q row {1, 6, 8} = q row 1 + (q row 6 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bi (q : Rates) (row : Fin 4) :
+    val q row {1, 7} = q row 1 + (q row 7) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_big (q : Rates) (row : Fin 4) :
+    val q row {1, 7, 10} = q row 1 + (q row 7 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bij (q : Rates) (row : Fin 4) :
+    val q row {1, 7, 8} = q row 1 + (q row 7 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bj (q : Rates) (row : Fin 4) :
+    val q row {1, 8} = q row 1 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_bjg (q : Rates) (row : Fin 4) :
+    val q row {1, 8, 10} = q row 1 + (q row 8 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_c (q : Rates) (row : Fin 4) :
+    val q row {2} = q row 2 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_cd (q : Rates) (row : Fin 4) :
+    val q row {2, 3} = q row 2 + (q row 3) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cde (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 4} = q row 2 + (q row 3 + (q row 4)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdef (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 4, 5} = q row 2 + (q row 3 + (q row 4 + (q row 5))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdefg (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 4, 5, 10} = q row 2 + (q row 3 + (q row 4 + (q row 5 + (q row 10)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdefh (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 4, 5, 6} = q row 2 + (q row 3 + (q row 4 + (q row 5 + (q row 6)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdeg (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 4, 10} = q row 2 + (q row 3 + (q row 4 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdeh (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 4, 6} = q row 2 + (q row 3 + (q row 4 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdf (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 5} = q row 2 + (q row 3 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdfg (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 5, 10} = q row 2 + (q row 3 + (q row 5 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdfh (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 5, 6} = q row 2 + (q row 3 + (q row 5 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdg (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 10} = q row 2 + (q row 3 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cdh (q : Rates) (row : Fin 4) :
+    val q row {2, 3, 6} = q row 2 + (q row 3 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ce (q : Rates) (row : Fin 4) :
+    val q row {2, 4} = q row 2 + (q row 4) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cef (q : Rates) (row : Fin 4) :
+    val q row {2, 4, 5} = q row 2 + (q row 4 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cefg (q : Rates) (row : Fin 4) :
+    val q row {2, 4, 5, 10} = q row 2 + (q row 4 + (q row 5 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cefh (q : Rates) (row : Fin 4) :
+    val q row {2, 4, 5, 6} = q row 2 + (q row 4 + (q row 5 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ceg (q : Rates) (row : Fin 4) :
+    val q row {2, 4, 10} = q row 2 + (q row 4 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ceh (q : Rates) (row : Fin 4) :
+    val q row {2, 4, 6} = q row 2 + (q row 4 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cei (q : Rates) (row : Fin 4) :
+    val q row {2, 4, 7} = q row 2 + (q row 4 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cf (q : Rates) (row : Fin 4) :
+    val q row {2, 5} = q row 2 + (q row 5) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cfg (q : Rates) (row : Fin 4) :
+    val q row {2, 5, 10} = q row 2 + (q row 5 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cfh (q : Rates) (row : Fin 4) :
+    val q row {2, 5, 6} = q row 2 + (q row 5 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cfhi (q : Rates) (row : Fin 4) :
+    val q row {2, 5, 6, 7} = q row 2 + (q row 5 + (q row 6 + (q row 7))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cg (q : Rates) (row : Fin 4) :
+    val q row {2, 10} = q row 2 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ch (q : Rates) (row : Fin 4) :
+    val q row {2, 6} = q row 2 + (q row 6) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_chg (q : Rates) (row : Fin 4) :
+    val q row {2, 6, 10} = q row 2 + (q row 6 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_chi (q : Rates) (row : Fin 4) :
+    val q row {2, 6, 7} = q row 2 + (q row 6 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_chig (q : Rates) (row : Fin 4) :
+    val q row {2, 6, 7, 10} = q row 2 + (q row 6 + (q row 7 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_chj (q : Rates) (row : Fin 4) :
+    val q row {2, 6, 8} = q row 2 + (q row 6 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ci (q : Rates) (row : Fin 4) :
+    val q row {2, 7} = q row 2 + (q row 7) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cig (q : Rates) (row : Fin 4) :
+    val q row {2, 7, 10} = q row 2 + (q row 7 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cij (q : Rates) (row : Fin 4) :
+    val q row {2, 7, 8} = q row 2 + (q row 7 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cj (q : Rates) (row : Fin 4) :
+    val q row {2, 8} = q row 2 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_cjg (q : Rates) (row : Fin 4) :
+    val q row {2, 8, 10} = q row 2 + (q row 8 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_d (q : Rates) (row : Fin 4) :
+    val q row {3} = q row 3 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_de (q : Rates) (row : Fin 4) :
+    val q row {3, 4} = q row 3 + (q row 4) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_def (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 5} = q row 3 + (q row 4 + (q row 5)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_defg (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 5, 10} = q row 3 + (q row 4 + (q row 5 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_defh (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 5, 6} = q row 3 + (q row 4 + (q row 5 + (q row 6))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_defhg (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 5, 6, 10} = q row 3 + (q row 4 + (q row 5 + (q row 6 + (q row 10)))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_deg (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 10} = q row 3 + (q row 4 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_deh (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 6} = q row 3 + (q row 4 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dehg (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 6, 10} = q row 3 + (q row 4 + (q row 6 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dei (q : Rates) (row : Fin 4) :
+    val q row {3, 4, 7} = q row 3 + (q row 4 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_df (q : Rates) (row : Fin 4) :
+    val q row {3, 5} = q row 3 + (q row 5) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dfg (q : Rates) (row : Fin 4) :
+    val q row {3, 5, 10} = q row 3 + (q row 5 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dfh (q : Rates) (row : Fin 4) :
+    val q row {3, 5, 6} = q row 3 + (q row 5 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dfhg (q : Rates) (row : Fin 4) :
+    val q row {3, 5, 6, 10} = q row 3 + (q row 5 + (q row 6 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dg (q : Rates) (row : Fin 4) :
+    val q row {3, 10} = q row 3 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dh (q : Rates) (row : Fin 4) :
+    val q row {3, 6} = q row 3 + (q row 6) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dhg (q : Rates) (row : Fin 4) :
+    val q row {3, 6, 10} = q row 3 + (q row 6 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_di (q : Rates) (row : Fin 4) :
+    val q row {3, 7} = q row 3 + (q row 7) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dig (q : Rates) (row : Fin 4) :
+    val q row {3, 7, 10} = q row 3 + (q row 7 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dij (q : Rates) (row : Fin 4) :
+    val q row {3, 7, 8} = q row 3 + (q row 7 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_dj (q : Rates) (row : Fin 4) :
+    val q row {3, 8} = q row 3 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_djg (q : Rates) (row : Fin 4) :
+    val q row {3, 8, 10} = q row 3 + (q row 8 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_e (q : Rates) (row : Fin 4) :
+    val q row {4} = q row 4 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_ef (q : Rates) (row : Fin 4) :
+    val q row {4, 5} = q row 4 + (q row 5) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_efg (q : Rates) (row : Fin 4) :
+    val q row {4, 5, 10} = q row 4 + (q row 5 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_efh (q : Rates) (row : Fin 4) :
+    val q row {4, 5, 6} = q row 4 + (q row 5 + (q row 6)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_efhg (q : Rates) (row : Fin 4) :
+    val q row {4, 5, 6, 10} = q row 4 + (q row 5 + (q row 6 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_efi (q : Rates) (row : Fin 4) :
+    val q row {4, 5, 7} = q row 4 + (q row 5 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_efig (q : Rates) (row : Fin 4) :
+    val q row {4, 5, 7, 10} = q row 4 + (q row 5 + (q row 7 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_eg (q : Rates) (row : Fin 4) :
+    val q row {4, 10} = q row 4 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_eh (q : Rates) (row : Fin 4) :
+    val q row {4, 6} = q row 4 + (q row 6) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ehg (q : Rates) (row : Fin 4) :
+    val q row {4, 6, 10} = q row 4 + (q row 6 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ei (q : Rates) (row : Fin 4) :
+    val q row {4, 7} = q row 4 + (q row 7) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_eig (q : Rates) (row : Fin 4) :
+    val q row {4, 7, 10} = q row 4 + (q row 7 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_eij (q : Rates) (row : Fin 4) :
+    val q row {4, 7, 8} = q row 4 + (q row 7 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ej (q : Rates) (row : Fin 4) :
+    val q row {4, 8} = q row 4 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_f (q : Rates) (row : Fin 4) :
+    val q row {5} = q row 5 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_fg (q : Rates) (row : Fin 4) :
+    val q row {5, 10} = q row 5 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fh (q : Rates) (row : Fin 4) :
+    val q row {5, 6} = q row 5 + (q row 6) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fhg (q : Rates) (row : Fin 4) :
+    val q row {5, 6, 10} = q row 5 + (q row 6 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fhi (q : Rates) (row : Fin 4) :
+    val q row {5, 6, 7} = q row 5 + (q row 6 + (q row 7)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fhig (q : Rates) (row : Fin 4) :
+    val q row {5, 6, 7, 10} = q row 5 + (q row 6 + (q row 7 + (q row 10))) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fi (q : Rates) (row : Fin 4) :
+    val q row {5, 7} = q row 5 + (q row 7) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fig (q : Rates) (row : Fin 4) :
+    val q row {5, 7, 10} = q row 5 + (q row 7 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fij (q : Rates) (row : Fin 4) :
+    val q row {5, 7, 8} = q row 5 + (q row 7 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fj (q : Rates) (row : Fin 4) :
+    val q row {5, 8} = q row 5 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_fjg (q : Rates) (row : Fin 4) :
+    val q row {5, 8, 10} = q row 5 + (q row 8 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_g (q : Rates) (row : Fin 4) :
+    val q row {10} = q row 10 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_h (q : Rates) (row : Fin 4) :
+    val q row {6} = q row 6 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_hg (q : Rates) (row : Fin 4) :
+    val q row {6, 10} = q row 6 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_hi (q : Rates) (row : Fin 4) :
+    val q row {6, 7} = q row 6 + (q row 7) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_hig (q : Rates) (row : Fin 4) :
+    val q row {6, 7, 10} = q row 6 + (q row 7 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_hij (q : Rates) (row : Fin 4) :
+    val q row {6, 7, 8} = q row 6 + (q row 7 + (q row 8)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_hj (q : Rates) (row : Fin 4) :
+    val q row {6, 8} = q row 6 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_i (q : Rates) (row : Fin 4) :
+    val q row {7} = q row 7 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_ig (q : Rates) (row : Fin 4) :
+    val q row {7, 10} = q row 7 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ij (q : Rates) (row : Fin 4) :
+    val q row {7, 8} = q row 7 + (q row 8) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_ijg (q : Rates) (row : Fin 4) :
+    val q row {7, 8, 10} = q row 7 + (q row 8 + (q row 10)) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_j (q : Rates) (row : Fin 4) :
+    val q row {8} = q row 8 := by
+  rw [val, Finset.sum_singleton]
+
+theorem cost_jg (q : Rates) (row : Fin 4) :
+    val q row {8, 10} = q row 8 + (q row 10) := by
+  rw [val, Finset.sum_insert (by decide), Finset.sum_singleton]
+
+theorem cost_t (q : Rates) (row : Fin 4) :
+    val q row {9} = q row 9 := by
+  rw [val, Finset.sum_singleton]
+
+def hit1 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2} < val q 0 {3, 4, 10}
+
+def hit2 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2} < val q 0 {3, 4, 6}
+
+def hit3 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2} < val q 0 {3, 6, 10}
+
+def hit4 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2} < val q 0 {4, 6, 10}
+
+def hit5 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2} < val q 0 {5, 7}
+
+def hit6 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2} < val q 0 {5, 8}
+
+def hit7 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2} < val q 0 {7, 8}
+
+def hit8 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {3, 5, 10}
+
+def hit9 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {3, 5, 6}
+
+def hit10 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {3, 10}
+
+def hit11 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {3, 6}
+
+def hit12 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {3, 6, 10}
+
+def hit13 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {5, 6, 10}
+
+def hit14 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {6, 10}
+
+def hit15 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {7}
+
+def hit16 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 4} < val q 0 {8}
+
+def hit17 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {3, 4}
+
+def hit18 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {3, 4, 10}
+
+def hit19 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {3, 4, 6}
+
+def hit20 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {3, 10}
+
+def hit21 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {3, 6}
+
+def hit22 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {3, 6, 10}
+
+def hit23 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {4, 10}
+
+def hit24 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {4, 6}
+
+def hit25 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {4, 6, 10}
+
+def hit26 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {6, 10}
+
+def hit27 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {7}
+
+def hit28 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 5} < val q 0 {8}
+
+def hit29 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 6} < val q 0 {3, 4, 5}
+
+def hit30 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 6} < val q 0 {3, 4, 10}
+
+def hit31 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 6} < val q 0 {3, 5, 10}
+
+def hit32 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 6} < val q 0 {4, 5, 10}
+
+def hit33 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 6} < val q 0 {7}
+
+def hit34 (q : Rates) : Prop :=
+  val q 0 {0, 1, 2, 6} < val q 0 {8}
+
+def hit35 (q : Rates) : Prop :=
+  val q 0 {0, 1, 6} < val q 0 {0, 1, 2}
+
+def hit36 (q : Rates) : Prop :=
+  val q 0 {0, 1, 6} < val q 0 {3, 4, 5}
+
+def hit37 (q : Rates) : Prop :=
+  val q 0 {0, 1, 6} < val q 0 {3, 4, 10}
+
+def hit38 (q : Rates) : Prop :=
+  val q 0 {0, 1, 6} < val q 0 {3, 5, 10}
+
+def hit39 (q : Rates) : Prop :=
+  val q 0 {0, 1, 6} < val q 0 {4, 5, 10}
+
+def hit40 (q : Rates) : Prop :=
+  val q 0 {0, 2, 4, 6} < val q 0 {1, 3}
+
+def hit41 (q : Rates) : Prop :=
+  val q 0 {0, 2, 4, 6} < val q 0 {1, 5}
+
+def hit42 (q : Rates) : Prop :=
+  val q 0 {0, 2, 4, 6} < val q 0 {3, 5}
+
+def hit43 (q : Rates) : Prop :=
+  val q 0 {0, 2, 4, 6} < val q 0 {7, 10}
+
+def hit44 (q : Rates) : Prop :=
+  val q 0 {0, 2, 4, 6} < val q 0 {7, 8}
+
+def hit45 (q : Rates) : Prop :=
+  val q 0 {0, 2, 4, 6} < val q 0 {8, 10}
+
+def hit46 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {0, 1, 2}
+
+def hit47 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {1, 3}
+
+def hit48 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {1, 3, 4}
+
+def hit49 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {1, 3, 6}
+
+def hit50 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {1, 4, 6}
+
+def hit51 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {1, 6}
+
+def hit52 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {3, 4, 6}
+
+def hit53 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {3, 6}
+
+def hit54 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {7, 10}
+
+def hit55 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {7, 8}
+
+def hit56 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5} < val q 0 {8, 10}
+
+def hit57 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5, 6} < val q 0 {1, 3}
+
+def hit58 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5, 6} < val q 0 {1, 4}
+
+def hit59 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5, 6} < val q 0 {3, 4}
+
+def hit60 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5, 6} < val q 0 {7, 10}
+
+def hit61 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5, 6} < val q 0 {7, 8}
+
+def hit62 (q : Rates) : Prop :=
+  val q 0 {0, 2, 5, 6} < val q 0 {8, 10}
+
+def hit63 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {0, 1, 2}
+
+def hit64 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {1, 3, 4}
+
+def hit65 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {1, 3, 5}
+
+def hit66 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {1, 4, 5}
+
+def hit67 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {3, 4, 5}
+
+def hit68 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {3, 4, 10}
+
+def hit69 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {3, 5, 10}
+
+def hit70 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {4, 5, 10}
+
+def hit71 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {7, 10}
+
+def hit72 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {7, 8}
+
+def hit73 (q : Rates) : Prop :=
+  val q 0 {0, 2, 6} < val q 0 {8, 10}
+
+def hit74 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {0, 1, 2}
+
+def hit75 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {2, 4, 5}
+
+def hit76 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {2, 4, 10}
+
+def hit77 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {2, 5, 10}
+
+def hit78 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {4, 5, 10}
+
+def hit79 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {4, 10}
+
+def hit80 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {4, 6}
+
+def hit81 (q : Rates) : Prop :=
+  val q 0 {0, 3} < val q 0 {6, 10}
+
+def hit82 (q : Rates) : Prop :=
+  val q 0 {0, 4} < val q 0 {0, 1, 2}
+
+def hit83 (q : Rates) : Prop :=
+  val q 0 {0, 4} < val q 0 {1, 3}
+
+def hit84 (q : Rates) : Prop :=
+  val q 0 {0, 4} < val q 0 {1, 6}
+
+def hit85 (q : Rates) : Prop :=
+  val q 0 {0, 4} < val q 0 {3, 10}
+
+def hit86 (q : Rates) : Prop :=
+  val q 0 {0, 4} < val q 0 {3, 6}
+
+def hit87 (q : Rates) : Prop :=
+  val q 0 {0, 4} < val q 0 {6, 10}
+
+def hit88 (q : Rates) : Prop :=
+  val q 0 {0, 5} < val q 0 {0, 1, 2}
+
+def hit89 (q : Rates) : Prop :=
+  val q 0 {0, 5} < val q 0 {1, 3, 4}
+
+def hit90 (q : Rates) : Prop :=
+  val q 0 {0, 5} < val q 0 {1, 3, 6}
+
+def hit91 (q : Rates) : Prop :=
+  val q 0 {0, 5} < val q 0 {1, 4, 6}
+
+def hit92 (q : Rates) : Prop :=
+  val q 0 {0, 5} < val q 0 {3, 4, 6}
+
+def hit93 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3} < val q 0 {0, 1, 2}
+
+def hit94 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3} < val q 0 {6, 7}
+
+def hit95 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3} < val q 0 {6, 8}
+
+def hit96 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3} < val q 0 {7, 8}
+
+def hit97 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {0}
+
+def hit98 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {0, 1, 2}
+
+def hit99 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {5, 6, 10}
+
+def hit100 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {5, 6, 7}
+
+def hit101 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {5, 7, 10}
+
+def hit102 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {6, 7}
+
+def hit103 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {6, 7, 10}
+
+def hit104 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {6, 8}
+
+def hit105 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {7, 8}
+
+def hit106 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4} < val q 0 {8}
+
+def hit107 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 5} < val q 0 {0}
+
+def hit108 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 5} < val q 0 {10}
+
+def hit109 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 5} < val q 0 {6, 7}
+
+def hit110 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 5} < val q 0 {6, 8}
+
+def hit111 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 5} < val q 0 {7, 8}
+
+def hit112 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {0}
+
+def hit113 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {0, 1, 2}
+
+def hit114 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {5, 10}
+
+def hit115 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {5, 7}
+
+def hit116 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {5, 8}
+
+def hit117 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {10}
+
+def hit118 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {7}
+
+def hit119 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {7, 8}
+
+def hit120 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 4, 6} < val q 0 {8, 10}
+
+def hit121 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5} < val q 0 {0, 1, 2}
+
+def hit122 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5} < val q 0 {6, 7}
+
+def hit123 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5} < val q 0 {6, 8}
+
+def hit124 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5} < val q 0 {7, 8}
+
+def hit125 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5, 6} < val q 0 {0}
+
+def hit126 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5, 6} < val q 0 {0, 1, 2}
+
+def hit127 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5, 6} < val q 0 {4, 7}
+
+def hit128 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5, 6} < val q 0 {4, 8}
+
+def hit129 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5, 6} < val q 0 {10}
+
+def hit130 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 5, 6} < val q 0 {7, 8}
+
+def hit131 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 10} < val q 0 {0, 1, 2}
+
+def hit132 (q : Rates) : Prop :=
+  val q 0 {1, 2, 3, 6} < val q 0 {0, 1, 2}
+
+def hit133 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4} < val q 0 {0, 1, 2}
+
+def hit134 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5} < val q 0 {0, 1, 2}
+
+def hit135 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {0}
+
+def hit136 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {0, 1, 2}
+
+def hit137 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {3}
+
+def hit138 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {3, 10}
+
+def hit139 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {3, 7}
+
+def hit140 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {3, 8}
+
+def hit141 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {10}
+
+def hit142 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {7}
+
+def hit143 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {7, 10}
+
+def hit144 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {7, 8}
+
+def hit145 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {8}
+
+def hit146 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 5, 6} < val q 0 {8, 10}
+
+def hit147 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 6} < val q 0 {0, 1, 2}
+
+def hit148 (q : Rates) : Prop :=
+  val q 0 {1, 2, 4, 7} < val q 0 {0, 1, 2}
+
+def hit149 (q : Rates) : Prop :=
+  val q 0 {1, 2, 5} < val q 0 {0, 1, 2}
+
+def hit150 (q : Rates) : Prop :=
+  val q 0 {1, 2, 5, 6} < val q 0 {0, 1, 2}
+
+def hit151 (q : Rates) : Prop :=
+  val q 0 {1, 2, 10} < val q 0 {0, 1, 2}
+
+def hit152 (q : Rates) : Prop :=
+  val q 0 {1, 2, 10} < val q 0 {3, 4, 5}
+
+def hit153 (q : Rates) : Prop :=
+  val q 0 {1, 2, 10} < val q 0 {3, 4, 6}
+
+def hit154 (q : Rates) : Prop :=
+  val q 0 {1, 2, 10} < val q 0 {3, 5, 6}
+
+def hit155 (q : Rates) : Prop :=
+  val q 0 {1, 2, 10} < val q 0 {4, 5, 6}
+
+def hit156 (q : Rates) : Prop :=
+  val q 0 {1, 2, 6, 7} < val q 0 {0}
+
+def hit157 (q : Rates) : Prop :=
+  val q 0 {1, 2, 6, 7} < val q 0 {3, 4, 5}
+
+def hit158 (q : Rates) : Prop :=
+  val q 0 {1, 2, 6, 7} < val q 0 {3, 4, 10}
+
+def hit159 (q : Rates) : Prop :=
+  val q 0 {1, 2, 6, 7} < val q 0 {3, 5, 10}
+
+def hit160 (q : Rates) : Prop :=
+  val q 0 {1, 2, 6, 7} < val q 0 {4, 5, 10}
+
+def hit161 (q : Rates) : Prop :=
+  val q 0 {1, 2, 6, 7} < val q 0 {8}
+
+def hit162 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7} < val q 0 {0, 1, 2}
+
+def hit163 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7} < val q 0 {3, 4, 5}
+
+def hit164 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7} < val q 0 {3, 4, 6}
+
+def hit165 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7} < val q 0 {3, 5, 6}
+
+def hit166 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7} < val q 0 {4, 5, 6}
+
+def hit167 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7, 10} < val q 0 {0}
+
+def hit168 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7, 10} < val q 0 {3, 4, 5}
+
+def hit169 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7, 10} < val q 0 {3, 4, 6}
+
+def hit170 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7, 10} < val q 0 {3, 5, 6}
+
+def hit171 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7, 10} < val q 0 {4, 5, 6}
+
+def hit172 (q : Rates) : Prop :=
+  val q 0 {1, 2, 7, 10} < val q 0 {8}
+
+def hit173 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8} < val q 0 {0, 1, 2}
+
+def hit174 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8} < val q 0 {3, 4, 5}
+
+def hit175 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8} < val q 0 {3, 4, 6}
+
+def hit176 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8} < val q 0 {3, 5, 6}
+
+def hit177 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8} < val q 0 {4, 5, 6}
+
+def hit178 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8, 10} < val q 0 {0}
+
+def hit179 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8, 10} < val q 0 {3, 4, 5}
+
+def hit180 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8, 10} < val q 0 {3, 4, 6}
+
+def hit181 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8, 10} < val q 0 {3, 5, 6}
+
+def hit182 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8, 10} < val q 0 {4, 5, 6}
+
+def hit183 (q : Rates) : Prop :=
+  val q 0 {1, 2, 8, 10} < val q 0 {7}
+
+def hit184 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4} < val q 0 {0, 1, 2}
+
+def hit185 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4, 5} < val q 0 {0, 2}
+
+def hit186 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4, 5} < val q 0 {0, 10}
+
+def hit187 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4, 5} < val q 0 {2, 10}
+
+def hit188 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4, 5} < val q 0 {6, 7}
+
+def hit189 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4, 5} < val q 0 {6, 8}
+
+def hit190 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4, 5} < val q 0 {7, 8}
+
+def hit191 (q : Rates) : Prop :=
+  val q 0 {1, 3, 4, 10} < val q 0 {0, 1, 2}
+
+def hit192 (q : Rates) : Prop :=
+  val q 0 {1, 4, 5} < val q 0 {0, 1, 2}
+
+def hit193 (q : Rates) : Prop :=
+  val q 0 {1, 4, 5} < val q 0 {0, 2}
+
+def hit194 (q : Rates) : Prop :=
+  val q 0 {1, 4, 5} < val q 0 {0, 10}
+
+def hit195 (q : Rates) : Prop :=
+  val q 0 {1, 4, 5} < val q 0 {2, 10}
+
+def hit196 (q : Rates) : Prop :=
+  val q 0 {1, 4, 5, 10} < val q 0 {0, 1, 2}
+
+def hit197 (q : Rates) : Prop :=
+  val q 0 {1, 7} < val q 0 {0, 1, 2}
+
+def hit198 (q : Rates) : Prop :=
+  val q 0 {1, 7} < val q 0 {3, 4, 5}
+
+def hit199 (q : Rates) : Prop :=
+  val q 0 {1, 7} < val q 0 {3, 4, 10}
+
+def hit200 (q : Rates) : Prop :=
+  val q 0 {1, 7} < val q 0 {3, 5, 10}
+
+def hit201 (q : Rates) : Prop :=
+  val q 0 {1, 7} < val q 0 {4, 5, 10}
+
+def hit202 (q : Rates) : Prop :=
+  val q 0 {1, 7, 10} < val q 0 {0, 1, 2}
+
+def hit203 (q : Rates) : Prop :=
+  val q 0 {1, 7, 10} < val q 0 {3, 4, 5}
+
+def hit204 (q : Rates) : Prop :=
+  val q 0 {1, 7, 10} < val q 0 {3, 4, 6}
+
+def hit205 (q : Rates) : Prop :=
+  val q 0 {1, 7, 10} < val q 0 {3, 5, 6}
+
+def hit206 (q : Rates) : Prop :=
+  val q 0 {1, 7, 10} < val q 0 {4, 5, 6}
+
+def hit207 (q : Rates) : Prop :=
+  val q 0 {1, 8} < val q 0 {0, 1, 2}
+
+def hit208 (q : Rates) : Prop :=
+  val q 0 {1, 8} < val q 0 {3, 4, 5}
+
+def hit209 (q : Rates) : Prop :=
+  val q 0 {1, 8} < val q 0 {3, 4, 10}
+
+def hit210 (q : Rates) : Prop :=
+  val q 0 {1, 8} < val q 0 {3, 5, 10}
+
+def hit211 (q : Rates) : Prop :=
+  val q 0 {1, 8} < val q 0 {4, 5, 10}
+
+def hit212 (q : Rates) : Prop :=
+  val q 0 {1, 8, 10} < val q 0 {0, 1, 2}
+
+def hit213 (q : Rates) : Prop :=
+  val q 0 {1, 8, 10} < val q 0 {3, 4, 5}
+
+def hit214 (q : Rates) : Prop :=
+  val q 0 {1, 8, 10} < val q 0 {3, 4, 6}
+
+def hit215 (q : Rates) : Prop :=
+  val q 0 {1, 8, 10} < val q 0 {3, 5, 6}
+
+def hit216 (q : Rates) : Prop :=
+  val q 0 {1, 8, 10} < val q 0 {4, 5, 6}
+
+def hit217 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {0, 1}
+
+def hit218 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {0, 10}
+
+def hit219 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {0, 6}
+
+def hit220 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {1, 10}
+
+def hit221 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {1, 7}
+
+def hit222 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {1, 8}
+
+def hit223 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {6, 10}
+
+def hit224 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {6, 7}
+
+def hit225 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {6, 8}
+
+def hit226 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5} < val q 0 {7, 8}
+
+def hit227 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5, 6} < val q 0 {0}
+
+def hit228 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5, 6} < val q 0 {1, 7}
+
+def hit229 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5, 6} < val q 0 {1, 8}
+
+def hit230 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5, 6} < val q 0 {10}
+
+def hit231 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 5, 6} < val q 0 {7, 8}
+
+def hit232 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {0, 1}
+
+def hit233 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {0, 1, 2}
+
+def hit234 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {0, 5}
+
+def hit235 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {0, 6}
+
+def hit236 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {1, 5}
+
+def hit237 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {1, 7}
+
+def hit238 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {1, 8}
+
+def hit239 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {5, 6}
+
+def hit240 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 10} < val q 0 {7, 8}
+
+def hit241 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 6} < val q 0 {0, 1, 2}
+
+def hit242 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 6} < val q 0 {0, 5}
+
+def hit243 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 6} < val q 0 {0, 10}
+
+def hit244 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 6} < val q 0 {1, 7}
+
+def hit245 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 6} < val q 0 {1, 8}
+
+def hit246 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 6} < val q 0 {5, 10}
+
+def hit247 (q : Rates) : Prop :=
+  val q 0 {2, 3, 4, 6} < val q 0 {7, 8}
+
+def hit248 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 10} < val q 0 {0, 1}
+
+def hit249 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 10} < val q 0 {0, 1, 2}
+
+def hit250 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 10} < val q 0 {0, 6}
+
+def hit251 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 10} < val q 0 {1, 6}
+
+def hit252 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 6} < val q 0 {0, 1, 2}
+
+def hit253 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 6} < val q 0 {1, 7}
+
+def hit254 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 6} < val q 0 {1, 8}
+
+def hit255 (q : Rates) : Prop :=
+  val q 0 {2, 3, 5, 6} < val q 0 {7, 8}
+
+def hit256 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 10} < val q 0 {0, 1, 2}
+
+def hit257 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 10} < val q 0 {1, 3}
+
+def hit258 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 10} < val q 0 {1, 8}
+
+def hit259 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 10} < val q 0 {3, 8}
+
+def hit260 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 6} < val q 0 {0, 1}
+
+def hit261 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 6} < val q 0 {0, 1, 2}
+
+def hit262 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 6} < val q 0 {0, 10}
+
+def hit263 (q : Rates) : Prop :=
+  val q 0 {2, 4, 5, 6} < val q 0 {1, 10}
+
+def hit264 (q : Rates) : Prop :=
+  val q 0 {2, 7} < val q 0 {0, 1, 2}
+
+def hit265 (q : Rates) : Prop :=
+  val q 0 {2, 7} < val q 0 {3, 4, 5}
+
+def hit266 (q : Rates) : Prop :=
+  val q 0 {2, 7} < val q 0 {3, 4, 10}
+
+def hit267 (q : Rates) : Prop :=
+  val q 0 {2, 7} < val q 0 {3, 5, 10}
+
+def hit268 (q : Rates) : Prop :=
+  val q 0 {2, 7} < val q 0 {4, 5, 10}
+
+def hit269 (q : Rates) : Prop :=
+  val q 0 {2, 7, 10} < val q 0 {0, 1, 2}
+
+def hit270 (q : Rates) : Prop :=
+  val q 0 {2, 7, 10} < val q 0 {3, 4, 5}
+
+def hit271 (q : Rates) : Prop :=
+  val q 0 {2, 7, 10} < val q 0 {3, 4, 6}
+
+def hit272 (q : Rates) : Prop :=
+  val q 0 {2, 7, 10} < val q 0 {3, 5, 6}
+
+def hit273 (q : Rates) : Prop :=
+  val q 0 {2, 7, 10} < val q 0 {4, 5, 6}
+
+def hit274 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {0}
+
+def hit275 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {0, 1, 2}
+
+def hit276 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {0, 10}
+
+def hit277 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {0, 6}
+
+def hit278 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 3}
+
+def hit279 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 3, 4}
+
+def hit280 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 3, 4, 5}
+
+def hit281 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 3, 4, 6}
+
+def hit282 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 3, 5}
+
+def hit283 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 3, 5, 6}
+
+def hit284 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 3, 6}
+
+def hit285 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 4}
+
+def hit286 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 4, 5}
+
+def hit287 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 4, 5, 6}
+
+def hit288 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 4, 6}
+
+def hit289 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {1, 6}
+
+def hit290 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {3, 4}
+
+def hit291 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {3, 4, 5}
+
+def hit292 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {3, 4, 5, 6}
+
+def hit293 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {3, 4, 6}
+
+def hit294 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {3, 6}
+
+def hit295 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {10}
+
+def hit296 (q : Rates) : Prop :=
+  val q 0 {2, 7, 8} < val q 0 {6, 10}
+
+def hit297 (q : Rates) : Prop :=
+  val q 0 {2, 8} < val q 0 {0, 1, 2}
+
+def hit298 (q : Rates) : Prop :=
+  val q 0 {2, 8} < val q 0 {3, 4, 5}
+
+def hit299 (q : Rates) : Prop :=
+  val q 0 {2, 8} < val q 0 {3, 4, 10}
+
+def hit300 (q : Rates) : Prop :=
+  val q 0 {2, 8} < val q 0 {3, 5, 10}
+
+def hit301 (q : Rates) : Prop :=
+  val q 0 {2, 8} < val q 0 {4, 5, 10}
+
+def hit302 (q : Rates) : Prop :=
+  val q 0 {2, 8, 10} < val q 0 {0, 1, 2}
+
+def hit303 (q : Rates) : Prop :=
+  val q 0 {2, 8, 10} < val q 0 {3, 4, 5}
+
+def hit304 (q : Rates) : Prop :=
+  val q 0 {2, 8, 10} < val q 0 {3, 4, 6}
+
+def hit305 (q : Rates) : Prop :=
+  val q 0 {2, 8, 10} < val q 0 {3, 5, 6}
+
+def hit306 (q : Rates) : Prop :=
+  val q 0 {2, 8, 10} < val q 0 {4, 5, 6}
+
+def hit307 (q : Rates) : Prop :=
+  val q 0 {3, 4, 5, 6} < val q 0 {0, 2}
+
+def hit308 (q : Rates) : Prop :=
+  val q 0 {3, 4, 5, 6} < val q 0 {0, 10}
+
+def hit309 (q : Rates) : Prop :=
+  val q 0 {3, 4, 5, 6} < val q 0 {1, 7}
+
+def hit310 (q : Rates) : Prop :=
+  val q 0 {3, 4, 5, 6} < val q 0 {1, 8}
+
+def hit311 (q : Rates) : Prop :=
+  val q 0 {3, 4, 5, 6} < val q 0 {2, 10}
+
+def hit312 (q : Rates) : Prop :=
+  val q 0 {3, 4, 5, 6} < val q 0 {7, 8}
+
+def hit313 (q : Rates) : Prop :=
+  val q 0 {3, 7} < val q 0 {0, 1, 2}
+
+def hit314 (q : Rates) : Prop :=
+  val q 0 {3, 7} < val q 0 {0, 2}
+
+def hit315 (q : Rates) : Prop :=
+  val q 0 {3, 7} < val q 0 {0, 10}
+
+def hit316 (q : Rates) : Prop :=
+  val q 0 {3, 7} < val q 0 {2, 10}
+
+def hit317 (q : Rates) : Prop :=
+  val q 0 {4, 7} < val q 0 {0, 1, 2}
+
+def hit318 (q : Rates) : Prop :=
+  val q 0 {4, 7} < val q 0 {0, 2}
+
+def hit319 (q : Rates) : Prop :=
+  val q 0 {4, 7} < val q 0 {0, 10}
+
+def hit320 (q : Rates) : Prop :=
+  val q 0 {4, 7} < val q 0 {2, 10}
+
+def hit321 (q : Rates) : Prop :=
+  val q 0 {4, 8} < val q 0 {0, 1}
+
+def hit322 (q : Rates) : Prop :=
+  val q 0 {4, 8} < val q 0 {0, 1, 2}
+
+def hit323 (q : Rates) : Prop :=
+  val q 0 {4, 8} < val q 0 {0, 10}
+
+def hit324 (q : Rates) : Prop :=
+  val q 0 {4, 8} < val q 0 {1, 3}
+
+def hit325 (q : Rates) : Prop :=
+  val q 0 {4, 8} < val q 0 {1, 10}
+
+def hit326 (q : Rates) : Prop :=
+  val q 0 {4, 8} < val q 0 {1, 7}
+
+def hit327 (q : Rates) : Prop :=
+  val q 0 {4, 8} < val q 0 {3, 7}
+
+def hit328 (q : Rates) : Prop :=
+  val q 0 {5, 7} < val q 0 {0, 1, 2}
+
+def hit329 (q : Rates) : Prop :=
+  val q 0 {5, 7} < val q 0 {0, 2}
+
+def hit330 (q : Rates) : Prop :=
+  val q 0 {5, 7} < val q 0 {0, 10}
+
+def hit331 (q : Rates) : Prop :=
+  val q 0 {5, 7} < val q 0 {2, 10}
+
+def hit332 (q : Rates) : Prop :=
+  val q 0 {5, 7, 8} < val q 0 {0, 1, 2}
+
+def hit333 (q : Rates) : Prop :=
+  val q 0 {5, 7, 8} < val q 0 {1, 3}
+
+def hit334 (q : Rates) : Prop :=
+  val q 0 {5, 7, 8} < val q 0 {1, 4}
+
+def hit335 (q : Rates) : Prop :=
+  val q 0 {5, 7, 8} < val q 0 {1, 6}
+
+def hit336 (q : Rates) : Prop :=
+  val q 0 {5, 7, 8} < val q 0 {3, 4}
+
+def hit337 (q : Rates) : Prop :=
+  val q 0 {5, 7, 8} < val q 0 {3, 6}
+
+def hit338 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0}
+
+def hit339 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 1}
+
+def hit340 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 1, 2}
+
+def hit341 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 1, 6}
+
+def hit342 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 2}
+
+def hit343 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 2, 5}
+
+def hit344 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 2, 6}
+
+def hit345 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 4}
+
+def hit346 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 5}
+
+def hit347 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 5, 6}
+
+def hit348 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 10}
+
+def hit349 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {0, 6}
+
+def hit350 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2}
+
+def hit351 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 3}
+
+def hit352 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 3, 4}
+
+def hit353 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 3, 5}
+
+def hit354 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 3, 6}
+
+def hit355 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 4}
+
+def hit356 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 4, 5}
+
+def hit357 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 4, 6}
+
+def hit358 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 5}
+
+def hit359 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 5, 6}
+
+def hit360 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 5, 7}
+
+def hit361 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 10}
+
+def hit362 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 6}
+
+def hit363 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 6, 7}
+
+def hit364 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 7}
+
+def hit365 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 2, 8}
+
+def hit366 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3}
+
+def hit367 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3, 4}
+
+def hit368 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3, 4, 5}
+
+def hit369 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3, 4, 6}
+
+def hit370 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3, 5}
+
+def hit371 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3, 5, 6}
+
+def hit372 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3, 10}
+
+def hit373 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 3, 6}
+
+def hit374 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 4}
+
+def hit375 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 4, 5}
+
+def hit376 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 4, 5, 6}
+
+def hit377 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 4, 10}
+
+def hit378 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 4, 6}
+
+def hit379 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 5}
+
+def hit380 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 5, 10}
+
+def hit381 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 5, 6}
+
+def hit382 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 5, 6, 7}
+
+def hit383 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 10}
+
+def hit384 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 6}
+
+def hit385 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 6, 7}
+
+def hit386 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 6, 8}
+
+def hit387 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 7}
+
+def hit388 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 7, 10}
+
+def hit389 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 8}
+
+def hit390 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {1, 8, 10}
+
+def hit391 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3}
+
+def hit392 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 4}
+
+def hit393 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 4, 5}
+
+def hit394 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 4, 10}
+
+def hit395 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 4, 6}
+
+def hit396 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 5}
+
+def hit397 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 5, 10}
+
+def hit398 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 5, 6}
+
+def hit399 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 10}
+
+def hit400 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 3, 6}
+
+def hit401 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 4}
+
+def hit402 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 4, 5}
+
+def hit403 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 4, 5, 10}
+
+def hit404 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 4, 5, 6}
+
+def hit405 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 4, 10}
+
+def hit406 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 4, 6}
+
+def hit407 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 5}
+
+def hit408 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 5, 10}
+
+def hit409 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 5, 6}
+
+def hit410 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 5, 6, 7}
+
+def hit411 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 10}
+
+def hit412 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 6}
+
+def hit413 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 6, 10}
+
+def hit414 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 6, 7}
+
+def hit415 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 6, 8}
+
+def hit416 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 7}
+
+def hit417 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 7, 10}
+
+def hit418 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 8}
+
+def hit419 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {2, 8, 10}
+
+def hit420 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3}
+
+def hit421 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 4}
+
+def hit422 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 4, 5}
+
+def hit423 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 4, 5, 10}
+
+def hit424 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 4, 5, 6}
+
+def hit425 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 4, 10}
+
+def hit426 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 4, 6}
+
+def hit427 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 4, 6, 10}
+
+def hit428 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 5}
+
+def hit429 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 5, 10}
+
+def hit430 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 5, 6}
+
+def hit431 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 5, 6, 10}
+
+def hit432 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 10}
+
+def hit433 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 6}
+
+def hit434 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 6, 10}
+
+def hit435 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 7}
+
+def hit436 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {3, 8}
+
+def hit437 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 5}
+
+def hit438 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 5, 10}
+
+def hit439 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 5, 6}
+
+def hit440 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 5, 6, 10}
+
+def hit441 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 5, 7}
+
+def hit442 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 10}
+
+def hit443 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 6, 10}
+
+def hit444 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 7}
+
+def hit445 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 7, 10}
+
+def hit446 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {4, 8}
+
+def hit447 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {5, 10}
+
+def hit448 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {5, 6}
+
+def hit449 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {5, 6, 10}
+
+def hit450 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {5, 7}
+
+def hit451 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {5, 7, 10}
+
+def hit452 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {5, 8}
+
+def hit453 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {10}
+
+def hit454 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {6, 10}
+
+def hit455 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {6, 7}
+
+def hit456 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {6, 7, 10}
+
+def hit457 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {6, 8}
+
+def hit458 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {7}
+
+def hit459 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {7, 10}
+
+def hit460 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {7, 8}
+
+def hit461 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {8}
+
+def hit462 (q : Rates) : Prop :=
+  val q 0 {9} < val q 0 {8, 10}
+
+def hit463 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {2}
+
+def hit464 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {3}
+
+def hit465 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {3, 5, 10}
+
+def hit466 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {3, 5, 6}
+
+def hit467 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {3, 10}
+
+def hit468 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {3, 6}
+
+def hit469 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {3, 6, 10}
+
+def hit470 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {5}
+
+def hit471 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {5, 6, 10}
+
+def hit472 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {10}
+
+def hit473 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {6}
+
+def hit474 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {6, 10}
+
+def hit475 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {7}
+
+def hit476 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {8}
+
+def hit477 (q : Rates) : Prop :=
+  val q 1 {0, 1, 4} < val q 1 {9}
+
+def hit478 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {2}
+
+def hit479 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {3}
+
+def hit480 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {3, 4, 10}
+
+def hit481 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {3, 4, 6}
+
+def hit482 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {3, 6, 10}
+
+def hit483 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {4}
+
+def hit484 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {4, 6, 10}
+
+def hit485 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {10}
+
+def hit486 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {6}
+
+def hit487 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {7}
+
+def hit488 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {8}
+
+def hit489 (q : Rates) : Prop :=
+  val q 1 {0, 1, 5} < val q 1 {9}
+
+def hit490 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {2}
+
+def hit491 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {3}
+
+def hit492 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {3, 4, 5}
+
+def hit493 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {3, 4, 10}
+
+def hit494 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {3, 5, 10}
+
+def hit495 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {4}
+
+def hit496 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {4, 5, 10}
+
+def hit497 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {5}
+
+def hit498 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {10}
+
+def hit499 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {7}
+
+def hit500 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {8}
+
+def hit501 (q : Rates) : Prop :=
+  val q 1 {0, 1, 6} < val q 1 {9}
+
+def hit502 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {1, 2, 4, 5}
+
+def hit503 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {1, 2, 4, 6}
+
+def hit504 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {1, 2, 5, 6}
+
+def hit505 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {1, 4, 5, 6}
+
+def hit506 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {2, 4, 5, 6}
+
+def hit507 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {7, 10}
+
+def hit508 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {7, 8}
+
+def hit509 (q : Rates) : Prop :=
+  val q 1 {0, 3} < val q 1 {8, 10}
+
+def hit510 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 3}
+
+def hit511 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 3, 5}
+
+def hit512 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 3, 6}
+
+def hit513 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 4}
+
+def hit514 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 4, 5}
+
+def hit515 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 4, 6}
+
+def hit516 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 5, 6}
+
+def hit517 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 10}
+
+def hit518 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 2, 7}
+
+def hit519 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 3, 4}
+
+def hit520 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 3, 5, 6}
+
+def hit521 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 4, 5, 6}
+
+def hit522 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 10}
+
+def hit523 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 7}
+
+def hit524 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {1, 7, 10}
+
+def hit525 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {2, 3, 4}
+
+def hit526 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {2, 3, 4, 5}
+
+def hit527 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {2, 3, 4, 6}
+
+def hit528 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {2, 3, 5, 6}
+
+def hit529 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {2, 4, 5, 6}
+
+def hit530 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {2, 7, 10}
+
+def hit531 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {3, 4, 5}
+
+def hit532 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {3, 4, 5, 6}
+
+def hit533 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {3, 4, 6}
+
+def hit534 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {3, 5, 6}
+
+def hit535 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {3, 10}
+
+def hit536 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {3, 7}
+
+def hit537 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {4, 5, 6}
+
+def hit538 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {4, 10}
+
+def hit539 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {4, 7}
+
+def hit540 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {5, 6, 10}
+
+def hit541 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {5, 6, 7}
+
+def hit542 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {5, 7, 10}
+
+def hit543 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {6, 7, 10}
+
+def hit544 (q : Rates) : Prop :=
+  val q 1 {0, 8} < val q 1 {7, 10}
+
+def hit545 (q : Rates) : Prop :=
+  val q 1 {1, 2, 3, 4, 6} < val q 1 {0}
+
+def hit546 (q : Rates) : Prop :=
+  val q 1 {1, 2, 3, 4, 6} < val q 1 {5, 7}
+
+def hit547 (q : Rates) : Prop :=
+  val q 1 {1, 2, 3, 4, 6} < val q 1 {5, 8}
+
+def hit548 (q : Rates) : Prop :=
+  val q 1 {1, 2, 3, 4, 6} < val q 1 {10}
+
+def hit549 (q : Rates) : Prop :=
+  val q 1 {1, 2, 3, 4, 6} < val q 1 {7, 8}
+
+def hit550 (q : Rates) : Prop :=
+  val q 1 {1, 2, 5, 6, 7} < val q 1 {0}
+
+def hit551 (q : Rates) : Prop :=
+  val q 1 {1, 2, 5, 6, 7} < val q 1 {3, 4}
+
+def hit552 (q : Rates) : Prop :=
+  val q 1 {1, 2, 5, 6, 7} < val q 1 {3, 10}
+
+def hit553 (q : Rates) : Prop :=
+  val q 1 {1, 2, 5, 6, 7} < val q 1 {4, 10}
+
+def hit554 (q : Rates) : Prop :=
+  val q 1 {1, 2, 5, 6, 7} < val q 1 {8}
+
+def hit555 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 7} < val q 1 {0}
+
+def hit556 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 7} < val q 1 {3, 4, 5}
+
+def hit557 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 7} < val q 1 {3, 4, 10}
+
+def hit558 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 7} < val q 1 {3, 5, 10}
+
+def hit559 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 7} < val q 1 {4, 5, 10}
+
+def hit560 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 7} < val q 1 {8}
+
+def hit561 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 8} < val q 1 {0}
+
+def hit562 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 8} < val q 1 {3, 4, 5}
+
+def hit563 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 8} < val q 1 {3, 4, 10}
+
+def hit564 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 8} < val q 1 {3, 5, 10}
+
+def hit565 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 8} < val q 1 {4, 5, 10}
+
+def hit566 (q : Rates) : Prop :=
+  val q 1 {1, 2, 6, 8} < val q 1 {7}
+
+def hit567 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {0}
+
+def hit568 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {3}
+
+def hit569 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {3, 4, 5}
+
+def hit570 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {3, 4, 10}
+
+def hit571 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {3, 5, 10}
+
+def hit572 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {4}
+
+def hit573 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {4, 5, 10}
+
+def hit574 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {5}
+
+def hit575 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {10}
+
+def hit576 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {6}
+
+def hit577 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {8}
+
+def hit578 (q : Rates) : Prop :=
+  val q 1 {1, 2, 7} < val q 1 {9}
+
+def hit579 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {0}
+
+def hit580 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {3}
+
+def hit581 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {3, 4, 5}
+
+def hit582 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {3, 4, 10}
+
+def hit583 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {3, 5, 10}
+
+def hit584 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {4}
+
+def hit585 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {4, 5, 10}
+
+def hit586 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {5}
+
+def hit587 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {10}
+
+def hit588 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {6}
+
+def hit589 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {7}
+
+def hit590 (q : Rates) : Prop :=
+  val q 1 {1, 2, 8} < val q 1 {9}
+
+def hit591 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {0}
+
+def hit592 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {0, 2, 5}
+
+def hit593 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {0, 2, 6}
+
+def hit594 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {0, 5, 6}
+
+def hit595 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {2}
+
+def hit596 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {2, 5, 6}
+
+def hit597 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {2, 7}
+
+def hit598 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {2, 8}
+
+def hit599 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {5}
+
+def hit600 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {5, 7}
+
+def hit601 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {5, 8}
+
+def hit602 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {10}
+
+def hit603 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {6}
+
+def hit604 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {6, 7}
+
+def hit605 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {6, 8}
+
+def hit606 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {7}
+
+def hit607 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {7, 10}
+
+def hit608 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {7, 8}
+
+def hit609 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {8}
+
+def hit610 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {8, 10}
+
+def hit611 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4} < val q 1 {9}
+
+def hit612 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {0}
+
+def hit613 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {0, 2}
+
+def hit614 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {0, 10}
+
+def hit615 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {0, 6}
+
+def hit616 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2}
+
+def hit617 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2, 10}
+
+def hit618 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2, 6}
+
+def hit619 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2, 6, 10}
+
+def hit620 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2, 6, 7}
+
+def hit621 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2, 7}
+
+def hit622 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2, 7, 10}
+
+def hit623 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {2, 8}
+
+def hit624 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {10}
+
+def hit625 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {6}
+
+def hit626 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {6, 10}
+
+def hit627 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {6, 7}
+
+def hit628 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {6, 7, 10}
+
+def hit629 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {6, 8}
+
+def hit630 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {7}
+
+def hit631 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {7, 10}
+
+def hit632 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {7, 8}
+
+def hit633 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {8}
+
+def hit634 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {8, 10}
+
+def hit635 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5} < val q 1 {9}
+
+def hit636 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5, 6} < val q 1 {0}
+
+def hit637 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5, 6} < val q 1 {2, 7}
+
+def hit638 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5, 6} < val q 1 {2, 8}
+
+def hit639 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5, 6} < val q 1 {10}
+
+def hit640 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 5, 6} < val q 1 {7, 8}
+
+def hit641 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {0}
+
+def hit642 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {0, 2}
+
+def hit643 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {0, 5}
+
+def hit644 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {0, 10}
+
+def hit645 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {2}
+
+def hit646 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {2, 5}
+
+def hit647 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {2, 10}
+
+def hit648 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {2, 7}
+
+def hit649 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {2, 8}
+
+def hit650 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {5}
+
+def hit651 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {5, 10}
+
+def hit652 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {5, 7}
+
+def hit653 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {5, 8}
+
+def hit654 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {10}
+
+def hit655 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {7}
+
+def hit656 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {7, 10}
+
+def hit657 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {7, 8}
+
+def hit658 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {8}
+
+def hit659 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {8, 10}
+
+def hit660 (q : Rates) : Prop :=
+  val q 1 {1, 3, 4, 6} < val q 1 {9}
+
+def hit661 (q : Rates) : Prop :=
+  val q 1 {1, 3, 5} < val q 1 {0, 2, 4}
+
+def hit662 (q : Rates) : Prop :=
+  val q 1 {1, 3, 5} < val q 1 {0, 2, 6}
+
+def hit663 (q : Rates) : Prop :=
+  val q 1 {1, 3, 5} < val q 1 {0, 4, 6}
+
+def hit664 (q : Rates) : Prop :=
+  val q 1 {1, 3, 5} < val q 1 {2, 4, 6}
+
+def hit665 (q : Rates) : Prop :=
+  val q 1 {1, 3, 5} < val q 1 {7, 10}
+
+def hit666 (q : Rates) : Prop :=
+  val q 1 {1, 3, 5} < val q 1 {7, 8}
+
+def hit667 (q : Rates) : Prop :=
+  val q 1 {1, 3, 5} < val q 1 {8, 10}
+
+def hit668 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {0}
+
+def hit669 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {0, 2}
+
+def hit670 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {0, 5}
+
+def hit671 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {2}
+
+def hit672 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {2, 5}
+
+def hit673 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {2, 7}
+
+def hit674 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {2, 8}
+
+def hit675 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {4}
+
+def hit676 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {4, 10}
+
+def hit677 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {4, 7}
+
+def hit678 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {4, 8}
+
+def hit679 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {5}
+
+def hit680 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {5, 10}
+
+def hit681 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {5, 7}
+
+def hit682 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {5, 8}
+
+def hit683 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {10}
+
+def hit684 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {7}
+
+def hit685 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {7, 10}
+
+def hit686 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {7, 8}
+
+def hit687 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {8}
+
+def hit688 (q : Rates) : Prop :=
+  val q 1 {1, 3, 6} < val q 1 {9}
+
+def hit689 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {0}
+
+def hit690 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {2}
+
+def hit691 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {4}
+
+def hit692 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {5}
+
+def hit693 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {10}
+
+def hit694 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {6}
+
+def hit695 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {8}
+
+def hit696 (q : Rates) : Prop :=
+  val q 1 {1, 3, 7} < val q 1 {9}
+
+def hit697 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {0}
+
+def hit698 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {2}
+
+def hit699 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {2, 4, 5}
+
+def hit700 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {2, 4, 10}
+
+def hit701 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {2, 5, 10}
+
+def hit702 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {4}
+
+def hit703 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {4, 5, 10}
+
+def hit704 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {5}
+
+def hit705 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {10}
+
+def hit706 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {6}
+
+def hit707 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {7}
+
+def hit708 (q : Rates) : Prop :=
+  val q 1 {1, 3, 8} < val q 1 {9}
+
+def hit709 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {0}
+
+def hit710 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {2}
+
+def hit711 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {3}
+
+def hit712 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {3, 4, 5}
+
+def hit713 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {3, 4, 10}
+
+def hit714 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {3, 5, 10}
+
+def hit715 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {4}
+
+def hit716 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {4, 5, 10}
+
+def hit717 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {5}
+
+def hit718 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {10}
+
+def hit719 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {7}
+
+def hit720 (q : Rates) : Prop :=
+  val q 1 {1, 6, 8} < val q 1 {9}
+
+def hit721 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {0}
+
+def hit722 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {2}
+
+def hit723 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {3}
+
+def hit724 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {3, 4, 5}
+
+def hit725 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {3, 4, 10}
+
+def hit726 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {3, 5, 10}
+
+def hit727 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {4}
+
+def hit728 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {4, 5, 10}
+
+def hit729 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {5}
+
+def hit730 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {10}
+
+def hit731 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {6}
+
+def hit732 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {8}
+
+def hit733 (q : Rates) : Prop :=
+  val q 1 {1, 7} < val q 1 {9}
+
+def hit734 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {0}
+
+def hit735 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {0, 2}
+
+def hit736 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {0, 4}
+
+def hit737 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {0, 5}
+
+def hit738 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {0, 10}
+
+def hit739 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {0, 6}
+
+def hit740 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2}
+
+def hit741 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 3, 4}
+
+def hit742 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 3, 4, 5}
+
+def hit743 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 3, 4, 6}
+
+def hit744 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 3, 5}
+
+def hit745 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 3, 5, 6}
+
+def hit746 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 3, 10}
+
+def hit747 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 3, 6}
+
+def hit748 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 4, 5}
+
+def hit749 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 4, 5, 6}
+
+def hit750 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 4, 10}
+
+def hit751 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 4, 6}
+
+def hit752 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 5, 6}
+
+def hit753 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {2, 10}
+
+def hit754 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {3}
+
+def hit755 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {3, 4, 5}
+
+def hit756 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {3, 4, 5, 6}
+
+def hit757 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {3, 4, 10}
+
+def hit758 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {3, 4, 6}
+
+def hit759 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {3, 5, 6}
+
+def hit760 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {4}
+
+def hit761 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {4, 5, 6}
+
+def hit762 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {4, 10}
+
+def hit763 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {5}
+
+def hit764 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {5, 10}
+
+def hit765 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {5, 6}
+
+def hit766 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {10}
+
+def hit767 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {6}
+
+def hit768 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {6, 10}
+
+def hit769 (q : Rates) : Prop :=
+  val q 1 {1, 7, 8} < val q 1 {9}
+
+def hit770 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {0}
+
+def hit771 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {2}
+
+def hit772 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {3}
+
+def hit773 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {3, 4, 5}
+
+def hit774 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {3, 4, 10}
+
+def hit775 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {3, 5, 10}
+
+def hit776 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {4}
+
+def hit777 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {4, 5, 10}
+
+def hit778 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {5}
+
+def hit779 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {10}
+
+def hit780 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {6}
+
+def hit781 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {7}
+
+def hit782 (q : Rates) : Prop :=
+  val q 1 {1, 8} < val q 1 {9}
+
+def hit783 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {0}
+
+def hit784 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {0, 1}
+
+def hit785 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {0, 6}
+
+def hit786 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {1}
+
+def hit787 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {1, 6}
+
+def hit788 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {10}
+
+def hit789 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {6}
+
+def hit790 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {7}
+
+def hit791 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {8}
+
+def hit792 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5} < val q 1 {9}
+
+def hit793 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {0}
+
+def hit794 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {0, 1}
+
+def hit795 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {0, 10}
+
+def hit796 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {1, 10}
+
+def hit797 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {1, 7}
+
+def hit798 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {1, 8}
+
+def hit799 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {10}
+
+def hit800 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {7}
+
+def hit801 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {7, 8}
+
+def hit802 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 5, 6} < val q 1 {8}
+
+def hit803 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {0}
+
+def hit804 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {0, 1}
+
+def hit805 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {0, 5}
+
+def hit806 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {1}
+
+def hit807 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {1, 5}
+
+def hit808 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {5}
+
+def hit809 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {10}
+
+def hit810 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {7}
+
+def hit811 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {8}
+
+def hit812 (q : Rates) : Prop :=
+  val q 1 {2, 3, 4, 6} < val q 1 {9}
+
+def hit813 (q : Rates) : Prop :=
+  val q 1 {2, 7, 8} < val q 1 {0, 1}
+
+def hit814 (q : Rates) : Prop :=
+  val q 1 {2, 7, 8} < val q 1 {0, 10}
+
+def hit815 (q : Rates) : Prop :=
+  val q 1 {2, 7, 8} < val q 1 {1, 10}
+
+def hit816 (q : Rates) : Prop :=
+  val q 1 {2, 7, 8} < val q 1 {3, 4, 5}
+
+def hit817 (q : Rates) : Prop :=
+  val q 1 {2, 7, 8} < val q 1 {3, 4, 6}
+
+def hit818 (q : Rates) : Prop :=
+  val q 1 {2, 7, 8} < val q 1 {3, 5, 6}
+
+def hit819 (q : Rates) : Prop :=
+  val q 1 {2, 7, 8} < val q 1 {4, 5, 6}
+
+def hit820 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 10} < val q 1 {0, 1, 2}
+
+def hit821 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 10} < val q 1 {0, 1, 6}
+
+def hit822 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 10} < val q 1 {0, 2, 6}
+
+def hit823 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 10} < val q 1 {1, 2, 6}
+
+def hit824 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 10} < val q 1 {7}
+
+def hit825 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 10} < val q 1 {8}
+
+def hit826 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {0}
+
+def hit827 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1}
+
+def hit828 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 2}
+
+def hit829 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 2, 10}
+
+def hit830 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 2, 7}
+
+def hit831 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 2, 8}
+
+def hit832 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 10}
+
+def hit833 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 7}
+
+def hit834 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 7, 10}
+
+def hit835 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 8}
+
+def hit836 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {1, 8, 10}
+
+def hit837 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {2}
+
+def hit838 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {2, 10}
+
+def hit839 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {2, 7}
+
+def hit840 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {2, 7, 10}
+
+def hit841 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {2, 8}
+
+def hit842 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {2, 8, 10}
+
+def hit843 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {10}
+
+def hit844 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {7}
+
+def hit845 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {7, 10}
+
+def hit846 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {8}
+
+def hit847 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {8, 10}
+
+def hit848 (q : Rates) : Prop :=
+  val q 1 {3, 4, 5, 6} < val q 1 {9}
+
+def hit849 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {0}
+
+def hit850 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {0, 1, 2}
+
+def hit851 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {0, 1, 5}
+
+def hit852 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {0, 2, 5}
+
+def hit853 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {1}
+
+def hit854 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {1, 2, 5}
+
+def hit855 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {2}
+
+def hit856 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {5}
+
+def hit857 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {10}
+
+def hit858 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {7}
+
+def hit859 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {8}
+
+def hit860 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6} < val q 1 {9}
+
+def hit861 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6, 10} < val q 1 {0, 1}
+
+def hit862 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6, 10} < val q 1 {0, 2}
+
+def hit863 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6, 10} < val q 1 {1, 2}
+
+def hit864 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6, 10} < val q 1 {5, 7}
+
+def hit865 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6, 10} < val q 1 {5, 8}
+
+def hit866 (q : Rates) : Prop :=
+  val q 1 {3, 4, 6, 10} < val q 1 {7, 8}
+
+def hit867 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {0}
+
+def hit868 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {0, 1}
+
+def hit869 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {0, 10}
+
+def hit870 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {1}
+
+def hit871 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {1, 10}
+
+def hit872 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {2}
+
+def hit873 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {5}
+
+def hit874 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {10}
+
+def hit875 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {6}
+
+def hit876 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {8}
+
+def hit877 (q : Rates) : Prop :=
+  val q 1 {3, 4, 7} < val q 1 {9}
+
+def hit878 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0}
+
+def hit879 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0, 1}
+
+def hit880 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0, 1, 2}
+
+def hit881 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0, 1, 4}
+
+def hit882 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0, 1, 5}
+
+def hit883 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0, 2, 4}
+
+def hit884 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0, 2, 5}
+
+def hit885 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {0, 5}
+
+def hit886 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {1}
+
+def hit887 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {1, 2, 4}
+
+def hit888 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {1, 2, 5}
+
+def hit889 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {1, 5}
+
+def hit890 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {2}
+
+def hit891 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {4}
+
+def hit892 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {5}
+
+def hit893 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {7}
+
+def hit894 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {8}
+
+def hit895 (q : Rates) : Prop :=
+  val q 1 {3, 6, 10} < val q 1 {9}
+
+def hit896 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {0}
+
+def hit897 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {0, 1}
+
+def hit898 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {0, 10}
+
+def hit899 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {1}
+
+def hit900 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {1, 4, 5}
+
+def hit901 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {1, 4, 10}
+
+def hit902 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {1, 5, 10}
+
+def hit903 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {1, 10}
+
+def hit904 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {2}
+
+def hit905 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {4}
+
+def hit906 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {4, 5, 10}
+
+def hit907 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {5}
+
+def hit908 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {10}
+
+def hit909 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {6}
+
+def hit910 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {8}
+
+def hit911 (q : Rates) : Prop :=
+  val q 1 {3, 7} < val q 1 {9}
+
+def hit912 (q : Rates) : Prop :=
+  val q 1 {3, 7, 8} < val q 1 {0}
+
+def hit913 (q : Rates) : Prop :=
+  val q 1 {3, 7, 8} < val q 1 {1, 2, 4, 5}
+
+def hit914 (q : Rates) : Prop :=
+  val q 1 {3, 7, 8} < val q 1 {1, 2, 4, 6}
+
+def hit915 (q : Rates) : Prop :=
+  val q 1 {3, 7, 8} < val q 1 {1, 2, 5, 6}
+
+def hit916 (q : Rates) : Prop :=
+  val q 1 {3, 7, 8} < val q 1 {1, 4, 5, 6}
+
+def hit917 (q : Rates) : Prop :=
+  val q 1 {3, 7, 8} < val q 1 {2, 4, 5, 6}
+
+def hit918 (q : Rates) : Prop :=
+  val q 1 {3, 7, 8} < val q 1 {10}
+
+def hit919 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {0}
+
+def hit920 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {0, 1}
+
+def hit921 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {0, 1, 2}
+
+def hit922 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {0, 1, 6}
+
+def hit923 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {0, 2}
+
+def hit924 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {0, 2, 6}
+
+def hit925 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {0, 10}
+
+def hit926 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {1}
+
+def hit927 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {1, 2, 4}
+
+def hit928 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {1, 2, 6}
+
+def hit929 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {1, 2, 7}
+
+def hit930 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {1, 4, 7}
+
+def hit931 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {1, 10}
+
+def hit932 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {2}
+
+def hit933 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {2, 4, 5}
+
+def hit934 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {2, 4, 10}
+
+def hit935 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {2, 4, 7}
+
+def hit936 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {2, 5, 10}
+
+def hit937 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {2, 10}
+
+def hit938 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {4}
+
+def hit939 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {4, 5}
+
+def hit940 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {4, 5, 10}
+
+def hit941 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {4, 5, 7}
+
+def hit942 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {4, 10}
+
+def hit943 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {4, 7}
+
+def hit944 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {4, 7, 10}
+
+def hit945 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {5}
+
+def hit946 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {5, 7}
+
+def hit947 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {5, 7, 10}
+
+def hit948 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {10}
+
+def hit949 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {6}
+
+def hit950 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {7}
+
+def hit951 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {7, 10}
+
+def hit952 (q : Rates) : Prop :=
+  val q 1 {3, 8} < val q 1 {9}
+
+def hit953 (q : Rates) : Prop :=
+  val q 1 {3, 8, 10} < val q 1 {0}
+
+def hit954 (q : Rates) : Prop :=
+  val q 1 {3, 8, 10} < val q 1 {1, 2, 4, 5}
+
+def hit955 (q : Rates) : Prop :=
+  val q 1 {3, 8, 10} < val q 1 {1, 2, 4, 6}
+
+def hit956 (q : Rates) : Prop :=
+  val q 1 {3, 8, 10} < val q 1 {1, 2, 5, 6}
+
+def hit957 (q : Rates) : Prop :=
+  val q 1 {3, 8, 10} < val q 1 {1, 4, 5, 6}
+
+def hit958 (q : Rates) : Prop :=
+  val q 1 {3, 8, 10} < val q 1 {2, 4, 5, 6}
+
+def hit959 (q : Rates) : Prop :=
+  val q 1 {3, 8, 10} < val q 1 {7}
+
+def hit960 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {0}
+
+def hit961 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {0, 2}
+
+def hit962 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {0, 10}
+
+def hit963 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {1, 2, 3, 5}
+
+def hit964 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {1, 2, 3, 6}
+
+def hit965 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {1, 2, 5, 6}
+
+def hit966 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {1, 3, 5}
+
+def hit967 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {1, 3, 5, 6}
+
+def hit968 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {1, 3, 6}
+
+def hit969 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {1, 5, 6}
+
+def hit970 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {2, 3, 5, 6}
+
+def hit971 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {2, 10}
+
+def hit972 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {3, 5, 6}
+
+def hit973 (q : Rates) : Prop :=
+  val q 1 {4, 7, 8} < val q 1 {10}
+
+def hit974 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {0}
+
+def hit975 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {0, 2}
+
+def hit976 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {0, 10}
+
+def hit977 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {1}
+
+def hit978 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {2}
+
+def hit979 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {2, 10}
+
+def hit980 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {3}
+
+def hit981 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {3, 10}
+
+def hit982 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {3, 7}
+
+def hit983 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {5}
+
+def hit984 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {10}
+
+def hit985 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {6}
+
+def hit986 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {7}
+
+def hit987 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {7, 10}
+
+def hit988 (q : Rates) : Prop :=
+  val q 1 {4, 8} < val q 1 {9}
+
+def hit989 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {0}
+
+def hit990 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {0, 1}
+
+def hit991 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {0, 2}
+
+def hit992 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {1, 2}
+
+def hit993 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {1, 2, 3, 4}
+
+def hit994 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {1, 2, 3, 6}
+
+def hit995 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {1, 2, 4, 6}
+
+def hit996 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {1, 3, 4, 6}
+
+def hit997 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {2, 3, 4, 6}
+
+def hit998 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {3, 4, 10}
+
+def hit999 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {3, 4, 6}
+
+def hit1000 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {3, 6, 10}
+
+def hit1001 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {4, 6, 10}
+
+def hit1002 (q : Rates) : Prop :=
+  val q 1 {5, 7, 8} < val q 1 {10}
+
+def hit1003 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {0}
+
+def hit1004 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {1}
+
+def hit1005 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {2}
+
+def hit1006 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {3}
+
+def hit1007 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {3, 4, 5}
+
+def hit1008 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {3, 4, 10}
+
+def hit1009 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {3, 5, 10}
+
+def hit1010 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {4}
+
+def hit1011 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {4, 5, 10}
+
+def hit1012 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {5}
+
+def hit1013 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {10}
+
+def hit1014 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {8}
+
+def hit1015 (q : Rates) : Prop :=
+  val q 1 {6, 7} < val q 1 {9}
+
+def hit1016 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {0}
+
+def hit1017 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {0, 1}
+
+def hit1018 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {0, 2}
+
+def hit1019 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {0, 10}
+
+def hit1020 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1}
+
+def hit1021 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 2}
+
+def hit1022 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 2, 3}
+
+def hit1023 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 2, 3, 4}
+
+def hit1024 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 2, 3, 5}
+
+def hit1025 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 2, 4}
+
+def hit1026 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 2, 4, 5}
+
+def hit1027 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 2, 5}
+
+def hit1028 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 3}
+
+def hit1029 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 3, 4}
+
+def hit1030 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 3, 4, 5}
+
+def hit1031 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 3, 5}
+
+def hit1032 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 4, 5}
+
+def hit1033 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 5}
+
+def hit1034 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {1, 10}
+
+def hit1035 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {2}
+
+def hit1036 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {2, 3}
+
+def hit1037 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {2, 3, 4}
+
+def hit1038 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {2, 3, 4, 5}
+
+def hit1039 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {2, 3, 5}
+
+def hit1040 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {2, 4, 5}
+
+def hit1041 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {2, 10}
+
+def hit1042 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {3}
+
+def hit1043 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {3, 4, 5}
+
+def hit1044 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {3, 5}
+
+def hit1045 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {4}
+
+def hit1046 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {5}
+
+def hit1047 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {10}
+
+def hit1048 (q : Rates) : Prop :=
+  val q 1 {6, 7, 8} < val q 1 {9}
+
+def hit1049 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {0}
+
+def hit1050 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {1}
+
+def hit1051 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {2}
+
+def hit1052 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {3}
+
+def hit1053 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {3, 4, 5}
+
+def hit1054 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {3, 4, 10}
+
+def hit1055 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {3, 5, 10}
+
+def hit1056 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {4}
+
+def hit1057 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {4, 5, 10}
+
+def hit1058 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {5}
+
+def hit1059 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {10}
+
+def hit1060 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {7}
+
+def hit1061 (q : Rates) : Prop :=
+  val q 1 {6, 8} < val q 1 {9}
+
+def hit1062 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0}
+
+def hit1063 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 1}
+
+def hit1064 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 1, 2}
+
+def hit1065 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 1, 5}
+
+def hit1066 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 1, 6}
+
+def hit1067 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 2}
+
+def hit1068 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 2, 5}
+
+def hit1069 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 2, 6}
+
+def hit1070 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 4}
+
+def hit1071 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 5}
+
+def hit1072 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 10}
+
+def hit1073 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {0, 6}
+
+def hit1074 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1}
+
+def hit1075 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2}
+
+def hit1076 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 3}
+
+def hit1077 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 3, 4}
+
+def hit1078 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 3, 5}
+
+def hit1079 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 3, 6}
+
+def hit1080 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 4}
+
+def hit1081 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 4, 5}
+
+def hit1082 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 4, 6}
+
+def hit1083 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 5}
+
+def hit1084 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 5, 6}
+
+def hit1085 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 10}
+
+def hit1086 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 2, 6}
+
+def hit1087 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3}
+
+def hit1088 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3, 4}
+
+def hit1089 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3, 4, 5}
+
+def hit1090 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3, 4, 6}
+
+def hit1091 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3, 5}
+
+def hit1092 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3, 5, 6}
+
+def hit1093 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3, 10}
+
+def hit1094 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 3, 6}
+
+def hit1095 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 4}
+
+def hit1096 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 4, 5}
+
+def hit1097 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 4, 5, 6}
+
+def hit1098 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 4, 10}
+
+def hit1099 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 4, 6}
+
+def hit1100 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 5}
+
+def hit1101 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 5, 10}
+
+def hit1102 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 5, 6}
+
+def hit1103 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 10}
+
+def hit1104 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {1, 6}
+
+def hit1105 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2}
+
+def hit1106 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3}
+
+def hit1107 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 4}
+
+def hit1108 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 4, 5}
+
+def hit1109 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 4, 10}
+
+def hit1110 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 4, 6}
+
+def hit1111 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 5}
+
+def hit1112 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 5, 10}
+
+def hit1113 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 5, 6}
+
+def hit1114 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 10}
+
+def hit1115 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 3, 6}
+
+def hit1116 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 4}
+
+def hit1117 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 4, 5}
+
+def hit1118 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 4, 5, 10}
+
+def hit1119 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 4, 5, 6}
+
+def hit1120 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 4, 10}
+
+def hit1121 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 4, 6}
+
+def hit1122 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 5}
+
+def hit1123 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 5, 10}
+
+def hit1124 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 5, 6}
+
+def hit1125 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 10}
+
+def hit1126 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {2, 6}
+
+def hit1127 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3}
+
+def hit1128 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 4}
+
+def hit1129 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 4, 5}
+
+def hit1130 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 4, 5, 10}
+
+def hit1131 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 4, 5, 6}
+
+def hit1132 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 4, 10}
+
+def hit1133 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 4, 6}
+
+def hit1134 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 4, 6, 10}
+
+def hit1135 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 5}
+
+def hit1136 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 5, 10}
+
+def hit1137 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 5, 6}
+
+def hit1138 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 5, 6, 10}
+
+def hit1139 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 10}
+
+def hit1140 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 6}
+
+def hit1141 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {3, 6, 10}
+
+def hit1142 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4}
+
+def hit1143 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4, 5}
+
+def hit1144 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4, 5, 10}
+
+def hit1145 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4, 5, 6}
+
+def hit1146 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4, 5, 6, 10}
+
+def hit1147 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4, 10}
+
+def hit1148 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4, 6}
+
+def hit1149 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {4, 6, 10}
+
+def hit1150 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {5}
+
+def hit1151 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {5, 10}
+
+def hit1152 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {5, 6, 10}
+
+def hit1153 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {10}
+
+def hit1154 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {6}
+
+def hit1155 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {6, 10}
+
+def hit1156 (q : Rates) : Prop :=
+  val q 1 {7, 8} < val q 1 {9}
+
+def hit1157 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0}
+
+def hit1158 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 1}
+
+def hit1159 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 1, 2}
+
+def hit1160 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 1, 4}
+
+def hit1161 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 1, 5}
+
+def hit1162 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 1, 6}
+
+def hit1163 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 2}
+
+def hit1164 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 2, 4}
+
+def hit1165 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 2, 5}
+
+def hit1166 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 2, 6}
+
+def hit1167 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 5}
+
+def hit1168 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 10}
+
+def hit1169 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {0, 6}
+
+def hit1170 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1}
+
+def hit1171 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 3, 4}
+
+def hit1172 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 3, 6}
+
+def hit1173 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 4}
+
+def hit1174 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 4, 5}
+
+def hit1175 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 4, 6}
+
+def hit1176 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 5}
+
+def hit1177 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 5, 6}
+
+def hit1178 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 6}
+
+def hit1179 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 2, 7}
+
+def hit1180 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 3, 4, 6}
+
+def hit1181 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 4, 5, 6}
+
+def hit1182 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 5}
+
+def hit1183 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 10}
+
+def hit1184 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 6}
+
+def hit1185 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {1, 6, 7}
+
+def hit1186 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2}
+
+def hit1187 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 3, 4}
+
+def hit1188 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 3, 4, 6}
+
+def hit1189 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 3, 5}
+
+def hit1190 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 3, 10}
+
+def hit1191 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 4, 5}
+
+def hit1192 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 4, 5, 6}
+
+def hit1193 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 4, 10}
+
+def hit1194 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 5, 10}
+
+def hit1195 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 6}
+
+def hit1196 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {2, 6, 7}
+
+def hit1197 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3}
+
+def hit1198 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 4, 5}
+
+def hit1199 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 4, 10}
+
+def hit1200 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 4, 6}
+
+def hit1201 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 5, 10}
+
+def hit1202 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 5, 6}
+
+def hit1203 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 10}
+
+def hit1204 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 6}
+
+def hit1205 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 6, 10}
+
+def hit1206 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {3, 7}
+
+def hit1207 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {4}
+
+def hit1208 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {4, 5, 10}
+
+def hit1209 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {4, 6, 10}
+
+def hit1210 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {5}
+
+def hit1211 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {5, 10}
+
+def hit1212 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {5, 6, 10}
+
+def hit1213 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {5, 8}
+
+def hit1214 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {10}
+
+def hit1215 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {6}
+
+def hit1216 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {6, 10}
+
+def hit1217 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {7}
+
+def hit1218 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {7, 10}
+
+def hit1219 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {8}
+
+def hit1220 (q : Rates) : Prop :=
+  val q 1 {9} < val q 1 {8, 10}
+
+def hit1221 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3}
+
+def hit1222 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3, 4, 5}
+
+def hit1223 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3, 4, 5, 10}
+
+def hit1224 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3, 4, 5, 6}
+
+def hit1225 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3, 4, 10}
+
+def hit1226 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3, 4, 6, 10}
+
+def hit1227 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3, 5, 10}
+
+def hit1228 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {3, 5, 6, 10}
+
+def hit1229 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {4}
+
+def hit1230 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {4, 5, 10}
+
+def hit1231 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {4, 5, 6, 10}
+
+def hit1232 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {5}
+
+def hit1233 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {10}
+
+def hit1234 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {6}
+
+def hit1235 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {7}
+
+def hit1236 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {8}
+
+def hit1237 (q : Rates) : Prop :=
+  val q 2 {0, 1, 2} < val q 2 {9}
+
+def hit1238 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {2}
+
+def hit1239 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {3}
+
+def hit1240 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {3, 5, 10}
+
+def hit1241 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {3, 5, 6}
+
+def hit1242 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {3, 10}
+
+def hit1243 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {3, 6}
+
+def hit1244 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {3, 6, 10}
+
+def hit1245 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {5}
+
+def hit1246 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {5, 6, 10}
+
+def hit1247 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {10}
+
+def hit1248 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {6}
+
+def hit1249 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {6, 10}
+
+def hit1250 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {7}
+
+def hit1251 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {8}
+
+def hit1252 (q : Rates) : Prop :=
+  val q 2 {0, 1, 4} < val q 2 {9}
+
+def hit1253 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {2}
+
+def hit1254 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {2, 3, 4}
+
+def hit1255 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {2, 3, 10}
+
+def hit1256 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {2, 4, 10}
+
+def hit1257 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {3}
+
+def hit1258 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {3, 4, 10}
+
+def hit1259 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {3, 4, 6}
+
+def hit1260 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {3, 10}
+
+def hit1261 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {3, 6}
+
+def hit1262 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {3, 6, 10}
+
+def hit1263 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {4}
+
+def hit1264 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {4, 6, 10}
+
+def hit1265 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {10}
+
+def hit1266 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {6}
+
+def hit1267 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {6, 10}
+
+def hit1268 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {7}
+
+def hit1269 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {8}
+
+def hit1270 (q : Rates) : Prop :=
+  val q 2 {0, 1, 5} < val q 2 {9}
+
+def hit1271 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2}
+
+def hit1272 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 3}
+
+def hit1273 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 3, 4}
+
+def hit1274 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 3, 4, 5}
+
+def hit1275 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 3, 4, 6}
+
+def hit1276 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 3, 5}
+
+def hit1277 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 3, 5, 6}
+
+def hit1278 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 4}
+
+def hit1279 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 4, 5}
+
+def hit1280 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 4, 5, 6}
+
+def hit1281 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 4, 6}
+
+def hit1282 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 5}
+
+def hit1283 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 5, 6}
+
+def hit1284 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 7}
+
+def hit1285 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {2, 8}
+
+def hit1286 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3}
+
+def hit1287 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3, 4}
+
+def hit1288 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3, 4, 5}
+
+def hit1289 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3, 4, 5, 6}
+
+def hit1290 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3, 4, 6}
+
+def hit1291 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3, 5}
+
+def hit1292 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3, 5, 6}
+
+def hit1293 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {3, 7}
+
+def hit1294 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {4}
+
+def hit1295 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {4, 5}
+
+def hit1296 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {4, 5, 6}
+
+def hit1297 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {4, 7}
+
+def hit1298 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {5}
+
+def hit1299 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {5, 7}
+
+def hit1300 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {6}
+
+def hit1301 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {6, 7}
+
+def hit1302 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {6, 8}
+
+def hit1303 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {7}
+
+def hit1304 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {7, 8}
+
+def hit1305 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {8}
+
+def hit1306 (q : Rates) : Prop :=
+  val q 2 {0, 1, 10} < val q 2 {9}
+
+def hit1307 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {2}
+
+def hit1308 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {2, 3, 4, 5}
+
+def hit1309 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {2, 3, 4, 10}
+
+def hit1310 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {2, 3, 5, 10}
+
+def hit1311 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {2, 4, 5, 10}
+
+def hit1312 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {3}
+
+def hit1313 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {3, 4, 5}
+
+def hit1314 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {3, 4, 5, 10}
+
+def hit1315 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {3, 4, 10}
+
+def hit1316 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {3, 5, 10}
+
+def hit1317 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {4}
+
+def hit1318 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {4, 5, 10}
+
+def hit1319 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {5}
+
+def hit1320 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {10}
+
+def hit1321 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {7}
+
+def hit1322 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {8}
+
+def hit1323 (q : Rates) : Prop :=
+  val q 2 {0, 1, 6} < val q 2 {9}
+
+def hit1324 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {1}
+
+def hit1325 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {3}
+
+def hit1326 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {3, 5, 10}
+
+def hit1327 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {3, 5, 6}
+
+def hit1328 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {3, 6, 10}
+
+def hit1329 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {5}
+
+def hit1330 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {5, 6, 10}
+
+def hit1331 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {10}
+
+def hit1332 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {6}
+
+def hit1333 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {7}
+
+def hit1334 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {8}
+
+def hit1335 (q : Rates) : Prop :=
+  val q 2 {0, 2, 4} < val q 2 {9}
+
+def hit1336 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {1}
+
+def hit1337 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {3}
+
+def hit1338 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {3, 4, 10}
+
+def hit1339 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {3, 4, 6}
+
+def hit1340 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {3, 10}
+
+def hit1341 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {3, 6}
+
+def hit1342 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {3, 6, 10}
+
+def hit1343 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {4}
+
+def hit1344 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {4, 6, 10}
+
+def hit1345 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {10}
+
+def hit1346 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {6}
+
+def hit1347 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {6, 10}
+
+def hit1348 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {7}
+
+def hit1349 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {8}
+
+def hit1350 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5} < val q 2 {9}
+
+def hit1351 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5, 6} < val q 2 {1, 3}
+
+def hit1352 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5, 6} < val q 2 {1, 4}
+
+def hit1353 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5, 6} < val q 2 {3, 4}
+
+def hit1354 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5, 6} < val q 2 {7, 10}
+
+def hit1355 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5, 6} < val q 2 {7, 8}
+
+def hit1356 (q : Rates) : Prop :=
+  val q 2 {0, 2, 5, 6} < val q 2 {8, 10}
+
+def hit1357 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1}
+
+def hit1358 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 3}
+
+def hit1359 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 3, 4}
+
+def hit1360 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 3, 4, 5}
+
+def hit1361 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 3, 4, 6}
+
+def hit1362 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 3, 5}
+
+def hit1363 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 3, 5, 6}
+
+def hit1364 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 3, 6}
+
+def hit1365 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 4}
+
+def hit1366 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 4, 5}
+
+def hit1367 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 4, 5, 6}
+
+def hit1368 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 4, 6}
+
+def hit1369 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 5}
+
+def hit1370 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 5, 6}
+
+def hit1371 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 7}
+
+def hit1372 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {1, 8}
+
+def hit1373 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {3}
+
+def hit1374 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {3, 4}
+
+def hit1375 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {3, 4, 5}
+
+def hit1376 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {3, 4, 5, 6}
+
+def hit1377 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {3, 4, 6}
+
+def hit1378 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {3, 5, 6}
+
+def hit1379 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {4}
+
+def hit1380 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {4, 5}
+
+def hit1381 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {4, 5, 6}
+
+def hit1382 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {4, 7}
+
+def hit1383 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {4, 8}
+
+def hit1384 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {5}
+
+def hit1385 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {5, 7}
+
+def hit1386 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {5, 8}
+
+def hit1387 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {6}
+
+def hit1388 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {6, 7}
+
+def hit1389 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {6, 8}
+
+def hit1390 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {7}
+
+def hit1391 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {7, 8}
+
+def hit1392 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {8}
+
+def hit1393 (q : Rates) : Prop :=
+  val q 2 {0, 2, 10} < val q 2 {9}
+
+def hit1394 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {1}
+
+def hit1395 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {3}
+
+def hit1396 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {3, 4, 5}
+
+def hit1397 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {3, 4, 10}
+
+def hit1398 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {3, 5, 10}
+
+def hit1399 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {4}
+
+def hit1400 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {4, 5, 10}
+
+def hit1401 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {5}
+
+def hit1402 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {10}
+
+def hit1403 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {7}
+
+def hit1404 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {8}
+
+def hit1405 (q : Rates) : Prop :=
+  val q 2 {0, 2, 6} < val q 2 {9}
+
+def hit1406 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {1}
+
+def hit1407 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {1, 4, 5}
+
+def hit1408 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {1, 4, 10}
+
+def hit1409 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {1, 5, 10}
+
+def hit1410 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {2}
+
+def hit1411 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {4}
+
+def hit1412 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {4, 5, 10}
+
+def hit1413 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {4, 5, 6}
+
+def hit1414 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {4, 6, 10}
+
+def hit1415 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {5}
+
+def hit1416 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {5, 6, 10}
+
+def hit1417 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {10}
+
+def hit1418 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {6}
+
+def hit1419 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {7}
+
+def hit1420 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {8}
+
+def hit1421 (q : Rates) : Prop :=
+  val q 2 {0, 3} < val q 2 {9}
+
+def hit1422 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {1}
+
+def hit1423 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {1, 3, 5}
+
+def hit1424 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {1, 3, 10}
+
+def hit1425 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {1, 5, 10}
+
+def hit1426 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {2}
+
+def hit1427 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {2, 3, 5}
+
+def hit1428 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {2, 3, 10}
+
+def hit1429 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {2, 5, 10}
+
+def hit1430 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {3}
+
+def hit1431 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {3, 5, 10}
+
+def hit1432 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {3, 5, 6}
+
+def hit1433 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {3, 6, 10}
+
+def hit1434 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {5}
+
+def hit1435 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {5, 6, 10}
+
+def hit1436 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {10}
+
+def hit1437 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {6}
+
+def hit1438 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {7}
+
+def hit1439 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {8}
+
+def hit1440 (q : Rates) : Prop :=
+  val q 2 {0, 4} < val q 2 {9}
+
+def hit1441 (q : Rates) : Prop :=
+  val q 2 {0, 4, 10} < val q 2 {1, 7}
+
+def hit1442 (q : Rates) : Prop :=
+  val q 2 {0, 4, 10} < val q 2 {1, 8}
+
+def hit1443 (q : Rates) : Prop :=
+  val q 2 {0, 4, 10} < val q 2 {2, 3, 5}
+
+def hit1444 (q : Rates) : Prop :=
+  val q 2 {0, 4, 10} < val q 2 {2, 3, 6}
+
+def hit1445 (q : Rates) : Prop :=
+  val q 2 {0, 4, 10} < val q 2 {2, 5, 6}
+
+def hit1446 (q : Rates) : Prop :=
+  val q 2 {0, 4, 10} < val q 2 {3, 5, 6}
+
+def hit1447 (q : Rates) : Prop :=
+  val q 2 {0, 4, 10} < val q 2 {7, 8}
+
+def hit1448 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1}
+
+def hit1449 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1, 2, 3}
+
+def hit1450 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1, 2, 10}
+
+def hit1451 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1, 3}
+
+def hit1452 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1, 3, 4}
+
+def hit1453 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1, 3, 10}
+
+def hit1454 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1, 4, 10}
+
+def hit1455 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {1, 10}
+
+def hit1456 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {2}
+
+def hit1457 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {2, 3, 10}
+
+def hit1458 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {3}
+
+def hit1459 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {3, 4, 10}
+
+def hit1460 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {3, 4, 6}
+
+def hit1461 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {3, 10}
+
+def hit1462 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {3, 6}
+
+def hit1463 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {3, 6, 10}
+
+def hit1464 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {4}
+
+def hit1465 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {4, 6, 10}
+
+def hit1466 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {10}
+
+def hit1467 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {6}
+
+def hit1468 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {6, 10}
+
+def hit1469 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {7}
+
+def hit1470 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {8}
+
+def hit1471 (q : Rates) : Prop :=
+  val q 2 {0, 5} < val q 2 {9}
+
+def hit1472 (q : Rates) : Prop :=
+  val q 2 {0, 5, 10} < val q 2 {1, 7}
+
+def hit1473 (q : Rates) : Prop :=
+  val q 2 {0, 5, 10} < val q 2 {1, 8}
+
+def hit1474 (q : Rates) : Prop :=
+  val q 2 {0, 5, 10} < val q 2 {2, 3, 4}
+
+def hit1475 (q : Rates) : Prop :=
+  val q 2 {0, 5, 10} < val q 2 {2, 3, 6}
+
+def hit1476 (q : Rates) : Prop :=
+  val q 2 {0, 5, 10} < val q 2 {2, 4, 6}
+
+def hit1477 (q : Rates) : Prop :=
+  val q 2 {0, 5, 10} < val q 2 {3, 4, 6}
+
+def hit1478 (q : Rates) : Prop :=
+  val q 2 {0, 5, 10} < val q 2 {7, 8}
+
+def hit1479 (q : Rates) : Prop :=
+  val q 2 {0, 5, 6} < val q 2 {1, 7}
+
+def hit1480 (q : Rates) : Prop :=
+  val q 2 {0, 5, 6} < val q 2 {1, 8}
+
+def hit1481 (q : Rates) : Prop :=
+  val q 2 {0, 5, 6} < val q 2 {2, 3, 4}
+
+def hit1482 (q : Rates) : Prop :=
+  val q 2 {0, 5, 6} < val q 2 {2, 3, 10}
+
+def hit1483 (q : Rates) : Prop :=
+  val q 2 {0, 5, 6} < val q 2 {2, 4, 10}
+
+def hit1484 (q : Rates) : Prop :=
+  val q 2 {0, 5, 6} < val q 2 {3, 4, 10}
+
+def hit1485 (q : Rates) : Prop :=
+  val q 2 {0, 5, 6} < val q 2 {7, 8}
+
+def hit1486 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1}
+
+def hit1487 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2}
+
+def hit1488 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 3}
+
+def hit1489 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 3, 4}
+
+def hit1490 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 3, 5}
+
+def hit1491 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 3, 6}
+
+def hit1492 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 4}
+
+def hit1493 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 4, 5}
+
+def hit1494 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 4, 6}
+
+def hit1495 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 5}
+
+def hit1496 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 5, 6}
+
+def hit1497 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 6}
+
+def hit1498 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 2, 7}
+
+def hit1499 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 3}
+
+def hit1500 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 3, 4}
+
+def hit1501 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 3, 4, 5}
+
+def hit1502 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 3, 4, 6}
+
+def hit1503 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 3, 5}
+
+def hit1504 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 3, 5, 6}
+
+def hit1505 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 3, 6}
+
+def hit1506 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 4}
+
+def hit1507 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 4, 5}
+
+def hit1508 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 4, 5, 6}
+
+def hit1509 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 4, 6}
+
+def hit1510 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 4, 7}
+
+def hit1511 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 5}
+
+def hit1512 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 5, 6}
+
+def hit1513 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 6}
+
+def hit1514 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 7}
+
+def hit1515 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {1, 8}
+
+def hit1516 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2}
+
+def hit1517 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 3}
+
+def hit1518 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 3, 4}
+
+def hit1519 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 3, 4, 5}
+
+def hit1520 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 3, 4, 6}
+
+def hit1521 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 3, 5}
+
+def hit1522 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 3, 5, 6}
+
+def hit1523 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 3, 6}
+
+def hit1524 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 4}
+
+def hit1525 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 4, 5}
+
+def hit1526 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 4, 5, 6}
+
+def hit1527 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 4, 6}
+
+def hit1528 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 4, 7}
+
+def hit1529 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 5}
+
+def hit1530 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 5, 6}
+
+def hit1531 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 7}
+
+def hit1532 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {2, 8}
+
+def hit1533 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3}
+
+def hit1534 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 4}
+
+def hit1535 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 4, 5}
+
+def hit1536 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 4, 5, 6}
+
+def hit1537 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 4, 6}
+
+def hit1538 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 5}
+
+def hit1539 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 5, 6}
+
+def hit1540 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 6}
+
+def hit1541 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 7}
+
+def hit1542 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {3, 8}
+
+def hit1543 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {4}
+
+def hit1544 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {4, 7}
+
+def hit1545 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {4, 8}
+
+def hit1546 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {5}
+
+def hit1547 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {5, 7}
+
+def hit1548 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {5, 8}
+
+def hit1549 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {6}
+
+def hit1550 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {6, 7}
+
+def hit1551 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {6, 8}
+
+def hit1552 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {7}
+
+def hit1553 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {7, 8}
+
+def hit1554 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {8}
+
+def hit1555 (q : Rates) : Prop :=
+  val q 2 {0, 10} < val q 2 {9}
+
+def hit1556 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {1, 3, 4}
+
+def hit1557 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {1, 3, 5}
+
+def hit1558 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {1, 4, 5}
+
+def hit1559 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {1, 7}
+
+def hit1560 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {1, 8}
+
+def hit1561 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {2, 3, 4}
+
+def hit1562 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {2, 3, 5}
+
+def hit1563 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {2, 4, 5}
+
+def hit1564 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {2, 7}
+
+def hit1565 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {2, 8}
+
+def hit1566 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {3, 4, 5}
+
+def hit1567 (q : Rates) : Prop :=
+  val q 2 {0, 6, 10} < val q 2 {7, 8}
+
+def hit1568 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1}
+
+def hit1569 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2}
+
+def hit1570 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 3, 4}
+
+def hit1571 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 3, 6}
+
+def hit1572 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 4, 5}
+
+def hit1573 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 4, 6}
+
+def hit1574 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 5, 6}
+
+def hit1575 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 10}
+
+def hit1576 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 6}
+
+def hit1577 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 2, 8}
+
+def hit1578 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 3}
+
+def hit1579 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 3, 4, 6}
+
+def hit1580 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 4, 5, 6}
+
+def hit1581 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 10}
+
+def hit1582 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 6}
+
+def hit1583 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 6, 8}
+
+def hit1584 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 8}
+
+def hit1585 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {1, 8, 10}
+
+def hit1586 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2}
+
+def hit1587 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 3, 4, 6}
+
+def hit1588 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 4, 5}
+
+def hit1589 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 4, 5, 6}
+
+def hit1590 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 4, 10}
+
+def hit1591 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 5, 10}
+
+def hit1592 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 10}
+
+def hit1593 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 6, 8}
+
+def hit1594 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 8}
+
+def hit1595 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {2, 8, 10}
+
+def hit1596 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3}
+
+def hit1597 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3, 4, 5}
+
+def hit1598 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3, 4, 10}
+
+def hit1599 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3, 4, 6}
+
+def hit1600 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3, 5, 10}
+
+def hit1601 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3, 5, 6}
+
+def hit1602 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3, 10}
+
+def hit1603 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {3, 8}
+
+def hit1604 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {4}
+
+def hit1605 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {4, 5, 10}
+
+def hit1606 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {4, 5, 6}
+
+def hit1607 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {5}
+
+def hit1608 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {5, 10}
+
+def hit1609 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {5, 8}
+
+def hit1610 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {10}
+
+def hit1611 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {6}
+
+def hit1612 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {6, 8}
+
+def hit1613 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {8}
+
+def hit1614 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {8, 10}
+
+def hit1615 (q : Rates) : Prop :=
+  val q 2 {0, 7} < val q 2 {9}
+
+def hit1616 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1}
+
+def hit1617 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2}
+
+def hit1618 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 4, 5}
+
+def hit1619 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 4, 6}
+
+def hit1620 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 5, 6}
+
+def hit1621 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 5, 7}
+
+def hit1622 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 10}
+
+def hit1623 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 6}
+
+def hit1624 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 6, 7}
+
+def hit1625 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 2, 7}
+
+def hit1626 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 3, 4}
+
+def hit1627 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 3, 5}
+
+def hit1628 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 4, 5}
+
+def hit1629 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 4, 5, 6}
+
+def hit1630 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 4, 10}
+
+def hit1631 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 5, 10}
+
+def hit1632 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 5, 6, 7}
+
+def hit1633 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 10}
+
+def hit1634 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 6, 7}
+
+def hit1635 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 7}
+
+def hit1636 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {1, 7, 10}
+
+def hit1637 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2}
+
+def hit1638 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 3, 4}
+
+def hit1639 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 3, 10}
+
+def hit1640 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 4, 5, 6}
+
+def hit1641 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 4, 10}
+
+def hit1642 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 5, 6, 7}
+
+def hit1643 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 10}
+
+def hit1644 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 6, 7}
+
+def hit1645 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 7}
+
+def hit1646 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {2, 7, 10}
+
+def hit1647 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3}
+
+def hit1648 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 4}
+
+def hit1649 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 4, 5}
+
+def hit1650 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 4, 10}
+
+def hit1651 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 4, 6}
+
+def hit1652 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 5, 10}
+
+def hit1653 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 5, 6}
+
+def hit1654 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 10}
+
+def hit1655 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {3, 7}
+
+def hit1656 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {4}
+
+def hit1657 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {4, 5, 10}
+
+def hit1658 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {4, 5, 6}
+
+def hit1659 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {4, 10}
+
+def hit1660 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {5}
+
+def hit1661 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {10}
+
+def hit1662 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {6}
+
+def hit1663 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {6, 10}
+
+def hit1664 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {6, 7}
+
+def hit1665 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {7}
+
+def hit1666 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {7, 10}
+
+def hit1667 (q : Rates) : Prop :=
+  val q 2 {0, 8} < val q 2 {9}
+
+def hit1668 (q : Rates) : Prop :=
+  val q 2 {1, 2, 7, 10} < val q 2 {0}
+
+def hit1669 (q : Rates) : Prop :=
+  val q 2 {1, 2, 7, 10} < val q 2 {3, 4, 5}
+
+def hit1670 (q : Rates) : Prop :=
+  val q 2 {1, 2, 7, 10} < val q 2 {3, 4, 6}
+
+def hit1671 (q : Rates) : Prop :=
+  val q 2 {1, 2, 7, 10} < val q 2 {3, 5, 6}
+
+def hit1672 (q : Rates) : Prop :=
+  val q 2 {1, 2, 7, 10} < val q 2 {4, 5, 6}
+
+def hit1673 (q : Rates) : Prop :=
+  val q 2 {1, 2, 7, 10} < val q 2 {8}
+
+def hit1674 (q : Rates) : Prop :=
+  val q 2 {1, 7, 10} < val q 2 {0}
+
+def hit1675 (q : Rates) : Prop :=
+  val q 2 {1, 7, 10} < val q 2 {2, 3, 4, 5}
+
+def hit1676 (q : Rates) : Prop :=
+  val q 2 {1, 7, 10} < val q 2 {2, 3, 4, 6}
+
+def hit1677 (q : Rates) : Prop :=
+  val q 2 {1, 7, 10} < val q 2 {2, 3, 5, 6}
+
+def hit1678 (q : Rates) : Prop :=
+  val q 2 {1, 7, 10} < val q 2 {2, 4, 5, 6}
+
+def hit1679 (q : Rates) : Prop :=
+  val q 2 {1, 7, 10} < val q 2 {3, 4, 5, 6}
+
+def hit1680 (q : Rates) : Prop :=
+  val q 2 {1, 7, 10} < val q 2 {8}
+
+def hit1681 (q : Rates) : Prop :=
+  val q 2 {2, 3, 4, 5, 10} < val q 2 {0, 1}
+
+def hit1682 (q : Rates) : Prop :=
+  val q 2 {2, 3, 4, 5, 10} < val q 2 {0, 6}
+
+def hit1683 (q : Rates) : Prop :=
+  val q 2 {2, 3, 4, 5, 10} < val q 2 {1, 6}
+
+def hit1684 (q : Rates) : Prop :=
+  val q 2 {2, 3, 4, 5, 10} < val q 2 {7}
+
+def hit1685 (q : Rates) : Prop :=
+  val q 2 {2, 3, 4, 5, 10} < val q 2 {8}
+
+def hit1686 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {0}
+
+def hit1687 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {0, 1}
+
+def hit1688 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {0, 6}
+
+def hit1689 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {1}
+
+def hit1690 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {1, 6}
+
+def hit1691 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {4}
+
+def hit1692 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {5}
+
+def hit1693 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {6}
+
+def hit1694 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {7}
+
+def hit1695 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {8}
+
+def hit1696 (q : Rates) : Prop :=
+  val q 2 {2, 3, 10} < val q 2 {9}
+
+def hit1697 (q : Rates) : Prop :=
+  val q 2 {2, 4, 5, 10} < val q 2 {0}
+
+def hit1698 (q : Rates) : Prop :=
+  val q 2 {2, 4, 5, 10} < val q 2 {1}
+
+def hit1699 (q : Rates) : Prop :=
+  val q 2 {2, 4, 5, 10} < val q 2 {3}
+
+def hit1700 (q : Rates) : Prop :=
+  val q 2 {2, 4, 5, 10} < val q 2 {6}
+
+def hit1701 (q : Rates) : Prop :=
+  val q 2 {2, 4, 5, 10} < val q 2 {7}
+
+def hit1702 (q : Rates) : Prop :=
+  val q 2 {2, 4, 5, 10} < val q 2 {8}
+
+def hit1703 (q : Rates) : Prop :=
+  val q 2 {2, 4, 5, 10} < val q 2 {9}
+
+def hit1704 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {0}
+
+def hit1705 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {1}
+
+def hit1706 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {3}
+
+def hit1707 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {4}
+
+def hit1708 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {6}
+
+def hit1709 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {7}
+
+def hit1710 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {8}
+
+def hit1711 (q : Rates) : Prop :=
+  val q 2 {2, 5, 10} < val q 2 {9}
+
+def hit1712 (q : Rates) : Prop :=
+  val q 2 {2, 6, 7, 10} < val q 2 {0}
+
+def hit1713 (q : Rates) : Prop :=
+  val q 2 {2, 6, 7, 10} < val q 2 {1, 3, 4}
+
+def hit1714 (q : Rates) : Prop :=
+  val q 2 {2, 6, 7, 10} < val q 2 {1, 3, 5}
+
+def hit1715 (q : Rates) : Prop :=
+  val q 2 {2, 6, 7, 10} < val q 2 {1, 4, 5}
+
+def hit1716 (q : Rates) : Prop :=
+  val q 2 {2, 6, 7, 10} < val q 2 {3, 4, 5}
+
+def hit1717 (q : Rates) : Prop :=
+  val q 2 {2, 6, 7, 10} < val q 2 {8}
+
+def hit1718 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {0}
+
+def hit1719 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {1}
+
+def hit1720 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {3}
+
+def hit1721 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {3, 4, 5}
+
+def hit1722 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {3, 4, 6}
+
+def hit1723 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {3, 5, 6}
+
+def hit1724 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {4}
+
+def hit1725 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {4, 5, 6}
+
+def hit1726 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {5}
+
+def hit1727 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {6}
+
+def hit1728 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {8}
+
+def hit1729 (q : Rates) : Prop :=
+  val q 2 {2, 7, 10} < val q 2 {9}
+
+def hit1730 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {0, 5}
+
+def hit1731 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {0, 10}
+
+def hit1732 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {0, 6}
+
+def hit1733 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {1, 3, 4}
+
+def hit1734 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {1, 3, 5}
+
+def hit1735 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {1, 3, 6}
+
+def hit1736 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {1, 4, 5}
+
+def hit1737 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {1, 4, 6}
+
+def hit1738 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {3, 4, 5}
+
+def hit1739 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {3, 4, 6}
+
+def hit1740 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {5, 10}
+
+def hit1741 (q : Rates) : Prop :=
+  val q 2 {2, 7, 8} < val q 2 {6, 10}
+
+def hit1742 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {0}
+
+def hit1743 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {0, 1}
+
+def hit1744 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {0, 1, 2}
+
+def hit1745 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {0, 1, 6}
+
+def hit1746 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {0, 2, 6}
+
+def hit1747 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {0, 6}
+
+def hit1748 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {1}
+
+def hit1749 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {1, 2, 6}
+
+def hit1750 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {1, 6}
+
+def hit1751 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {2}
+
+def hit1752 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {6}
+
+def hit1753 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {7}
+
+def hit1754 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {8}
+
+def hit1755 (q : Rates) : Prop :=
+  val q 2 {3, 4, 5, 10} < val q 2 {9}
+
+def hit1756 (q : Rates) : Prop :=
+  val q 2 {3, 4, 6, 10} < val q 2 {0, 1}
+
+def hit1757 (q : Rates) : Prop :=
+  val q 2 {3, 4, 6, 10} < val q 2 {0, 2}
+
+def hit1758 (q : Rates) : Prop :=
+  val q 2 {3, 4, 6, 10} < val q 2 {1, 2}
+
+def hit1759 (q : Rates) : Prop :=
+  val q 2 {3, 4, 6, 10} < val q 2 {5, 7}
+
+def hit1760 (q : Rates) : Prop :=
+  val q 2 {3, 4, 6, 10} < val q 2 {5, 8}
+
+def hit1761 (q : Rates) : Prop :=
+  val q 2 {3, 4, 6, 10} < val q 2 {7, 8}
+
+def hit1762 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {0}
+
+def hit1763 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {0, 1}
+
+def hit1764 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {0, 1, 2}
+
+def hit1765 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {0, 1, 5}
+
+def hit1766 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {0, 2, 5}
+
+def hit1767 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {0, 5}
+
+def hit1768 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {1}
+
+def hit1769 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {1, 2, 5}
+
+def hit1770 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {1, 5}
+
+def hit1771 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {2}
+
+def hit1772 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {4}
+
+def hit1773 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {5}
+
+def hit1774 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {7}
+
+def hit1775 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {8}
+
+def hit1776 (q : Rates) : Prop :=
+  val q 2 {3, 6, 10} < val q 2 {9}
+
+def hit1777 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {0}
+
+def hit1778 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {1}
+
+def hit1779 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {1, 2, 4, 5}
+
+def hit1780 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {1, 2, 4, 6}
+
+def hit1781 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {1, 2, 5, 6}
+
+def hit1782 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {1, 4, 5, 6}
+
+def hit1783 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {2}
+
+def hit1784 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {2, 4, 5, 6}
+
+def hit1785 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {4}
+
+def hit1786 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {5}
+
+def hit1787 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {6}
+
+def hit1788 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {8}
+
+def hit1789 (q : Rates) : Prop :=
+  val q 2 {3, 7, 10} < val q 2 {9}
+
+def hit1790 (q : Rates) : Prop :=
+  val q 2 {4, 5, 7, 10} < val q 2 {0, 1, 2}
+
+def hit1791 (q : Rates) : Prop :=
+  val q 2 {4, 5, 7, 10} < val q 2 {0, 1, 6}
+
+def hit1792 (q : Rates) : Prop :=
+  val q 2 {4, 5, 7, 10} < val q 2 {0, 2, 6}
+
+def hit1793 (q : Rates) : Prop :=
+  val q 2 {4, 5, 7, 10} < val q 2 {1, 2, 6}
+
+def hit1794 (q : Rates) : Prop :=
+  val q 2 {4, 5, 7, 10} < val q 2 {3}
+
+def hit1795 (q : Rates) : Prop :=
+  val q 2 {4, 5, 7, 10} < val q 2 {8}
+
+def hit1796 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {0}
+
+def hit1797 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {0, 1, 2}
+
+def hit1798 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {0, 1, 5}
+
+def hit1799 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {0, 2, 5}
+
+def hit1800 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {1}
+
+def hit1801 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {1, 2, 5}
+
+def hit1802 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {2}
+
+def hit1803 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {3}
+
+def hit1804 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {5}
+
+def hit1805 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {7}
+
+def hit1806 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {8}
+
+def hit1807 (q : Rates) : Prop :=
+  val q 2 {4, 6, 10} < val q 2 {9}
+
+def hit1808 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {0}
+
+def hit1809 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {1}
+
+def hit1810 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {1, 2, 3, 5}
+
+def hit1811 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {1, 2, 3, 6}
+
+def hit1812 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {1, 2, 5, 6}
+
+def hit1813 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {1, 3}
+
+def hit1814 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {1, 3, 5, 6}
+
+def hit1815 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {1, 6}
+
+def hit1816 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {2}
+
+def hit1817 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {2, 3, 5, 6}
+
+def hit1818 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {3}
+
+def hit1819 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {3, 6}
+
+def hit1820 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {5}
+
+def hit1821 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {6}
+
+def hit1822 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {8}
+
+def hit1823 (q : Rates) : Prop :=
+  val q 2 {4, 7, 10} < val q 2 {9}
+
+def hit1824 (q : Rates) : Prop :=
+  val q 2 {5, 6, 7, 10} < val q 2 {0}
+
+def hit1825 (q : Rates) : Prop :=
+  val q 2 {5, 6, 7, 10} < val q 2 {1, 2, 3}
+
+def hit1826 (q : Rates) : Prop :=
+  val q 2 {5, 6, 7, 10} < val q 2 {1, 2, 4}
+
+def hit1827 (q : Rates) : Prop :=
+  val q 2 {5, 6, 7, 10} < val q 2 {1, 3, 4}
+
+def hit1828 (q : Rates) : Prop :=
+  val q 2 {5, 6, 7, 10} < val q 2 {2, 3, 4}
+
+def hit1829 (q : Rates) : Prop :=
+  val q 2 {5, 6, 7, 10} < val q 2 {8}
+
+def hit1830 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {0}
+
+def hit1831 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {1}
+
+def hit1832 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {1, 3}
+
+def hit1833 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {1, 3, 4}
+
+def hit1834 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {1, 3, 6}
+
+def hit1835 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {1, 4, 6}
+
+def hit1836 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {1, 6}
+
+def hit1837 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {2}
+
+def hit1838 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {3}
+
+def hit1839 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {3, 4, 6}
+
+def hit1840 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {3, 6}
+
+def hit1841 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {4}
+
+def hit1842 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {6}
+
+def hit1843 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {8}
+
+def hit1844 (q : Rates) : Prop :=
+  val q 2 {5, 7, 10} < val q 2 {9}
+
+def hit1845 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {0, 1}
+
+def hit1846 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {0, 2}
+
+def hit1847 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {0, 10}
+
+def hit1848 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {1, 2}
+
+def hit1849 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {1, 3, 4}
+
+def hit1850 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {1, 3, 6}
+
+def hit1851 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {1, 4, 6}
+
+def hit1852 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {2, 10}
+
+def hit1853 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {3, 4, 10}
+
+def hit1854 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {3, 4, 6}
+
+def hit1855 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {3, 6, 10}
+
+def hit1856 (q : Rates) : Prop :=
+  val q 2 {5, 7, 8} < val q 2 {4, 6, 10}
+
+def hit1857 (q : Rates) : Prop :=
+  val q 2 {6, 7, 8} < val q 2 {0, 2}
+
+def hit1858 (q : Rates) : Prop :=
+  val q 2 {6, 7, 8} < val q 2 {0, 10}
+
+def hit1859 (q : Rates) : Prop :=
+  val q 2 {6, 7, 8} < val q 2 {1, 3, 4}
+
+def hit1860 (q : Rates) : Prop :=
+  val q 2 {6, 7, 8} < val q 2 {1, 3, 5}
+
+def hit1861 (q : Rates) : Prop :=
+  val q 2 {6, 7, 8} < val q 2 {1, 4, 5}
+
+def hit1862 (q : Rates) : Prop :=
+  val q 2 {6, 7, 8} < val q 2 {2, 10}
+
+def hit1863 (q : Rates) : Prop :=
+  val q 2 {6, 7, 8} < val q 2 {3, 4, 5}
+
+def hit1864 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0}
+
+def hit1865 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 1}
+
+def hit1866 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 1, 2}
+
+def hit1867 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 1, 4}
+
+def hit1868 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 1, 5}
+
+def hit1869 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 1, 6}
+
+def hit1870 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 2}
+
+def hit1871 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 2, 4}
+
+def hit1872 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 2, 5}
+
+def hit1873 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 2, 6}
+
+def hit1874 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 4}
+
+def hit1875 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 5}
+
+def hit1876 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {0, 6}
+
+def hit1877 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1}
+
+def hit1878 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 2, 4}
+
+def hit1879 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 2, 5}
+
+def hit1880 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 2, 6}
+
+def hit1881 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 3}
+
+def hit1882 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 3, 4}
+
+def hit1883 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 3, 6}
+
+def hit1884 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 4}
+
+def hit1885 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 4, 6}
+
+def hit1886 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 5}
+
+def hit1887 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {1, 6}
+
+def hit1888 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2}
+
+def hit1889 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 3, 4}
+
+def hit1890 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 3, 5}
+
+def hit1891 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 3, 10}
+
+def hit1892 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 3, 6}
+
+def hit1893 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 4, 5}
+
+def hit1894 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 4, 10}
+
+def hit1895 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 4, 6}
+
+def hit1896 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 5}
+
+def hit1897 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 5, 10}
+
+def hit1898 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {2, 6}
+
+def hit1899 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3}
+
+def hit1900 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 4}
+
+def hit1901 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 4, 5}
+
+def hit1902 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 4, 10}
+
+def hit1903 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 4, 6}
+
+def hit1904 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 5, 10}
+
+def hit1905 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 5, 6}
+
+def hit1906 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 10}
+
+def hit1907 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 6}
+
+def hit1908 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {3, 6, 10}
+
+def hit1909 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {4}
+
+def hit1910 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {4, 5, 10}
+
+def hit1911 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {4, 6}
+
+def hit1912 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {4, 6, 10}
+
+def hit1913 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {5}
+
+def hit1914 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {5, 6, 10}
+
+def hit1915 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {10}
+
+def hit1916 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {6}
+
+def hit1917 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {6, 10}
+
+def hit1918 (q : Rates) : Prop :=
+  val q 2 {7, 8} < val q 2 {9}
+
+def hit1919 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0}
+
+def hit1920 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 2}
+
+def hit1921 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 2, 4}
+
+def hit1922 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 2, 5}
+
+def hit1923 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 2, 6}
+
+def hit1924 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 4, 6}
+
+def hit1925 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 5}
+
+def hit1926 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 5, 6}
+
+def hit1927 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {0, 6}
+
+def hit1928 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 2, 4, 5}
+
+def hit1929 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 2, 4, 6}
+
+def hit1930 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 2, 5, 6}
+
+def hit1931 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 3}
+
+def hit1932 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 3, 4}
+
+def hit1933 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 3, 5}
+
+def hit1934 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 3, 6}
+
+def hit1935 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 4}
+
+def hit1936 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 4, 5}
+
+def hit1937 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 4, 5, 6}
+
+def hit1938 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 4, 6}
+
+def hit1939 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {1, 5}
+
+def hit1940 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {2, 4, 5, 6}
+
+def hit1941 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {2, 4, 6}
+
+def hit1942 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {2, 5}
+
+def hit1943 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {2, 5, 6}
+
+def hit1944 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {2, 6}
+
+def hit1945 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {3}
+
+def hit1946 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {3, 4}
+
+def hit1947 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {3, 4, 5}
+
+def hit1948 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {3, 4, 6}
+
+def hit1949 (q : Rates) : Prop :=
+  val q 2 {7, 8, 10} < val q 2 {3, 5}
+
+def hit1950 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {3}
+
+def hit1951 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {3, 4, 5}
+
+def hit1952 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {3, 4, 10}
+
+def hit1953 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {3, 5, 10}
+
+def hit1954 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {4, 5, 10}
+
+def hit1955 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {4, 5, 7}
+
+def hit1956 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {4, 7, 10}
+
+def hit1957 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {5, 7, 10}
+
+def hit1958 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {7}
+
+def hit1959 (q : Rates) : Prop :=
+  val q 3 {0, 1, 2, 6} < val q 3 {8}
+
+def hit1960 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {2}
+
+def hit1961 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {2, 3, 4}
+
+def hit1962 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {2, 3, 10}
+
+def hit1963 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {2, 3, 6}
+
+def hit1964 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {2, 4, 10}
+
+def hit1965 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {2, 4, 6}
+
+def hit1966 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {3}
+
+def hit1967 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {3, 4, 10}
+
+def hit1968 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {3, 4, 6}
+
+def hit1969 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {3, 10}
+
+def hit1970 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {3, 6}
+
+def hit1971 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {4}
+
+def hit1972 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {10}
+
+def hit1973 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {6}
+
+def hit1974 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {6, 10}
+
+def hit1975 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {7}
+
+def hit1976 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {8}
+
+def hit1977 (q : Rates) : Prop :=
+  val q 3 {0, 1, 5} < val q 3 {9}
+
+def hit1978 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2}
+
+def hit1979 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 3}
+
+def hit1980 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 3, 4}
+
+def hit1981 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 3, 4, 5}
+
+def hit1982 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 3, 4, 10}
+
+def hit1983 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 3, 5}
+
+def hit1984 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 3, 5, 10}
+
+def hit1985 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 3, 10}
+
+def hit1986 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 4, 5}
+
+def hit1987 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 4, 5, 10}
+
+def hit1988 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 5, 10}
+
+def hit1989 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {2, 10}
+
+def hit1990 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {3}
+
+def hit1991 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {3, 4, 5}
+
+def hit1992 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {3, 4, 5, 10}
+
+def hit1993 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {3, 4, 10}
+
+def hit1994 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {3, 5, 10}
+
+def hit1995 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {3, 10}
+
+def hit1996 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {4}
+
+def hit1997 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {4, 5, 10}
+
+def hit1998 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {5}
+
+def hit1999 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {10}
+
+def hit2000 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {7}
+
+def hit2001 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {8}
+
+def hit2002 (q : Rates) : Prop :=
+  val q 3 {0, 1, 6} < val q 3 {9}
+
+def hit2003 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5} < val q 3 {1, 3, 4}
+
+def hit2004 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5} < val q 3 {1, 3, 6}
+
+def hit2005 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5} < val q 3 {1, 4, 6}
+
+def hit2006 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5} < val q 3 {3, 4, 6}
+
+def hit2007 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5} < val q 3 {7, 10}
+
+def hit2008 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5} < val q 3 {7, 8}
+
+def hit2009 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5} < val q 3 {8, 10}
+
+def hit2010 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5, 6} < val q 3 {1, 3}
+
+def hit2011 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5, 6} < val q 3 {1, 4}
+
+def hit2012 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5, 6} < val q 3 {3, 4}
+
+def hit2013 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5, 6} < val q 3 {7, 10}
+
+def hit2014 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5, 6} < val q 3 {7, 8}
+
+def hit2015 (q : Rates) : Prop :=
+  val q 3 {0, 2, 5, 6} < val q 3 {8, 10}
+
+def hit2016 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {1, 3, 4}
+
+def hit2017 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {1, 3, 5}
+
+def hit2018 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {1, 3, 6}
+
+def hit2019 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {1, 4, 5}
+
+def hit2020 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {1, 4, 6}
+
+def hit2021 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {3, 4, 5}
+
+def hit2022 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {3, 4, 6}
+
+def hit2023 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {5, 7}
+
+def hit2024 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {5, 8}
+
+def hit2025 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {6, 7}
+
+def hit2026 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {6, 8}
+
+def hit2027 (q : Rates) : Prop :=
+  val q 3 {0, 2, 10} < val q 3 {7, 8}
+
+def hit2028 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {1}
+
+def hit2029 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {2}
+
+def hit2030 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {2, 5}
+
+def hit2031 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {2, 10}
+
+def hit2032 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {3}
+
+def hit2033 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {5}
+
+def hit2034 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {5, 10}
+
+def hit2035 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {10}
+
+def hit2036 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {6}
+
+def hit2037 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {7}
+
+def hit2038 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {8}
+
+def hit2039 (q : Rates) : Prop :=
+  val q 3 {0, 4} < val q 3 {9}
+
+def hit2040 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {1}
+
+def hit2041 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {1, 3, 4}
+
+def hit2042 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {1, 3, 6}
+
+def hit2043 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {1, 4, 6}
+
+def hit2044 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {2}
+
+def hit2045 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {3}
+
+def hit2046 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {3, 4, 6}
+
+def hit2047 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {3, 10}
+
+def hit2048 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {3, 7}
+
+def hit2049 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {4}
+
+def hit2050 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {4, 10}
+
+def hit2051 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {4, 7}
+
+def hit2052 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {10}
+
+def hit2053 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {6}
+
+def hit2054 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {7}
+
+def hit2055 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {7, 10}
+
+def hit2056 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {8}
+
+def hit2057 (q : Rates) : Prop :=
+  val q 3 {0, 5} < val q 3 {9}
+
+def hit2058 (q : Rates) : Prop :=
+  val q 3 {0, 5, 10} < val q 3 {1, 3, 4}
+
+def hit2059 (q : Rates) : Prop :=
+  val q 3 {0, 5, 10} < val q 3 {1, 3, 6}
+
+def hit2060 (q : Rates) : Prop :=
+  val q 3 {0, 5, 10} < val q 3 {1, 4, 6}
+
+def hit2061 (q : Rates) : Prop :=
+  val q 3 {0, 5, 10} < val q 3 {2, 7}
+
+def hit2062 (q : Rates) : Prop :=
+  val q 3 {0, 5, 10} < val q 3 {2, 8}
+
+def hit2063 (q : Rates) : Prop :=
+  val q 3 {0, 5, 10} < val q 3 {3, 4, 6}
+
+def hit2064 (q : Rates) : Prop :=
+  val q 3 {0, 5, 10} < val q 3 {7, 8}
+
+def hit2065 (q : Rates) : Prop :=
+  val q 3 {0, 6, 10} < val q 3 {1, 3, 4}
+
+def hit2066 (q : Rates) : Prop :=
+  val q 3 {0, 6, 10} < val q 3 {1, 3, 5}
+
+def hit2067 (q : Rates) : Prop :=
+  val q 3 {0, 6, 10} < val q 3 {1, 4, 5}
+
+def hit2068 (q : Rates) : Prop :=
+  val q 3 {0, 6, 10} < val q 3 {2, 7}
+
+def hit2069 (q : Rates) : Prop :=
+  val q 3 {0, 6, 10} < val q 3 {2, 8}
+
+def hit2070 (q : Rates) : Prop :=
+  val q 3 {0, 6, 10} < val q 3 {3, 4, 5}
+
+def hit2071 (q : Rates) : Prop :=
+  val q 3 {0, 6, 10} < val q 3 {7, 8}
+
+def hit2072 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1}
+
+def hit2073 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1, 3}
+
+def hit2074 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1, 3, 4}
+
+def hit2075 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1, 3, 5}
+
+def hit2076 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1, 3, 6}
+
+def hit2077 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1, 4, 5}
+
+def hit2078 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1, 4, 6}
+
+def hit2079 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {1, 6}
+
+def hit2080 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {2}
+
+def hit2081 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {2, 10}
+
+def hit2082 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {2, 6, 10}
+
+def hit2083 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {2, 6, 7}
+
+def hit2084 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {2, 7}
+
+def hit2085 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {2, 7, 10}
+
+def hit2086 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {3}
+
+def hit2087 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {3, 4, 5}
+
+def hit2088 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {3, 4, 6}
+
+def hit2089 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {3, 5, 6}
+
+def hit2090 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {3, 6}
+
+def hit2091 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {4}
+
+def hit2092 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {4, 5, 6}
+
+def hit2093 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {4, 10}
+
+def hit2094 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {4, 7}
+
+def hit2095 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {5}
+
+def hit2096 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {5, 10}
+
+def hit2097 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {5, 7}
+
+def hit2098 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {10}
+
+def hit2099 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {6}
+
+def hit2100 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {6, 7, 10}
+
+def hit2101 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {7}
+
+def hit2102 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {7, 10}
+
+def hit2103 (q : Rates) : Prop :=
+  val q 3 {0, 8} < val q 3 {9}
+
+def hit2104 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 5} < val q 3 {0}
+
+def hit2105 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 5} < val q 3 {10}
+
+def hit2106 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 5} < val q 3 {6, 7}
+
+def hit2107 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 5} < val q 3 {6, 8}
+
+def hit2108 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 5} < val q 3 {7, 8}
+
+def hit2109 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {0}
+
+def hit2110 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {5}
+
+def hit2111 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {5, 7}
+
+def hit2112 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {5, 8}
+
+def hit2113 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {10}
+
+def hit2114 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {7}
+
+def hit2115 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {7, 8}
+
+def hit2116 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {8}
+
+def hit2117 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 4, 6} < val q 3 {9}
+
+def hit2118 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {0}
+
+def hit2119 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {4}
+
+def hit2120 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {4, 10}
+
+def hit2121 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {4, 7}
+
+def hit2122 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {4, 8}
+
+def hit2123 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {10}
+
+def hit2124 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {7}
+
+def hit2125 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {7, 10}
+
+def hit2126 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {7, 8}
+
+def hit2127 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {8}
+
+def hit2128 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 5, 6} < val q 3 {9}
+
+def hit2129 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 6} < val q 3 {0}
+
+def hit2130 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 6} < val q 3 {4}
+
+def hit2131 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 6} < val q 3 {5}
+
+def hit2132 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 6} < val q 3 {10}
+
+def hit2133 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 6} < val q 3 {7}
+
+def hit2134 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 6} < val q 3 {8}
+
+def hit2135 (q : Rates) : Prop :=
+  val q 3 {1, 2, 3, 6} < val q 3 {9}
+
+def hit2136 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5} < val q 3 {0}
+
+def hit2137 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5} < val q 3 {3}
+
+def hit2138 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5} < val q 3 {10}
+
+def hit2139 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5} < val q 3 {6}
+
+def hit2140 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5} < val q 3 {7}
+
+def hit2141 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5} < val q 3 {8}
+
+def hit2142 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5} < val q 3 {9}
+
+def hit2143 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {0}
+
+def hit2144 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {3}
+
+def hit2145 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {3, 7}
+
+def hit2146 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {3, 8}
+
+def hit2147 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {10}
+
+def hit2148 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {7}
+
+def hit2149 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {7, 8}
+
+def hit2150 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {8}
+
+def hit2151 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 5, 6} < val q 3 {9}
+
+def hit2152 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 6} < val q 3 {0}
+
+def hit2153 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 6} < val q 3 {3}
+
+def hit2154 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 6} < val q 3 {5}
+
+def hit2155 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 6} < val q 3 {10}
+
+def hit2156 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 6} < val q 3 {7}
+
+def hit2157 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 6} < val q 3 {8}
+
+def hit2158 (q : Rates) : Prop :=
+  val q 3 {1, 2, 4, 6} < val q 3 {9}
+
+def hit2159 (q : Rates) : Prop :=
+  val q 3 {1, 2, 7, 10} < val q 3 {0}
+
+def hit2160 (q : Rates) : Prop :=
+  val q 3 {1, 2, 7, 10} < val q 3 {3, 4, 5}
+
+def hit2161 (q : Rates) : Prop :=
+  val q 3 {1, 2, 7, 10} < val q 3 {3, 4, 6}
+
+def hit2162 (q : Rates) : Prop :=
+  val q 3 {1, 2, 7, 10} < val q 3 {3, 5, 6}
+
+def hit2163 (q : Rates) : Prop :=
+  val q 3 {1, 2, 7, 10} < val q 3 {4, 5, 6}
+
+def hit2164 (q : Rates) : Prop :=
+  val q 3 {1, 2, 7, 10} < val q 3 {8}
+
+def hit2165 (q : Rates) : Prop :=
+  val q 3 {1, 2, 8, 10} < val q 3 {0}
+
+def hit2166 (q : Rates) : Prop :=
+  val q 3 {1, 2, 8, 10} < val q 3 {3, 4, 5}
+
+def hit2167 (q : Rates) : Prop :=
+  val q 3 {1, 2, 8, 10} < val q 3 {3, 4, 6}
+
+def hit2168 (q : Rates) : Prop :=
+  val q 3 {1, 2, 8, 10} < val q 3 {3, 5, 6}
+
+def hit2169 (q : Rates) : Prop :=
+  val q 3 {1, 2, 8, 10} < val q 3 {4, 5, 6}
+
+def hit2170 (q : Rates) : Prop :=
+  val q 3 {1, 2, 8, 10} < val q 3 {7}
+
+def hit2171 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {0}
+
+def hit2172 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {0, 2}
+
+def hit2173 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {0, 10}
+
+def hit2174 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {2}
+
+def hit2175 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {2, 10}
+
+def hit2176 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {5}
+
+def hit2177 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {10}
+
+def hit2178 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {6}
+
+def hit2179 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {7}
+
+def hit2180 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {8}
+
+def hit2181 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4} < val q 3 {9}
+
+def hit2182 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5} < val q 3 {0, 2}
+
+def hit2183 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5} < val q 3 {0, 10}
+
+def hit2184 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5} < val q 3 {2, 10}
+
+def hit2185 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5} < val q 3 {6, 7}
+
+def hit2186 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5} < val q 3 {6, 8}
+
+def hit2187 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5} < val q 3 {7, 8}
+
+def hit2188 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5, 6} < val q 3 {0, 2}
+
+def hit2189 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5, 6} < val q 3 {0, 10}
+
+def hit2190 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5, 6} < val q 3 {2, 10}
+
+def hit2191 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5, 6} < val q 3 {7}
+
+def hit2192 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 5, 6} < val q 3 {8}
+
+def hit2193 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 10} < val q 3 {0}
+
+def hit2194 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 10} < val q 3 {2}
+
+def hit2195 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 10} < val q 3 {5}
+
+def hit2196 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 10} < val q 3 {6}
+
+def hit2197 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 10} < val q 3 {7}
+
+def hit2198 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 10} < val q 3 {8}
+
+def hit2199 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 10} < val q 3 {9}
+
+def hit2200 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 6} < val q 3 {0}
+
+def hit2201 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 6} < val q 3 {2}
+
+def hit2202 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 6} < val q 3 {5}
+
+def hit2203 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 6} < val q 3 {10}
+
+def hit2204 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 6} < val q 3 {7}
+
+def hit2205 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 6} < val q 3 {8}
+
+def hit2206 (q : Rates) : Prop :=
+  val q 3 {1, 3, 4, 6} < val q 3 {9}
+
+def hit2207 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {0}
+
+def hit2208 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {2}
+
+def hit2209 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {4}
+
+def hit2210 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {10}
+
+def hit2211 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {6}
+
+def hit2212 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {6, 7}
+
+def hit2213 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {6, 8}
+
+def hit2214 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {7}
+
+def hit2215 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {7, 8}
+
+def hit2216 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {8}
+
+def hit2217 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5} < val q 3 {9}
+
+def hit2218 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 10} < val q 3 {0}
+
+def hit2219 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 10} < val q 3 {2}
+
+def hit2220 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 10} < val q 3 {4}
+
+def hit2221 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 10} < val q 3 {6}
+
+def hit2222 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 10} < val q 3 {7}
+
+def hit2223 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 10} < val q 3 {8}
+
+def hit2224 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 10} < val q 3 {9}
+
+def hit2225 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 6} < val q 3 {0, 2}
+
+def hit2226 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 6} < val q 3 {0, 10}
+
+def hit2227 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 6} < val q 3 {2, 10}
+
+def hit2228 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 6} < val q 3 {4, 7}
+
+def hit2229 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 6} < val q 3 {4, 8}
+
+def hit2230 (q : Rates) : Prop :=
+  val q 3 {1, 3, 5, 6} < val q 3 {7, 8}
+
+def hit2231 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {0}
+
+def hit2232 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {2}
+
+def hit2233 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {4}
+
+def hit2234 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {5}
+
+def hit2235 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {6}
+
+def hit2236 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {7}
+
+def hit2237 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {8}
+
+def hit2238 (q : Rates) : Prop :=
+  val q 3 {1, 3, 10} < val q 3 {9}
+
+def hit2239 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {0}
+
+def hit2240 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {0, 2}
+
+def hit2241 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {0, 10}
+
+def hit2242 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {2}
+
+def hit2243 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {2, 10}
+
+def hit2244 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {3}
+
+def hit2245 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {10}
+
+def hit2246 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {7}
+
+def hit2247 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {8}
+
+def hit2248 (q : Rates) : Prop :=
+  val q 3 {1, 4, 5, 6} < val q 3 {9}
+
+def hit2249 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {0}
+
+def hit2250 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {2}
+
+def hit2251 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {3}
+
+def hit2252 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {3, 4, 5}
+
+def hit2253 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {3, 4, 6}
+
+def hit2254 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {3, 5, 6}
+
+def hit2255 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {4}
+
+def hit2256 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {4, 5, 6}
+
+def hit2257 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {5}
+
+def hit2258 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {6}
+
+def hit2259 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {8}
+
+def hit2260 (q : Rates) : Prop :=
+  val q 3 {1, 7, 10} < val q 3 {9}
+
+def hit2261 (q : Rates) : Prop :=
+  val q 3 {1, 7, 8} < val q 3 {0}
+
+def hit2262 (q : Rates) : Prop :=
+  val q 3 {1, 7, 8} < val q 3 {2, 3, 4, 5}
+
+def hit2263 (q : Rates) : Prop :=
+  val q 3 {1, 7, 8} < val q 3 {2, 3, 4, 6}
+
+def hit2264 (q : Rates) : Prop :=
+  val q 3 {1, 7, 8} < val q 3 {2, 3, 5, 6}
+
+def hit2265 (q : Rates) : Prop :=
+  val q 3 {1, 7, 8} < val q 3 {2, 4, 5, 6}
+
+def hit2266 (q : Rates) : Prop :=
+  val q 3 {1, 7, 8} < val q 3 {3, 4, 5, 6}
+
+def hit2267 (q : Rates) : Prop :=
+  val q 3 {1, 7, 8} < val q 3 {10}
+
+def hit2268 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {0}
+
+def hit2269 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {2}
+
+def hit2270 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {3}
+
+def hit2271 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {3, 4, 5}
+
+def hit2272 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {3, 4, 6}
+
+def hit2273 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {3, 5, 6}
+
+def hit2274 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {4}
+
+def hit2275 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {4, 5, 6}
+
+def hit2276 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {5}
+
+def hit2277 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {6}
+
+def hit2278 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {7}
+
+def hit2279 (q : Rates) : Prop :=
+  val q 3 {1, 8, 10} < val q 3 {9}
+
+def hit2280 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {0}
+
+def hit2281 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {0, 1}
+
+def hit2282 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {0, 10}
+
+def hit2283 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {1}
+
+def hit2284 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {1, 10}
+
+def hit2285 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {5}
+
+def hit2286 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {10}
+
+def hit2287 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {6}
+
+def hit2288 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {7}
+
+def hit2289 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {8}
+
+def hit2290 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4} < val q 3 {9}
+
+def hit2291 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {0}
+
+def hit2292 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {0, 10}
+
+def hit2293 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {0, 6}
+
+def hit2294 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {1}
+
+def hit2295 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {1, 7}
+
+def hit2296 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {1, 8}
+
+def hit2297 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {10}
+
+def hit2298 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {6}
+
+def hit2299 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {6, 10}
+
+def hit2300 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {7}
+
+def hit2301 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {7, 8}
+
+def hit2302 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {8}
+
+def hit2303 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5} < val q 3 {9}
+
+def hit2304 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 10} < val q 3 {0, 1}
+
+def hit2305 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 10} < val q 3 {0, 6}
+
+def hit2306 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 10} < val q 3 {1, 6}
+
+def hit2307 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 10} < val q 3 {7}
+
+def hit2308 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 10} < val q 3 {8}
+
+def hit2309 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {0}
+
+def hit2310 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {1, 10}
+
+def hit2311 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {1, 7}
+
+def hit2312 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {1, 8}
+
+def hit2313 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {10}
+
+def hit2314 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {7, 10}
+
+def hit2315 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {7, 8}
+
+def hit2316 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 5, 6} < val q 3 {8}
+
+def hit2317 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 10} < val q 3 {0, 5}
+
+def hit2318 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 10} < val q 3 {0, 6}
+
+def hit2319 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 10} < val q 3 {1, 7}
+
+def hit2320 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 10} < val q 3 {1, 8}
+
+def hit2321 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 10} < val q 3 {5, 6}
+
+def hit2322 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 10} < val q 3 {7, 8}
+
+def hit2323 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {0}
+
+def hit2324 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {1}
+
+def hit2325 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {1, 7}
+
+def hit2326 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {1, 8}
+
+def hit2327 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {5}
+
+def hit2328 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {10}
+
+def hit2329 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {7}
+
+def hit2330 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {7, 8}
+
+def hit2331 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {8}
+
+def hit2332 (q : Rates) : Prop :=
+  val q 3 {2, 3, 4, 6} < val q 3 {9}
+
+def hit2333 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {0}
+
+def hit2334 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {0, 1}
+
+def hit2335 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {0, 10}
+
+def hit2336 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {1}
+
+def hit2337 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {1, 10}
+
+def hit2338 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {4}
+
+def hit2339 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {10}
+
+def hit2340 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {6}
+
+def hit2341 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {7}
+
+def hit2342 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {8}
+
+def hit2343 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5} < val q 3 {9}
+
+def hit2344 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 10} < val q 3 {0}
+
+def hit2345 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 10} < val q 3 {1}
+
+def hit2346 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 10} < val q 3 {4}
+
+def hit2347 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 10} < val q 3 {6}
+
+def hit2348 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 10} < val q 3 {7}
+
+def hit2349 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 10} < val q 3 {8}
+
+def hit2350 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 10} < val q 3 {9}
+
+def hit2351 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 6} < val q 3 {0, 4}
+
+def hit2352 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 6} < val q 3 {0, 10}
+
+def hit2353 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 6} < val q 3 {1, 7}
+
+def hit2354 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 6} < val q 3 {1, 8}
+
+def hit2355 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 6} < val q 3 {4, 10}
+
+def hit2356 (q : Rates) : Prop :=
+  val q 3 {2, 3, 5, 6} < val q 3 {7, 8}
+
+def hit2357 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {0}
+
+def hit2358 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {0, 1}
+
+def hit2359 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {0, 10}
+
+def hit2360 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {1}
+
+def hit2361 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {1, 10}
+
+def hit2362 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {3}
+
+def hit2363 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {10}
+
+def hit2364 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {6}
+
+def hit2365 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {7}
+
+def hit2366 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {8}
+
+def hit2367 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5} < val q 3 {9}
+
+def hit2368 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {0}
+
+def hit2369 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {0, 1}
+
+def hit2370 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {0, 10}
+
+def hit2371 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {1}
+
+def hit2372 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {1, 10}
+
+def hit2373 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {3}
+
+def hit2374 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {10}
+
+def hit2375 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {7}
+
+def hit2376 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {8}
+
+def hit2377 (q : Rates) : Prop :=
+  val q 3 {2, 4, 5, 6} < val q 3 {9}
+
+def hit2378 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {0}
+
+def hit2379 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {1}
+
+def hit2380 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {3}
+
+def hit2381 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {3, 4, 5}
+
+def hit2382 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {3, 4, 6}
+
+def hit2383 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {3, 5, 6}
+
+def hit2384 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {4}
+
+def hit2385 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {4, 5, 6}
+
+def hit2386 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {5}
+
+def hit2387 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {6}
+
+def hit2388 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {8}
+
+def hit2389 (q : Rates) : Prop :=
+  val q 3 {2, 7, 10} < val q 3 {9}
+
+def hit2390 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {0}
+
+def hit2391 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {1}
+
+def hit2392 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {1, 3}
+
+def hit2393 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {1, 6}
+
+def hit2394 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {3}
+
+def hit2395 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {3, 6}
+
+def hit2396 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {4}
+
+def hit2397 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {5}
+
+def hit2398 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {10}
+
+def hit2399 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {6}
+
+def hit2400 (q : Rates) : Prop :=
+  val q 3 {2, 7, 8} < val q 3 {9}
+
+def hit2401 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {0}
+
+def hit2402 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {1}
+
+def hit2403 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {3}
+
+def hit2404 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {3, 4, 5}
+
+def hit2405 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {3, 4, 6}
+
+def hit2406 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {3, 5, 6}
+
+def hit2407 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {4}
+
+def hit2408 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {4, 5, 6}
+
+def hit2409 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {5}
+
+def hit2410 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {6}
+
+def hit2411 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {7}
+
+def hit2412 (q : Rates) : Prop :=
+  val q 3 {2, 8, 10} < val q 3 {9}
+
+def hit2413 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {0}
+
+def hit2414 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {0, 1}
+
+def hit2415 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {0, 1, 2}
+
+def hit2416 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {0, 1, 6}
+
+def hit2417 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {0, 2}
+
+def hit2418 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {0, 2, 6}
+
+def hit2419 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {0, 6}
+
+def hit2420 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1}
+
+def hit2421 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 2}
+
+def hit2422 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 2, 6}
+
+def hit2423 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 2, 7}
+
+def hit2424 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 2, 8}
+
+def hit2425 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 6}
+
+def hit2426 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 6, 7}
+
+def hit2427 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 6, 8}
+
+def hit2428 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 7}
+
+def hit2429 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {1, 8}
+
+def hit2430 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {2}
+
+def hit2431 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {2, 6}
+
+def hit2432 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {2, 6, 7}
+
+def hit2433 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {2, 6, 8}
+
+def hit2434 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {2, 7}
+
+def hit2435 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {2, 8}
+
+def hit2436 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {6}
+
+def hit2437 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {6, 8}
+
+def hit2438 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {7}
+
+def hit2439 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {8}
+
+def hit2440 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 10} < val q 3 {9}
+
+def hit2441 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {0}
+
+def hit2442 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {0, 1}
+
+def hit2443 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {0, 2}
+
+def hit2444 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {0, 10}
+
+def hit2445 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {1, 2, 10}
+
+def hit2446 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {1, 2, 7}
+
+def hit2447 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {1, 10}
+
+def hit2448 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {1, 7}
+
+def hit2449 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {1, 7, 10}
+
+def hit2450 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {1, 8}
+
+def hit2451 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {2, 10}
+
+def hit2452 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {2, 7}
+
+def hit2453 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {2, 7, 10}
+
+def hit2454 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {2, 8}
+
+def hit2455 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {7, 8}
+
+def hit2456 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6} < val q 3 {8}
+
+def hit2457 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6, 10} < val q 3 {0, 1}
+
+def hit2458 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6, 10} < val q 3 {0, 2}
+
+def hit2459 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6, 10} < val q 3 {1, 2}
+
+def hit2460 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6, 10} < val q 3 {7}
+
+def hit2461 (q : Rates) : Prop :=
+  val q 3 {3, 4, 5, 6, 10} < val q 3 {8}
+
+def hit2462 (q : Rates) : Prop :=
+  val q 3 {3, 4, 10} < val q 3 {0}
+
+def hit2463 (q : Rates) : Prop :=
+  val q 3 {3, 4, 10} < val q 3 {1, 2, 5, 6}
+
+def hit2464 (q : Rates) : Prop :=
+  val q 3 {3, 4, 10} < val q 3 {1, 2, 5, 7}
+
+def hit2465 (q : Rates) : Prop :=
+  val q 3 {3, 4, 10} < val q 3 {1, 2, 6, 7}
+
+def hit2466 (q : Rates) : Prop :=
+  val q 3 {3, 4, 10} < val q 3 {1, 5, 6, 7}
+
+def hit2467 (q : Rates) : Prop :=
+  val q 3 {3, 4, 10} < val q 3 {2, 5, 6, 7}
+
+def hit2468 (q : Rates) : Prop :=
+  val q 3 {3, 4, 10} < val q 3 {8}
+
+def hit2469 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {0}
+
+def hit2470 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {0, 1}
+
+def hit2471 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {0, 1, 2}
+
+def hit2472 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {0, 1, 5}
+
+def hit2473 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {0, 2}
+
+def hit2474 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {0, 2, 5}
+
+def hit2475 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {0, 5}
+
+def hit2476 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {1}
+
+def hit2477 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {1, 2, 5}
+
+def hit2478 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {1, 5}
+
+def hit2479 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {2}
+
+def hit2480 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {2, 5}
+
+def hit2481 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {5}
+
+def hit2482 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {7}
+
+def hit2483 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {8}
+
+def hit2484 (q : Rates) : Prop :=
+  val q 3 {3, 4, 6, 10} < val q 3 {9}
+
+def hit2485 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {0}
+
+def hit2486 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {0, 1}
+
+def hit2487 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {0, 1, 2}
+
+def hit2488 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {0, 1, 4}
+
+def hit2489 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {0, 2}
+
+def hit2490 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {0, 2, 4}
+
+def hit2491 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {0, 4}
+
+def hit2492 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {1}
+
+def hit2493 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {1, 2, 4}
+
+def hit2494 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {1, 4}
+
+def hit2495 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {2}
+
+def hit2496 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {2, 4}
+
+def hit2497 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {4}
+
+def hit2498 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {7}
+
+def hit2499 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {8}
+
+def hit2500 (q : Rates) : Prop :=
+  val q 3 {3, 5, 6, 10} < val q 3 {9}
+
+def hit2501 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0}
+
+def hit2502 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0, 1}
+
+def hit2503 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0, 1, 2}
+
+def hit2504 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0, 1, 5}
+
+def hit2505 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0, 2}
+
+def hit2506 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0, 2, 5}
+
+def hit2507 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0, 4}
+
+def hit2508 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {0, 5}
+
+def hit2509 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {1}
+
+def hit2510 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {1, 2, 5}
+
+def hit2511 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {1, 4}
+
+def hit2512 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {1, 5}
+
+def hit2513 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {2}
+
+def hit2514 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {2, 5}
+
+def hit2515 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {4}
+
+def hit2516 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {5}
+
+def hit2517 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {7}
+
+def hit2518 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {8}
+
+def hit2519 (q : Rates) : Prop :=
+  val q 3 {3, 6, 10} < val q 3 {9}
+
+def hit2520 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {0}
+
+def hit2521 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {0, 1}
+
+def hit2522 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {0, 10}
+
+def hit2523 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {1}
+
+def hit2524 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {1, 10}
+
+def hit2525 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {2}
+
+def hit2526 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {4}
+
+def hit2527 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {5}
+
+def hit2528 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {10}
+
+def hit2529 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {6}
+
+def hit2530 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {8}
+
+def hit2531 (q : Rates) : Prop :=
+  val q 3 {3, 7} < val q 3 {9}
+
+def hit2532 (q : Rates) : Prop :=
+  val q 3 {3, 7, 10} < val q 3 {0}
+
+def hit2533 (q : Rates) : Prop :=
+  val q 3 {3, 7, 10} < val q 3 {1, 2, 4, 5}
+
+def hit2534 (q : Rates) : Prop :=
+  val q 3 {3, 7, 10} < val q 3 {1, 2, 4, 6}
+
+def hit2535 (q : Rates) : Prop :=
+  val q 3 {3, 7, 10} < val q 3 {1, 2, 5, 6}
+
+def hit2536 (q : Rates) : Prop :=
+  val q 3 {3, 7, 10} < val q 3 {1, 4, 5, 6}
+
+def hit2537 (q : Rates) : Prop :=
+  val q 3 {3, 7, 10} < val q 3 {2, 4, 5, 6}
+
+def hit2538 (q : Rates) : Prop :=
+  val q 3 {3, 7, 10} < val q 3 {8}
+
+def hit2539 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {0}
+
+def hit2540 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {1}
+
+def hit2541 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {2}
+
+def hit2542 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {2, 4, 5}
+
+def hit2543 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {2, 4, 10}
+
+def hit2544 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {2, 5, 10}
+
+def hit2545 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {4}
+
+def hit2546 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {4, 5, 10}
+
+def hit2547 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {5}
+
+def hit2548 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {10}
+
+def hit2549 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {6}
+
+def hit2550 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {7}
+
+def hit2551 (q : Rates) : Prop :=
+  val q 3 {3, 8} < val q 3 {9}
+
+def hit2552 (q : Rates) : Prop :=
+  val q 3 {4, 5, 6, 10} < val q 3 {0}
+
+def hit2553 (q : Rates) : Prop :=
+  val q 3 {4, 5, 6, 10} < val q 3 {1}
+
+def hit2554 (q : Rates) : Prop :=
+  val q 3 {4, 5, 6, 10} < val q 3 {2}
+
+def hit2555 (q : Rates) : Prop :=
+  val q 3 {4, 5, 6, 10} < val q 3 {3}
+
+def hit2556 (q : Rates) : Prop :=
+  val q 3 {4, 5, 6, 10} < val q 3 {7}
+
+def hit2557 (q : Rates) : Prop :=
+  val q 3 {4, 5, 6, 10} < val q 3 {8}
+
+def hit2558 (q : Rates) : Prop :=
+  val q 3 {4, 5, 6, 10} < val q 3 {9}
+
+def hit2559 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {0}
+
+def hit2560 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {0, 1}
+
+def hit2561 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {0, 10}
+
+def hit2562 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {1}
+
+def hit2563 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {1, 10}
+
+def hit2564 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {2}
+
+def hit2565 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {3}
+
+def hit2566 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {10}
+
+def hit2567 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {6}
+
+def hit2568 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {8}
+
+def hit2569 (q : Rates) : Prop :=
+  val q 3 {4, 5, 7} < val q 3 {9}
+
+def hit2570 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {0}
+
+def hit2571 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {0, 2}
+
+def hit2572 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {0, 10}
+
+def hit2573 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {1}
+
+def hit2574 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {2}
+
+def hit2575 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {2, 10}
+
+def hit2576 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {3}
+
+def hit2577 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {5}
+
+def hit2578 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {10}
+
+def hit2579 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {6}
+
+def hit2580 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {8}
+
+def hit2581 (q : Rates) : Prop :=
+  val q 3 {4, 7} < val q 3 {9}
+
+def hit2582 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {0}
+
+def hit2583 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {1}
+
+def hit2584 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {1, 3}
+
+def hit2585 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {1, 6}
+
+def hit2586 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {2}
+
+def hit2587 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {3}
+
+def hit2588 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {3, 6}
+
+def hit2589 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {5}
+
+def hit2590 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {10}
+
+def hit2591 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {6}
+
+def hit2592 (q : Rates) : Prop :=
+  val q 3 {4, 7, 8} < val q 3 {9}
+
+def hit2593 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {0}
+
+def hit2594 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {0, 1}
+
+def hit2595 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {0, 10}
+
+def hit2596 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {1}
+
+def hit2597 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {1, 10}
+
+def hit2598 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {2}
+
+def hit2599 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {2, 3, 4}
+
+def hit2600 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {2, 3, 10}
+
+def hit2601 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {2, 4, 10}
+
+def hit2602 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {3}
+
+def hit2603 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {3, 4, 10}
+
+def hit2604 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {4}
+
+def hit2605 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {10}
+
+def hit2606 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {6}
+
+def hit2607 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {8}
+
+def hit2608 (q : Rates) : Prop :=
+  val q 3 {5, 7} < val q 3 {9}
+
+def hit2609 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {0}
+
+def hit2610 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {0, 2}
+
+def hit2611 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {0, 10}
+
+def hit2612 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1}
+
+def hit2613 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 2, 3, 4}
+
+def hit2614 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 2, 3, 6}
+
+def hit2615 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 2, 4, 6}
+
+def hit2616 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 3}
+
+def hit2617 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 3, 4}
+
+def hit2618 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 3, 4, 6}
+
+def hit2619 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 3, 6}
+
+def hit2620 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 4}
+
+def hit2621 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 4, 6}
+
+def hit2622 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {1, 6}
+
+def hit2623 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {2}
+
+def hit2624 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {2, 3, 4, 6}
+
+def hit2625 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {2, 10}
+
+def hit2626 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {3}
+
+def hit2627 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {3, 4}
+
+def hit2628 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {3, 4, 6}
+
+def hit2629 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {3, 6}
+
+def hit2630 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {4}
+
+def hit2631 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {10}
+
+def hit2632 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {6}
+
+def hit2633 (q : Rates) : Prop :=
+  val q 3 {5, 7, 8} < val q 3 {9}
+
+def hit2634 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {0}
+
+def hit2635 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {0, 1}
+
+def hit2636 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {0, 10}
+
+def hit2637 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {1}
+
+def hit2638 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {1, 10}
+
+def hit2639 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {2}
+
+def hit2640 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {3}
+
+def hit2641 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {3, 4}
+
+def hit2642 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {3, 7}
+
+def hit2643 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {4}
+
+def hit2644 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {4, 7}
+
+def hit2645 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {10}
+
+def hit2646 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {6}
+
+def hit2647 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {7}
+
+def hit2648 (q : Rates) : Prop :=
+  val q 3 {5, 8} < val q 3 {9}
+
+def hit2649 (q : Rates) : Prop :=
+  val q 3 {5, 8, 10} < val q 3 {0}
+
+def hit2650 (q : Rates) : Prop :=
+  val q 3 {5, 8, 10} < val q 3 {1, 2, 3, 4}
+
+def hit2651 (q : Rates) : Prop :=
+  val q 3 {5, 8, 10} < val q 3 {1, 2, 3, 6}
+
+def hit2652 (q : Rates) : Prop :=
+  val q 3 {5, 8, 10} < val q 3 {1, 2, 4, 6}
+
+def hit2653 (q : Rates) : Prop :=
+  val q 3 {5, 8, 10} < val q 3 {1, 3, 4, 6}
+
+def hit2654 (q : Rates) : Prop :=
+  val q 3 {5, 8, 10} < val q 3 {2, 3, 4, 6}
+
+def hit2655 (q : Rates) : Prop :=
+  val q 3 {5, 8, 10} < val q 3 {7}
+
+def hit2656 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {0}
+
+def hit2657 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {1}
+
+def hit2658 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {1, 3, 4}
+
+def hit2659 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {1, 3, 5}
+
+def hit2660 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {1, 4, 5}
+
+def hit2661 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {2}
+
+def hit2662 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {3}
+
+def hit2663 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {3, 4, 5}
+
+def hit2664 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {4}
+
+def hit2665 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {5}
+
+def hit2666 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {8}
+
+def hit2667 (q : Rates) : Prop :=
+  val q 3 {6, 7, 10} < val q 3 {9}
+
+def hit2668 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {0}
+
+def hit2669 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {0, 2}
+
+def hit2670 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {0, 10}
+
+def hit2671 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {1}
+
+def hit2672 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {1, 3}
+
+def hit2673 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {1, 3, 4}
+
+def hit2674 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {1, 3, 5}
+
+def hit2675 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {1, 4}
+
+def hit2676 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {1, 4, 5}
+
+def hit2677 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {2}
+
+def hit2678 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {2, 10}
+
+def hit2679 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {3}
+
+def hit2680 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {3, 4}
+
+def hit2681 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {3, 4, 5}
+
+def hit2682 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {4}
+
+def hit2683 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {5}
+
+def hit2684 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {10}
+
+def hit2685 (q : Rates) : Prop :=
+  val q 3 {6, 7, 8} < val q 3 {9}
+
+def hit2686 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {0}
+
+def hit2687 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {1}
+
+def hit2688 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {2}
+
+def hit2689 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {3}
+
+def hit2690 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {3, 4, 5}
+
+def hit2691 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {3, 4, 6}
+
+def hit2692 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {3, 5, 6}
+
+def hit2693 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {4}
+
+def hit2694 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {4, 5, 6}
+
+def hit2695 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {5}
+
+def hit2696 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {6}
+
+def hit2697 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {8}
+
+def hit2698 (q : Rates) : Prop :=
+  val q 3 {7, 10} < val q 3 {9}
+
+def hit2699 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {0, 1}
+
+def hit2700 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {0, 10}
+
+def hit2701 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {1, 10}
+
+def hit2702 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {2, 3, 4, 5}
+
+def hit2703 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {2, 3, 4, 6}
+
+def hit2704 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {2, 3, 5, 6}
+
+def hit2705 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {2, 4, 5, 6}
+
+def hit2706 (q : Rates) : Prop :=
+  val q 3 {7, 8} < val q 3 {3, 4, 5, 6}
+
+def hit2707 (q : Rates) : Prop :=
+  val q 3 {7, 8, 10} < val q 3 {0, 2, 5}
+
+def hit2708 (q : Rates) : Prop :=
+  val q 3 {7, 8, 10} < val q 3 {0, 2, 6}
+
+def hit2709 (q : Rates) : Prop :=
+  val q 3 {7, 8, 10} < val q 3 {0, 5, 6}
+
+def hit2710 (q : Rates) : Prop :=
+  val q 3 {7, 8, 10} < val q 3 {1, 3}
+
+def hit2711 (q : Rates) : Prop :=
+  val q 3 {7, 8, 10} < val q 3 {1, 4}
+
+def hit2712 (q : Rates) : Prop :=
+  val q 3 {7, 8, 10} < val q 3 {2, 5, 6}
+
+def hit2713 (q : Rates) : Prop :=
+  val q 3 {7, 8, 10} < val q 3 {3, 4}
+
+def hit2714 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {0}
+
+def hit2715 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {1}
+
+def hit2716 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {2}
+
+def hit2717 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {3}
+
+def hit2718 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {3, 4, 5}
+
+def hit2719 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {3, 4, 6}
+
+def hit2720 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {3, 5, 6}
+
+def hit2721 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {4}
+
+def hit2722 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {4, 5, 6}
+
+def hit2723 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {5}
+
+def hit2724 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {6}
+
+def hit2725 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {7}
+
+def hit2726 (q : Rates) : Prop :=
+  val q 3 {8, 10} < val q 3 {9}
+
+def hit2727 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0}
+
+def hit2728 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 1}
+
+def hit2729 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 1, 2}
+
+def hit2730 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 1, 4}
+
+def hit2731 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 1, 5}
+
+def hit2732 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 2}
+
+def hit2733 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 2, 4}
+
+def hit2734 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 2, 5}
+
+def hit2735 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 2, 6}
+
+def hit2736 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 4, 6}
+
+def hit2737 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 5}
+
+def hit2738 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 5, 6}
+
+def hit2739 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 10}
+
+def hit2740 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {0, 6}
+
+def hit2741 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1}
+
+def hit2742 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2}
+
+def hit2743 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 3}
+
+def hit2744 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 3, 4}
+
+def hit2745 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 3, 5}
+
+def hit2746 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 3, 6}
+
+def hit2747 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 4}
+
+def hit2748 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 4, 5}
+
+def hit2749 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 4, 6}
+
+def hit2750 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 5}
+
+def hit2751 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 5, 6}
+
+def hit2752 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 10}
+
+def hit2753 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 6}
+
+def hit2754 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 7}
+
+def hit2755 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 2, 8}
+
+def hit2756 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3}
+
+def hit2757 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3, 4}
+
+def hit2758 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3, 4, 5}
+
+def hit2759 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3, 4, 6}
+
+def hit2760 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3, 5}
+
+def hit2761 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3, 5, 6}
+
+def hit2762 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3, 10}
+
+def hit2763 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 3, 6}
+
+def hit2764 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 4}
+
+def hit2765 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 4, 5}
+
+def hit2766 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 4, 5, 6}
+
+def hit2767 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 4, 10}
+
+def hit2768 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 4, 6}
+
+def hit2769 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 4, 7}
+
+def hit2770 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 5}
+
+def hit2771 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 5, 10}
+
+def hit2772 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 5, 6}
+
+def hit2773 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 10}
+
+def hit2774 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 6}
+
+def hit2775 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 7}
+
+def hit2776 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 7, 10}
+
+def hit2777 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 8}
+
+def hit2778 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {1, 8, 10}
+
+def hit2779 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2}
+
+def hit2780 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3}
+
+def hit2781 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3, 4}
+
+def hit2782 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3, 4, 5}
+
+def hit2783 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3, 4, 6}
+
+def hit2784 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3, 5}
+
+def hit2785 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3, 5, 6}
+
+def hit2786 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3, 10}
+
+def hit2787 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 3, 6}
+
+def hit2788 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 4}
+
+def hit2789 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 4, 5}
+
+def hit2790 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 4, 5, 6}
+
+def hit2791 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 4, 10}
+
+def hit2792 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 4, 6}
+
+def hit2793 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 4, 7}
+
+def hit2794 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 5}
+
+def hit2795 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 5, 10}
+
+def hit2796 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 5, 6}
+
+def hit2797 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 10}
+
+def hit2798 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 6}
+
+def hit2799 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 7}
+
+def hit2800 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 7, 10}
+
+def hit2801 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 8}
+
+def hit2802 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {2, 8, 10}
+
+def hit2803 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3}
+
+def hit2804 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 4}
+
+def hit2805 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 4, 5}
+
+def hit2806 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 4, 5, 6}
+
+def hit2807 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 4, 10}
+
+def hit2808 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 4, 6}
+
+def hit2809 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 5}
+
+def hit2810 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 5, 6}
+
+def hit2811 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 10}
+
+def hit2812 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 6}
+
+def hit2813 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 6, 10}
+
+def hit2814 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 7}
+
+def hit2815 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {3, 8}
+
+def hit2816 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4}
+
+def hit2817 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 5}
+
+def hit2818 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 5, 10}
+
+def hit2819 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 5, 6}
+
+def hit2820 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 10}
+
+def hit2821 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 6}
+
+def hit2822 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 6, 10}
+
+def hit2823 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 7}
+
+def hit2824 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {4, 8}
+
+def hit2825 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5}
+
+def hit2826 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5, 10}
+
+def hit2827 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5, 6}
+
+def hit2828 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5, 6, 10}
+
+def hit2829 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5, 6, 7}
+
+def hit2830 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5, 7}
+
+def hit2831 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5, 7, 10}
+
+def hit2832 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {5, 8}
+
+def hit2833 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {10}
+
+def hit2834 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {6}
+
+def hit2835 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {6, 10}
+
+def hit2836 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {6, 7}
+
+def hit2837 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {6, 7, 10}
+
+def hit2838 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {6, 8}
+
+def hit2839 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {7}
+
+def hit2840 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {7, 10}
+
+def hit2841 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {7, 8}
+
+def hit2842 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {8}
+
+def hit2843 (q : Rates) : Prop :=
+  val q 3 {9} < val q 3 {8, 10}
+
+structure Misses (q : Rates) : Prop where
+  offer0 : ¬ hit3 q → ¬ hit4 q → ¬ hit5 q → ¬ hit6 q → ¬ hit861 q → ¬ hit862 q → ¬ hit863 q → ¬ hit864 q → ¬ hit865 q → ¬ hit866 q → ¬ hit1855 q → ¬ hit1856 q → ¬ hit2813 q → ¬ hit2822 q → ¬ hit2830 q → ¬ hit2832 q → False
+  offer1 : ¬ hit3 q → ¬ hit4 q → ¬ hit5 q → ¬ hit6 q → ¬ hit1000 q → ¬ hit1001 q → ¬ hit1756 q → ¬ hit1757 q → ¬ hit1759 q → ¬ hit1760 q → ¬ hit1761 q → ¬ hit2813 q → ¬ hit2822 q → ¬ hit2830 q → ¬ hit2832 q → False
+  offer2 : ¬ hit12 q → ¬ hit13 q → ¬ hit1160 q → ¬ hit1164 q → ¬ hit1173 q → ¬ hit1202 q → ¬ hit1205 q → ¬ hit1212 q → ¬ hit1867 q → ¬ hit1871 q → ¬ hit1908 q → ¬ hit1914 q → ¬ hit2487 q → ¬ hit2488 q → ¬ hit2490 q → ¬ hit2493 q → ¬ hit2498 q → ¬ hit2499 q → False
+  offer3 : ¬ hit22 q → ¬ hit25 q → ¬ hit1161 q → ¬ hit1165 q → ¬ hit1176 q → ¬ hit1200 q → ¬ hit1205 q → ¬ hit1209 q → ¬ hit1868 q → ¬ hit1872 q → ¬ hit1908 q → ¬ hit1912 q → ¬ hit2471 q → ¬ hit2472 q → ¬ hit2474 q → ¬ hit2477 q → ¬ hit2482 q → ¬ hit2483 q → False
+  offer4 : ¬ hit1162 q → ¬ hit1166 q → ¬ hit1178 q → ¬ hit1869 q → ¬ hit1873 q → ¬ hit2416 q → ¬ hit2418 q → False
+  offer5 : ¬ hit40 q → ¬ hit41 q → ¬ hit42 q → ¬ hit43 q → ¬ hit44 q → ¬ hit45 q → ¬ hit661 q → ¬ hit662 q → ¬ hit663 q → ¬ hit664 q → ¬ hit665 q → ¬ hit666 q → ¬ hit667 q → ¬ hit1921 q → ¬ hit1924 q → ¬ hit2733 q → ¬ hit2735 q → ¬ hit2736 q → ¬ hit2792 q → ¬ hit2840 q → ¬ hit2843 q → False
+  offer6 : ¬ hit48 q → ¬ hit49 q → ¬ hit50 q → ¬ hit52 q → ¬ hit54 q → ¬ hit55 q → ¬ hit56 q → ¬ hit642 q → ¬ hit643 q → ¬ hit656 q → ¬ hit657 q → ¬ hit659 q → ¬ hit1925 q → ¬ hit2737 q → ¬ hit2757 q → ¬ hit2763 q → ¬ hit2768 q → ¬ hit2840 q → ¬ hit2843 q → False
+  offer7 : ¬ hit57 q → ¬ hit58 q → ¬ hit59 q → ¬ hit60 q → ¬ hit61 q → ¬ hit62 q → ¬ hit592 q → ¬ hit593 q → ¬ hit594 q → ¬ hit596 q → ¬ hit607 q → ¬ hit608 q → ¬ hit610 q → ¬ hit1922 q → ¬ hit1926 q → ¬ hit2734 q → ¬ hit2735 q → ¬ hit2738 q → ¬ hit2796 q → ¬ hit2840 q → ¬ hit2843 q → False
+  offer8 : ¬ hit64 q → ¬ hit65 q → ¬ hit66 q → ¬ hit67 q → ¬ hit71 q → ¬ hit72 q → ¬ hit73 q → ¬ hit615 q → ¬ hit618 q → ¬ hit631 q → ¬ hit632 q → ¬ hit634 q → ¬ hit2757 q → ¬ hit2760 q → ¬ hit2765 q → ¬ hit2840 q → ¬ hit2843 q → False
+  offer9 : ¬ hit97 q → ¬ hit99 q → ¬ hit100 q → ¬ hit101 q → ¬ hit103 q → ¬ hit106 q → ¬ hit510 q → ¬ hit513 q → ¬ hit519 q → ¬ hit525 q → ¬ hit540 q → ¬ hit541 q → ¬ hit542 q → ¬ hit543 q → ¬ hit1824 q → ¬ hit1825 q → ¬ hit1826 q → ¬ hit1827 q → ¬ hit1828 q → ¬ hit2743 q → ¬ hit2747 q → ¬ hit2757 q → ¬ hit2781 q → ¬ hit2828 q → ¬ hit2829 q → ¬ hit2831 q → ¬ hit2837 q → False
+  offer10 : ¬ hit107 q → ¬ hit109 q → ¬ hit110 q → ¬ hit111 q → ¬ hit1023 q → ¬ hit1024 q → ¬ hit1026 q → ¬ hit1030 q → ¬ hit1038 q → ¬ hit2744 q → ¬ hit2745 q → ¬ hit2748 q → ¬ hit2758 q → ¬ hit2782 q → ¬ hit2836 q → ¬ hit2838 q → False
+  offer11 : ¬ hit112 q → ¬ hit115 q → ¬ hit116 q → ¬ hit119 q → ¬ hit993 q → ¬ hit994 q → ¬ hit995 q → ¬ hit996 q → ¬ hit997 q → ¬ hit1491 q → ¬ hit1494 q → ¬ hit1502 q → ¬ hit1520 q → ¬ hit1547 q → ¬ hit1548 q → ¬ hit2744 q → ¬ hit2746 q → ¬ hit2749 q → ¬ hit2759 q → ¬ hit2783 q → ¬ hit2830 q → ¬ hit2832 q → False
+  offer12 : ¬ hit112 q → ¬ hit114 q → ¬ hit116 q → ¬ hit118 q → ¬ hit120 q → ¬ hit1171 q → ¬ hit1172 q → ¬ hit1175 q → ¬ hit1180 q → ¬ hit1188 q → ¬ hit1213 q → ¬ hit1220 q → ¬ hit1571 q → ¬ hit1573 q → ¬ hit1579 q → ¬ hit1587 q → ¬ hit2649 q → ¬ hit2650 q → ¬ hit2651 q → ¬ hit2652 q → ¬ hit2653 q → ¬ hit2654 q → ¬ hit2655 q → False
+  offer13 : ¬ hit125 q → ¬ hit127 q → ¬ hit128 q → ¬ hit130 q → ¬ hit963 q → ¬ hit964 q → ¬ hit967 q → ¬ hit970 q → ¬ hit1491 q → ¬ hit1496 q → ¬ hit1504 q → ¬ hit1522 q → ¬ hit1544 q → ¬ hit1545 q → ¬ hit2745 q → ¬ hit2746 q → ¬ hit2751 q → ¬ hit2761 q → ¬ hit2785 q → ¬ hit2823 q → ¬ hit2824 q → False
+  offer14 : ¬ hit135 q → ¬ hit137 q → ¬ hit143 q → ¬ hit144 q → ¬ hit146 q → ¬ hit502 q → ¬ hit503 q → ¬ hit504 q → ¬ hit505 q → ¬ hit506 q → ¬ hit507 q → ¬ hit508 q → ¬ hit509 q → ¬ hit2748 q → ¬ hit2749 q → ¬ hit2751 q → ¬ hit2766 q → ¬ hit2790 q → ¬ hit2840 q → ¬ hit2843 q → False
+  offer15 : ¬ hit135 q → ¬ hit138 q → ¬ hit139 q → ¬ hit143 q → ¬ hit145 q → ¬ hit514 q → ¬ hit515 q → ¬ hit516 q → ¬ hit521 q → ¬ hit529 q → ¬ hit535 q → ¬ hit536 q → ¬ hit544 q → ¬ hit1777 q → ¬ hit1779 q → ¬ hit1780 q → ¬ hit1781 q → ¬ hit1782 q → ¬ hit1784 q → ¬ hit2748 q → ¬ hit2749 q → ¬ hit2751 q → ¬ hit2766 q → ¬ hit2790 q → ¬ hit2814 q → ¬ hit2840 q → False
+  offer16 : ¬ hit135 q → ¬ hit139 q → ¬ hit140 q → ¬ hit144 q → ¬ hit913 q → ¬ hit916 q → ¬ hit1494 q → ¬ hit1496 q → ¬ hit1508 q → ¬ hit1526 q → ¬ hit1541 q → ¬ hit1542 q → ¬ hit2748 q → ¬ hit2749 q → ¬ hit2751 q → ¬ hit2766 q → ¬ hit2790 q → ¬ hit2814 q → ¬ hit2815 q → False
+  offer17 : ¬ hit135 q → ¬ hit138 q → ¬ hit140 q → ¬ hit142 q → ¬ hit146 q → ¬ hit953 q → ¬ hit954 q → ¬ hit955 q → ¬ hit956 q → ¬ hit957 q → ¬ hit958 q → ¬ hit959 q → ¬ hit1573 q → ¬ hit1574 q → ¬ hit1580 q → ¬ hit1589 q → ¬ hit2748 q → ¬ hit2749 q → ¬ hit2751 q → ¬ hit2766 q → ¬ hit2790 q → ¬ hit2815 q → ¬ hit2843 q → False
+  offer18 : ¬ hit135 q → ¬ hit138 q → ¬ hit139 q → ¬ hit143 q → ¬ hit145 q → ¬ hit1174 q → ¬ hit1175 q → ¬ hit1177 q → ¬ hit1181 q → ¬ hit1192 q → ¬ hit1206 q → ¬ hit1218 q → ¬ hit1619 q → ¬ hit1620 q → ¬ hit1629 q → ¬ hit1640 q → ¬ hit1655 q → ¬ hit2532 q → ¬ hit2533 q → ¬ hit2534 q → ¬ hit2535 q → ¬ hit2536 q → ¬ hit2537 q → ¬ hit2538 q → False
+  offer19 : ¬ hit156 q → ¬ hit157 q → ¬ hit158 q → ¬ hit159 q → ¬ hit160 q → ¬ hit161 q → ¬ hit1178 q → ¬ hit1179 q → ¬ hit1185 q → ¬ hit1196 q → ¬ hit1634 q → ¬ hit1644 q → ¬ hit2423 q → ¬ hit2426 q → ¬ hit2432 q → False
+  offer20 : ¬ hit167 q → ¬ hit168 q → ¬ hit169 q → ¬ hit170 q → ¬ hit171 q → ¬ hit172 q → ¬ hit830 q → ¬ hit834 q → ¬ hit840 q → ¬ hit1636 q → ¬ hit1646 q → ¬ hit2752 q → ¬ hit2754 q → ¬ hit2776 q → ¬ hit2800 q → False
+  offer21 : ¬ hit178 q → ¬ hit179 q → ¬ hit180 q → ¬ hit181 q → ¬ hit182 q → ¬ hit183 q → ¬ hit831 q → ¬ hit836 q → ¬ hit842 q → ¬ hit1585 q → ¬ hit1595 q → ¬ hit2752 q → ¬ hit2755 q → ¬ hit2778 q → ¬ hit2802 q → False
+  offer22 : ¬ hit185 q → ¬ hit186 q → ¬ hit187 q → ¬ hit188 q → ¬ hit189 q → ¬ hit190 q → ¬ hit1029 q → ¬ hit1031 q → ¬ hit1032 q → ¬ hit2757 q → ¬ hit2760 q → ¬ hit2765 q → ¬ hit2836 q → ¬ hit2838 q → False
+  offer23 : ¬ hit218 q → ¬ hit219 q → ¬ hit221 q → ¬ hit222 q → ¬ hit223 q → ¬ hit226 q → ¬ hit2775 q → ¬ hit2777 q → ¬ hit2781 q → ¬ hit2784 q → ¬ hit2789 q → ¬ hit2835 q → False
+  offer24 : ¬ hit217 q → ¬ hit218 q → ¬ hit220 q → ¬ hit224 q → ¬ hit225 q → ¬ hit226 q → ¬ hit1037 q → ¬ hit1039 q → ¬ hit1040 q → ¬ hit2781 q → ¬ hit2784 q → ¬ hit2789 q → ¬ hit2836 q → ¬ hit2838 q → False
+  offer25 : ¬ hit227 q → ¬ hit228 q → ¬ hit229 q → ¬ hit230 q → ¬ hit231 q → ¬ hit1520 q → ¬ hit1522 q → ¬ hit1526 q → ¬ hit2775 q → ¬ hit2777 q → ¬ hit2782 q → ¬ hit2783 q → ¬ hit2785 q → ¬ hit2790 q → False
+  offer26 : ¬ hit234 q → ¬ hit235 q → ¬ hit237 q → ¬ hit238 q → ¬ hit239 q → ¬ hit240 q → ¬ hit737 q → ¬ hit1479 q → ¬ hit1480 q → ¬ hit1481 q → ¬ hit1482 q → ¬ hit1483 q → ¬ hit1484 q → ¬ hit1485 q → ¬ hit2737 q → ¬ hit2775 q → ¬ hit2777 q → ¬ hit2781 q → ¬ hit2786 q → ¬ hit2791 q → False
+  offer27 : ¬ hit242 q → ¬ hit243 q → ¬ hit244 q → ¬ hit245 q → ¬ hit246 q → ¬ hit247 q → ¬ hit737 q → ¬ hit1475 q → ¬ hit1476 q → ¬ hit2737 q → ¬ hit2775 q → ¬ hit2777 q → ¬ hit2781 q → ¬ hit2787 q → ¬ hit2792 q → False
+  offer28 : ¬ hit276 q → ¬ hit277 q → ¬ hit279 q → ¬ hit282 q → ¬ hit286 q → ¬ hit291 q → ¬ hit296 q → ¬ hit614 q → ¬ hit615 q → ¬ hit621 q → ¬ hit623 q → ¬ hit626 q → ¬ hit632 q → ¬ hit2757 q → ¬ hit2760 q → ¬ hit2765 q → ¬ hit2799 q → ¬ hit2801 q → ¬ hit2835 q → False
+  offer29 : ¬ hit274 q → ¬ hit280 q → ¬ hit281 q → ¬ hit283 q → ¬ hit287 q → ¬ hit292 q → ¬ hit295 q → ¬ hit640 q → ¬ hit1502 q → ¬ hit1504 q → ¬ hit1508 q → ¬ hit2758 q → ¬ hit2759 q → ¬ hit2761 q → ¬ hit2766 q → ¬ hit2799 q → ¬ hit2801 q → False
+  offer30 : ¬ hit307 q → ¬ hit308 q → ¬ hit309 q → ¬ hit310 q → ¬ hit311 q → ¬ hit312 q → ¬ hit2775 q → ¬ hit2777 q → False
+  offer31 : ¬ hit361 q → ¬ hit364 q → ¬ hit388 q → ¬ hit417 q → ¬ hit517 q → ¬ hit518 q → ¬ hit524 q → ¬ hit530 q → ¬ hit531 q → ¬ hit533 q → ¬ hit534 q → ¬ hit537 q → ¬ hit1668 q → ¬ hit1669 q → ¬ hit1670 q → ¬ hit1671 q → ¬ hit1672 q → ¬ hit2445 q → ¬ hit2446 q → ¬ hit2449 q → ¬ hit2453 q → ¬ hit2456 q → False
+  offer32 : ¬ hit387 q → ¬ hit393 q → ¬ hit395 q → ¬ hit398 q → ¬ hit404 q → ¬ hit459 q → ¬ hit522 q → ¬ hit523 q → ¬ hit526 q → ¬ hit527 q → ¬ hit528 q → ¬ hit529 q → ¬ hit532 q → ¬ hit544 q → ¬ hit1674 q → ¬ hit1675 q → ¬ hit1676 q → ¬ hit1677 q → ¬ hit1678 q → ¬ hit1679 q → ¬ hit2310 q → ¬ hit2311 q → ¬ hit2314 q → ¬ hit2316 q → False
+  offer33 : ¬ hit353 q → ¬ hit354 q → ¬ hit359 q → ¬ hit371 q → ¬ hit398 q → ¬ hit444 q → ¬ hit459 q → ¬ hit511 q → ¬ hit512 q → ¬ hit516 q → ¬ hit520 q → ¬ hit528 q → ¬ hit538 q → ¬ hit539 q → ¬ hit544 q → ¬ hit1808 q → ¬ hit1810 q → ¬ hit1811 q → ¬ hit1812 q → ¬ hit1814 q → ¬ hit1817 q → ¬ hit2118 q → ¬ hit2120 q → ¬ hit2121 q → ¬ hit2125 q → ¬ hit2127 q → False
+  offer34 : ¬ hit352 q → ¬ hit354 q → ¬ hit357 q → ¬ hit369 q → ¬ hit395 q → ¬ hit450 q → ¬ hit452 q → ¬ hit545 q → ¬ hit546 q → ¬ hit547 q → ¬ hit549 q → ¬ hit1491 q → ¬ hit1494 q → ¬ hit1502 q → ¬ hit1520 q → ¬ hit1547 q → ¬ hit1548 q → ¬ hit2609 q → ¬ hit2613 q → ¬ hit2614 q → ¬ hit2615 q → ¬ hit2618 q → ¬ hit2624 q → ¬ hit2631 q → False
+  offer35 : ¬ hit359 q → ¬ hit360 q → ¬ hit363 q → ¬ hit382 q → ¬ hit410 q → ¬ hit550 q → ¬ hit551 q → ¬ hit552 q → ¬ hit553 q → ¬ hit554 q → ¬ hit1620 q → ¬ hit1621 q → ¬ hit1624 q → ¬ hit1632 q → ¬ hit1642 q → ¬ hit2462 q → ¬ hit2463 q → ¬ hit2464 q → ¬ hit2465 q → ¬ hit2466 q → ¬ hit2467 q → ¬ hit2468 q → False
+  offer36 : ¬ hit364 q → ¬ hit385 q → ¬ hit414 q → ¬ hit555 q → ¬ hit556 q → ¬ hit557 q → ¬ hit558 q → ¬ hit559 q → ¬ hit560 q → ¬ hit1634 q → ¬ hit1644 q → ¬ hit2423 q → ¬ hit2426 q → ¬ hit2432 q → False
+  offer37 : ¬ hit365 q → ¬ hit386 q → ¬ hit415 q → ¬ hit561 q → ¬ hit562 q → ¬ hit563 q → ¬ hit564 q → ¬ hit565 q → ¬ hit566 q → ¬ hit1583 q → ¬ hit1593 q → ¬ hit2424 q → ¬ hit2427 q → ¬ hit2433 q → False
+  offer38 : ¬ hit343 q → ¬ hit344 q → ¬ hit347 q → ¬ hit409 q → ¬ hit459 q → ¬ hit462 q → ¬ hit592 q → ¬ hit593 q → ¬ hit594 q → ¬ hit596 q → ¬ hit607 q → ¬ hit608 q → ¬ hit610 q → ¬ hit1351 q → ¬ hit1352 q → ¬ hit1354 q → ¬ hit1355 q → ¬ hit1356 q → ¬ hit2707 q → ¬ hit2708 q → ¬ hit2709 q → ¬ hit2710 q → ¬ hit2711 q → ¬ hit2712 q → ¬ hit2713 q → False
+  offer39 : ¬ hit343 q → ¬ hit344 q → ¬ hit347 q → ¬ hit409 q → ¬ hit459 q → ¬ hit462 q → ¬ hit592 q → ¬ hit593 q → ¬ hit594 q → ¬ hit596 q → ¬ hit607 q → ¬ hit608 q → ¬ hit610 q → ¬ hit1922 q → ¬ hit1926 q → ¬ hit2010 q → ¬ hit2011 q → ¬ hit2012 q → ¬ hit2013 q → ¬ hit2014 q → ¬ hit2015 q → False
+  offer40 : ¬ hit367 q → ¬ hit370 q → ¬ hit375 q → ¬ hit455 q → ¬ hit457 q → ¬ hit614 q → ¬ hit627 q → ¬ hit629 q → ¬ hit632 q → ¬ hit2669 q → ¬ hit2670 q → ¬ hit2673 q → ¬ hit2674 q → ¬ hit2676 q → ¬ hit2678 q → ¬ hit2681 q → False
+  offer41 : ¬ hit367 q → ¬ hit370 q → ¬ hit375 q → ¬ hit413 q → ¬ hit414 q → ¬ hit417 q → ¬ hit456 q → ¬ hit619 q → ¬ hit620 q → ¬ hit622 q → ¬ hit628 q → ¬ hit633 q → ¬ hit1712 q → ¬ hit1713 q → ¬ hit1714 q → ¬ hit1715 q → ¬ hit1716 q → ¬ hit2074 q → ¬ hit2075 q → ¬ hit2077 q → ¬ hit2082 q → ¬ hit2083 q → ¬ hit2085 q → ¬ hit2087 q → ¬ hit2100 q → False
+  offer42 : ¬ hit349 q → ¬ hit367 q → ¬ hit370 q → ¬ hit375 q → ¬ hit416 q → ¬ hit418 q → ¬ hit614 q → ¬ hit615 q → ¬ hit621 q → ¬ hit623 q → ¬ hit626 q → ¬ hit632 q → ¬ hit1731 q → ¬ hit2065 q → ¬ hit2066 q → ¬ hit2067 q → ¬ hit2068 q → ¬ hit2069 q → ¬ hit2070 q → ¬ hit2071 q → False
+  offer43 : ¬ hit367 q → ¬ hit370 q → ¬ hit375 q → ¬ hit455 q → ¬ hit457 q → ¬ hit614 q → ¬ hit627 q → ¬ hit629 q → ¬ hit632 q → ¬ hit1858 q → ¬ hit2016 q → ¬ hit2017 q → ¬ hit2019 q → ¬ hit2021 q → ¬ hit2025 q → ¬ hit2026 q → ¬ hit2027 q → False
+  offer44 : ¬ hit367 q → ¬ hit373 q → ¬ hit378 q → ¬ hit450 q → ¬ hit452 q → ¬ hit642 q → ¬ hit644 q → ¬ hit652 q → ¬ hit653 q → ¬ hit657 q → ¬ hit1364 q → ¬ hit1368 q → ¬ hit1385 q → ¬ hit1386 q → ¬ hit2610 q → ¬ hit2611 q → ¬ hit2617 q → ¬ hit2619 q → ¬ hit2621 q → ¬ hit2625 q → ¬ hit2628 q → False
+  offer45 : ¬ hit346 q → ¬ hit367 q → ¬ hit373 q → ¬ hit378 q → ¬ hit416 q → ¬ hit418 q → ¬ hit643 q → ¬ hit644 q → ¬ hit648 q → ¬ hit649 q → ¬ hit657 q → ¬ hit1730 q → ¬ hit1731 q → ¬ hit1735 q → ¬ hit1737 q → ¬ hit2058 q → ¬ hit2059 q → ¬ hit2060 q → ¬ hit2061 q → ¬ hit2062 q → ¬ hit2063 q → ¬ hit2064 q → False
+  offer46 : ¬ hit367 q → ¬ hit373 q → ¬ hit378 q → ¬ hit450 q → ¬ hit452 q → ¬ hit642 q → ¬ hit644 q → ¬ hit652 q → ¬ hit653 q → ¬ hit657 q → ¬ hit1847 q → ¬ hit1850 q → ¬ hit1851 q → ¬ hit2016 q → ¬ hit2018 q → ¬ hit2020 q → ¬ hit2022 q → ¬ hit2023 q → ¬ hit2024 q → ¬ hit2027 q → False
+  offer47 : ¬ hit346 q → ¬ hit367 q → ¬ hit373 q → ¬ hit378 q → ¬ hit459 q → ¬ hit462 q → ¬ hit642 q → ¬ hit643 q → ¬ hit656 q → ¬ hit657 q → ¬ hit659 q → ¬ hit1925 q → ¬ hit2003 q → ¬ hit2004 q → ¬ hit2005 q → ¬ hit2006 q → ¬ hit2007 q → ¬ hit2008 q → ¬ hit2009 q → False
+  offer48 : ¬ hit387 q → ¬ hit389 q → ¬ hit2443 q → ¬ hit2444 q → ¬ hit2448 q → ¬ hit2450 q → ¬ hit2451 q → ¬ hit2455 q → False
+  offer49 : ¬ hit345 q → ¬ hit387 q → ¬ hit389 q → ¬ hit396 q → ¬ hit400 q → ¬ hit409 q → ¬ hit736 q → ¬ hit1444 q → ¬ hit1445 q → ¬ hit2351 q → ¬ hit2352 q → ¬ hit2353 q → ¬ hit2354 q → ¬ hit2355 q → ¬ hit2356 q → False
+  offer50 : ¬ hit346 q → ¬ hit349 q → ¬ hit387 q → ¬ hit389 q → ¬ hit392 q → ¬ hit399 q → ¬ hit405 q → ¬ hit737 q → ¬ hit1479 q → ¬ hit1480 q → ¬ hit1481 q → ¬ hit1482 q → ¬ hit1483 q → ¬ hit1484 q → ¬ hit1485 q → ¬ hit2317 q → ¬ hit2318 q → ¬ hit2319 q → ¬ hit2320 q → ¬ hit2321 q → ¬ hit2322 q → False
+  offer51 : ¬ hit387 q → ¬ hit389 q → ¬ hit393 q → ¬ hit395 q → ¬ hit398 q → ¬ hit404 q → ¬ hit1520 q → ¬ hit1522 q → ¬ hit1526 q → ¬ hit2311 q → ¬ hit2312 q → ¬ hit2313 q → ¬ hit2315 q → False
+  offer52 : ¬ hit349 q → ¬ hit387 q → ¬ hit389 q → ¬ hit392 q → ¬ hit396 q → ¬ hit402 q → ¬ hit2292 q → ¬ hit2293 q → ¬ hit2295 q → ¬ hit2296 q → ¬ hit2299 q → ¬ hit2301 q → False
+  offer53 : ¬ hit393 q → ¬ hit395 q → ¬ hit398 q → ¬ hit404 q → ¬ hit1275 q → ¬ hit1277 q → ¬ hit1280 q → ¬ hit2699 q → ¬ hit2700 q → ¬ hit2701 q → ¬ hit2702 q → ¬ hit2703 q → ¬ hit2704 q → ¬ hit2705 q → ¬ hit2706 q → False
+  offer54 : ¬ hit387 q → ¬ hit389 q → ¬ hit393 q → ¬ hit395 q → ¬ hit398 q → ¬ hit404 q → ¬ hit797 q → ¬ hit798 q → ¬ hit801 q → ¬ hit1520 q → ¬ hit1522 q → ¬ hit1526 q → ¬ hit2261 q → ¬ hit2262 q → ¬ hit2263 q → ¬ hit2264 q → ¬ hit2265 q → ¬ hit2266 q → ¬ hit2267 q → False
+  offer55 : ¬ hit416 q → ¬ hit418 q → ¬ hit2442 q → ¬ hit2444 q → ¬ hit2447 q → ¬ hit2452 q → ¬ hit2454 q → ¬ hit2455 q → False
+  offer56 : ¬ hit341 q → ¬ hit344 q → ¬ hit820 q → ¬ hit821 q → ¬ hit822 q → ¬ hit823 q → ¬ hit824 q → ¬ hit825 q → ¬ hit1869 q → ¬ hit1873 q → ¬ hit1951 q → ¬ hit1952 q → ¬ hit1953 q → ¬ hit1954 q → ¬ hit1958 q → ¬ hit1959 q → False
+  offer57 : ¬ hit361 q → ¬ hit365 q → ¬ hit390 q → ¬ hit419 q → ¬ hit831 q → ¬ hit836 q → ¬ hit842 q → ¬ hit1585 q → ¬ hit1595 q → ¬ hit2165 q → ¬ hit2166 q → ¬ hit2167 q → ¬ hit2168 q → ¬ hit2169 q → ¬ hit2170 q → False
+  offer58 : ¬ hit361 q → ¬ hit364 q → ¬ hit388 q → ¬ hit417 q → ¬ hit830 q → ¬ hit834 q → ¬ hit840 q → ¬ hit1636 q → ¬ hit1646 q → ¬ hit2159 q → ¬ hit2160 q → ¬ hit2161 q → ¬ hit2162 q → ¬ hit2163 q → ¬ hit2164 q → False
+  offer59 : ¬ hit356 q → ¬ hit357 q → ¬ hit359 q → ¬ hit376 q → ¬ hit404 q → ¬ hit435 q → ¬ hit436 q → ¬ hit913 q → ¬ hit916 q → ¬ hit1494 q → ¬ hit1496 q → ¬ hit1508 q → ¬ hit1526 q → ¬ hit1541 q → ¬ hit1542 q → ¬ hit2143 q → ¬ hit2145 q → ¬ hit2146 q → ¬ hit2147 q → ¬ hit2149 q → False
+  offer60 : ¬ hit341 q → ¬ hit344 q → ¬ hit441 q → ¬ hit445 q → ¬ hit451 q → ¬ hit921 q → ¬ hit922 q → ¬ hit924 q → ¬ hit928 q → ¬ hit940 q → ¬ hit941 q → ¬ hit944 q → ¬ hit947 q → ¬ hit1790 q → ¬ hit1791 q → ¬ hit1792 q → ¬ hit1794 q → ¬ hit1950 q → ¬ hit1954 q → ¬ hit1955 q → ¬ hit1956 q → ¬ hit1957 q → ¬ hit1959 q → False
+  offer61 : ¬ hit370 q → ¬ hit373 q → ¬ hit381 q → ¬ hit444 q → ¬ hit446 q → ¬ hit966 q → ¬ hit968 q → ¬ hit1364 q → ¬ hit1370 q → ¬ hit1382 q → ¬ hit1383 q → ¬ hit2225 q → ¬ hit2226 q → ¬ hit2227 q → ¬ hit2228 q → ¬ hit2229 q → ¬ hit2230 q → False
+  offer62 : ¬ hit353 q → ¬ hit354 q → ¬ hit359 q → ¬ hit371 q → ¬ hit398 q → ¬ hit444 q → ¬ hit446 q → ¬ hit963 q → ¬ hit964 q → ¬ hit967 q → ¬ hit970 q → ¬ hit1491 q → ¬ hit1496 q → ¬ hit1504 q → ¬ hit1522 q → ¬ hit1544 q → ¬ hit1545 q → ¬ hit2118 q → ¬ hit2121 q → ¬ hit2122 q → ¬ hit2123 q → ¬ hit2126 q → False
+  offer63 : ¬ hit352 q → ¬ hit354 q → ¬ hit357 q → ¬ hit369 q → ¬ hit395 q → ¬ hit450 q → ¬ hit452 q → ¬ hit993 q → ¬ hit994 q → ¬ hit995 q → ¬ hit996 q → ¬ hit997 q → ¬ hit1491 q → ¬ hit1494 q → ¬ hit1502 q → ¬ hit1520 q → ¬ hit1547 q → ¬ hit1548 q → ¬ hit2109 q → ¬ hit2111 q → ¬ hit2112 q → ¬ hit2113 q → ¬ hit2115 q → False
+  offer64 : ¬ hit367 q → ¬ hit370 q → ¬ hit375 q → ¬ hit455 q → ¬ hit457 q → ¬ hit1029 q → ¬ hit1031 q → ¬ hit1032 q → ¬ hit2182 q → ¬ hit2183 q → ¬ hit2184 q → ¬ hit2185 q → ¬ hit2186 q → ¬ hit2187 q → False
+  offer65 : ¬ hit352 q → ¬ hit353 q → ¬ hit356 q → ¬ hit368 q → ¬ hit393 q → ¬ hit455 q → ¬ hit457 q → ¬ hit1023 q → ¬ hit1024 q → ¬ hit1026 q → ¬ hit1030 q → ¬ hit1038 q → ¬ hit2105 q → ¬ hit2106 q → ¬ hit2107 q → ¬ hit2108 q → False
+  offer66 : ¬ hit427 q → ¬ hit431 q → ¬ hit440 q → ¬ hit1134 q → ¬ hit1138 q → ¬ hit1146 q → ¬ hit1223 q → ¬ hit1224 q → ¬ hit1226 q → ¬ hit1228 q → ¬ hit1231 q → False
+  offer67 : ¬ hit349 q → ¬ hit393 q → ¬ hit394 q → ¬ hit397 q → ¬ hit403 q → ¬ hit1108 q → ¬ hit1109 q → ¬ hit1112 q → ¬ hit1118 q → ¬ hit1308 q → ¬ hit1309 q → ¬ hit1310 q → ¬ hit1311 q → ¬ hit1314 q → False
+  offer68 : ¬ hit368 q → ¬ hit369 q → ¬ hit371 q → ¬ hit376 q → ¬ hit1089 q → ¬ hit1090 q → ¬ hit1092 q → ¬ hit1097 q → ¬ hit1361 q → ¬ hit1363 q → ¬ hit1367 q → ¬ hit2188 q → ¬ hit2189 q → ¬ hit2190 q → ¬ hit2191 q → ¬ hit2192 q → False
+  offer69 : ¬ hit349 q → ¬ hit393 q → ¬ hit394 q → ¬ hit397 q → ¬ hit403 q → ¬ hit1108 q → ¬ hit1109 q → ¬ hit1112 q → ¬ hit1118 q → ¬ hit1681 q → ¬ hit1682 q → ¬ hit1683 q → ¬ hit1684 q → ¬ hit1685 q → ¬ hit1981 q → ¬ hit1982 q → ¬ hit1984 q → ¬ hit1987 q → ¬ hit1992 q → ¬ hit2000 q → ¬ hit2001 q → False
+  offer70 : ¬ hit341 q → ¬ hit344 q → ¬ hit1066 q → ¬ hit1069 q → ¬ hit1744 q → ¬ hit1745 q → ¬ hit1746 q → ¬ hit1749 q → ¬ hit1753 q → ¬ hit1754 q → ¬ hit1951 q → ¬ hit1952 q → ¬ hit1953 q → ¬ hit1954 q → ¬ hit1958 q → ¬ hit1959 q → False
+  offer71 : ¬ hit878 q → ¬ hit880 q → ¬ hit881 q → ¬ hit883 q → ¬ hit886 q → ¬ hit887 q → ¬ hit890 q → ¬ hit893 q → ¬ hit894 q → ¬ hit895 q → ¬ hit1867 q → ¬ hit1871 q → ¬ hit2730 q → ¬ hit2733 q → ¬ hit2747 q → ¬ hit2835 q → False
+  offer72 : ¬ hit849 q → ¬ hit850 q → ¬ hit851 q → ¬ hit852 q → ¬ hit853 q → ¬ hit854 q → ¬ hit858 q → ¬ hit859 q → ¬ hit860 q → ¬ hit1868 q → ¬ hit1872 q → ¬ hit2731 q → ¬ hit2734 q → ¬ hit2750 q → False
+  offer73 : ¬ hit878 q → ¬ hit880 q → ¬ hit882 q → ¬ hit884 q → ¬ hit886 q → ¬ hit888 q → ¬ hit890 q → ¬ hit893 q → ¬ hit894 q → ¬ hit895 q → ¬ hit1868 q → ¬ hit1872 q → ¬ hit2731 q → ¬ hit2734 q → ¬ hit2750 q → ¬ hit2835 q → False
+  offer74 : ¬ hit1065 q → ¬ hit1068 q → ¬ hit1083 q → ¬ hit1762 q → ¬ hit1764 q → ¬ hit1765 q → ¬ hit1766 q → ¬ hit1769 q → ¬ hit1772 q → ¬ hit1773 q → ¬ hit1774 q → ¬ hit1775 q → ¬ hit1776 q → ¬ hit2731 q → ¬ hit2734 q → ¬ hit2750 q → ¬ hit2835 q → False
+  offer75 : ¬ hit1065 q → ¬ hit1068 q → ¬ hit1083 q → ¬ hit1796 q → ¬ hit1797 q → ¬ hit1798 q → ¬ hit1799 q → ¬ hit1801 q → ¬ hit1803 q → ¬ hit1804 q → ¬ hit1805 q → ¬ hit1806 q → ¬ hit1807 q → ¬ hit2731 q → ¬ hit2734 q → ¬ hit2750 q → ¬ hit2835 q → False
+  offer76 : ¬ hit1161 q → ¬ hit1165 q → ¬ hit1176 q → ¬ hit1204 q → ¬ hit1216 q → ¬ hit1868 q → ¬ hit1872 q → ¬ hit2501 q → ¬ hit2503 q → ¬ hit2504 q → ¬ hit2506 q → ¬ hit2509 q → ¬ hit2510 q → ¬ hit2513 q → ¬ hit2515 q → ¬ hit2516 q → ¬ hit2517 q → ¬ hit2518 q → ¬ hit2519 q → False
+  offer77 : ¬ hit35 q → ¬ hit36 q → ¬ hit37 q → ¬ hit38 q → ¬ hit39 q → False
+  offer78 : ¬ hit46 q → ¬ hit48 q → ¬ hit49 q → ¬ hit50 q → ¬ hit52 q → ¬ hit641 q → ¬ hit642 q → ¬ hit643 q → ¬ hit655 q → ¬ hit658 q → ¬ hit660 q → ¬ hit1875 q → ¬ hit1883 q → ¬ hit1885 q → ¬ hit2737 q → ¬ hit2757 q → ¬ hit2763 q → ¬ hit2768 q → False
+  offer79 : ¬ hit46 q → ¬ hit47 q → ¬ hit51 q → ¬ hit53 q → ¬ hit668 q → ¬ hit669 q → ¬ hit670 q → ¬ hit684 q → ¬ hit687 q → ¬ hit688 q → ¬ hit1875 q → ¬ hit2737 q → False
+  offer80 : ¬ hit63 q → ¬ hit67 q → ¬ hit68 q → ¬ hit69 q → ¬ hit70 q → False
+  offer81 : ¬ hit74 q → ¬ hit75 q → ¬ hit76 q → ¬ hit77 q → ¬ hit78 q → ¬ hit1117 q → ¬ hit1697 q → ¬ hit1699 q → ¬ hit1701 q → ¬ hit1702 q → ¬ hit1703 q → ¬ hit2789 q → ¬ hit2791 q → ¬ hit2795 q → False
+  offer82 : ¬ hit74 q → ¬ hit79 q → ¬ hit80 q → ¬ hit81 q → ¬ hit1796 q → ¬ hit1803 q → ¬ hit1804 q → ¬ hit1805 q → ¬ hit1806 q → ¬ hit1807 q → ¬ hit2835 q → False
+  offer83 : ¬ hit82 q → ¬ hit83 q → ¬ hit84 q → ¬ hit86 q → ¬ hit668 q → ¬ hit684 q → ¬ hit687 q → ¬ hit688 q → False
+  offer84 : ¬ hit82 q → ¬ hit85 q → ¬ hit86 q → ¬ hit87 q → ¬ hit1762 q → ¬ hit1772 q → ¬ hit1773 q → ¬ hit1774 q → ¬ hit1775 q → ¬ hit1776 q → ¬ hit2835 q → False
+  offer85 : ¬ hit88 q → ¬ hit89 q → ¬ hit90 q → ¬ hit91 q → ¬ hit92 q → ¬ hit641 q → ¬ hit655 q → ¬ hit658 q → ¬ hit660 q → ¬ hit1883 q → ¬ hit1885 q → ¬ hit2757 q → ¬ hit2763 q → ¬ hit2768 q → False
+  offer86 : ¬ hit93 q → ¬ hit94 q → ¬ hit95 q → ¬ hit96 q → ¬ hit1028 q → ¬ hit1036 q → ¬ hit2836 q → ¬ hit2838 q → False
+  offer87 : ¬ hit93 q → ¬ hit1087 q → ¬ hit1106 q → False
+  offer88 : ¬ hit98 q → ¬ hit102 q → ¬ hit104 q → ¬ hit105 q → ¬ hit1022 q → ¬ hit1025 q → ¬ hit1029 q → ¬ hit1037 q → ¬ hit2743 q → ¬ hit2747 q → ¬ hit2757 q → ¬ hit2781 q → ¬ hit2836 q → ¬ hit2838 q → False
+  offer89 : ¬ hit98 q → ¬ hit1076 q → ¬ hit1080 q → ¬ hit1088 q → ¬ hit1107 q → ¬ hit2743 q → ¬ hit2747 q → ¬ hit2757 q → ¬ hit2781 q → False
+  offer90 : ¬ hit113 q → ¬ hit1077 q → ¬ hit1079 q → ¬ hit1082 q → ¬ hit1090 q → ¬ hit1110 q → ¬ hit1491 q → ¬ hit1494 q → ¬ hit1502 q → ¬ hit1520 q → ¬ hit2744 q → ¬ hit2746 q → ¬ hit2749 q → ¬ hit2759 q → ¬ hit2783 q → False
+  offer91 : ¬ hit121 q → ¬ hit122 q → ¬ hit123 q → ¬ hit124 q → ¬ hit1022 q → ¬ hit1027 q → ¬ hit1031 q → ¬ hit1039 q → ¬ hit2743 q → ¬ hit2750 q → ¬ hit2760 q → ¬ hit2784 q → ¬ hit2836 q → ¬ hit2838 q → False
+  offer92 : ¬ hit121 q → ¬ hit1076 q → ¬ hit1083 q → ¬ hit1091 q → ¬ hit1111 q → ¬ hit2743 q → ¬ hit2750 q → ¬ hit2760 q → ¬ hit2784 q → False
+  offer93 : ¬ hit126 q → ¬ hit1078 q → ¬ hit1079 q → ¬ hit1084 q → ¬ hit1092 q → ¬ hit1113 q → ¬ hit1491 q → ¬ hit1496 q → ¬ hit1504 q → ¬ hit1522 q → ¬ hit2745 q → ¬ hit2746 q → ¬ hit2751 q → ¬ hit2761 q → ¬ hit2785 q → False
+  offer94 : ¬ hit131 q → ¬ hit1076 q → ¬ hit1093 q → ¬ hit1114 q → ¬ hit1449 q → ¬ hit1450 q → ¬ hit1453 q → ¬ hit1457 q → ¬ hit1471 q → ¬ hit2743 q → ¬ hit2752 q → ¬ hit2762 q → ¬ hit2786 q → False
+  offer95 : ¬ hit132 q → ¬ hit1076 q → ¬ hit1094 q → ¬ hit1115 q → ¬ hit1505 q → ¬ hit1523 q → ¬ hit2743 q → ¬ hit2763 q → ¬ hit2787 q → False
+  offer96 : ¬ hit133 q → ¬ hit1095 q → False
+  offer97 : ¬ hit134 q → ¬ hit1080 q → ¬ hit1083 q → ¬ hit1096 q → ¬ hit1117 q → ¬ hit2747 q → ¬ hit2750 q → ¬ hit2765 q → ¬ hit2789 q → False
+  offer98 : ¬ hit136 q → ¬ hit1081 q → ¬ hit1082 q → ¬ hit1084 q → ¬ hit1097 q → ¬ hit1119 q → ¬ hit1494 q → ¬ hit1496 q → ¬ hit1508 q → ¬ hit1526 q → ¬ hit2748 q → ¬ hit2749 q → ¬ hit2751 q → ¬ hit2766 q → ¬ hit2790 q → False
+  offer99 : ¬ hit147 q → ¬ hit1080 q → ¬ hit1099 q → ¬ hit1509 q → ¬ hit1527 q → ¬ hit2747 q → ¬ hit2768 q → ¬ hit2792 q → False
+  offer100 : ¬ hit148 q → ¬ hit919 q → ¬ hit926 q → ¬ hit927 q → ¬ hit929 q → ¬ hit930 q → ¬ hit932 q → ¬ hit935 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit952 q → ¬ hit1510 q → ¬ hit1528 q → ¬ hit2747 q → ¬ hit2754 q → ¬ hit2769 q → ¬ hit2793 q → False
+  offer101 : ¬ hit149 q → ¬ hit1100 q → False
+  offer102 : ¬ hit150 q → ¬ hit1083 q → ¬ hit1102 q → ¬ hit1512 q → ¬ hit1530 q → ¬ hit2750 q → ¬ hit2772 q → ¬ hit2796 q → False
+  offer103 : ¬ hit151 q → ¬ hit152 q → ¬ hit153 q → ¬ hit154 q → ¬ hit155 q → False
+  offer104 : ¬ hit162 q → ¬ hit163 q → ¬ hit164 q → ¬ hit165 q → ¬ hit166 q → ¬ hit833 q → ¬ hit839 q → ¬ hit2775 q → ¬ hit2799 q → False
+  offer105 : ¬ hit173 q → ¬ hit174 q → ¬ hit175 q → ¬ hit176 q → ¬ hit177 q → ¬ hit835 q → ¬ hit841 q → ¬ hit2777 q → ¬ hit2801 q → False
+  offer106 : ¬ hit184 q → ¬ hit1087 q → ¬ hit1095 q → False
+  offer107 : ¬ hit191 q → ¬ hit1088 q → ¬ hit1093 q → ¬ hit1098 q → ¬ hit1452 q → ¬ hit1453 q → ¬ hit1454 q → ¬ hit1459 q → ¬ hit1471 q → ¬ hit2757 q → ¬ hit2762 q → ¬ hit2767 q → False
+  offer108 : ¬ hit192 q → ¬ hit193 q → ¬ hit194 q → ¬ hit195 q → ¬ hit1095 q → ¬ hit1100 q → False
+  offer109 : ¬ hit196 q → ¬ hit896 q → ¬ hit899 q → ¬ hit900 q → ¬ hit901 q → ¬ hit902 q → ¬ hit904 q → ¬ hit906 q → ¬ hit908 q → ¬ hit909 q → ¬ hit910 q → ¬ hit911 q → ¬ hit1630 q → ¬ hit1631 q → ¬ hit2765 q → ¬ hit2767 q → ¬ hit2771 q → False
+  offer110 : ¬ hit196 q → ¬ hit1096 q → ¬ hit1098 q → ¬ hit1101 q → ¬ hit1407 q → ¬ hit1408 q → ¬ hit1409 q → ¬ hit1412 q → ¬ hit1421 q → ¬ hit2765 q → ¬ hit2767 q → ¬ hit2771 q → False
+  offer111 : ¬ hit197 q → ¬ hit198 q → ¬ hit199 q → ¬ hit200 q → ¬ hit201 q → False
+  offer112 : ¬ hit202 q → ¬ hit203 q → ¬ hit204 q → ¬ hit205 q → ¬ hit206 q → ¬ hit833 q → ¬ hit845 q → ¬ hit2775 q → ¬ hit2840 q → False
+  offer113 : ¬ hit207 q → ¬ hit208 q → ¬ hit209 q → ¬ hit210 q → ¬ hit211 q → False
+  offer114 : ¬ hit212 q → ¬ hit213 q → ¬ hit214 q → ¬ hit215 q → ¬ hit216 q → ¬ hit835 q → ¬ hit847 q → ¬ hit2777 q → ¬ hit2843 q → False
+  offer115 : ¬ hit232 q → ¬ hit233 q → ¬ hit234 q → ¬ hit236 q → ¬ hit1071 q → ¬ hit1100 q → ¬ hit1107 q → ¬ hit1114 q → ¬ hit1254 q → ¬ hit1255 q → ¬ hit1256 q → ¬ hit1258 q → ¬ hit1270 q → ¬ hit2737 q → ¬ hit2781 q → ¬ hit2786 q → ¬ hit2791 q → False
+  offer116 : ¬ hit233 q → ¬ hit1187 q → ¬ hit1190 q → ¬ hit1639 q → ¬ hit1641 q → ¬ hit2593 q → ¬ hit2596 q → ¬ hit2598 q → ¬ hit2599 q → ¬ hit2600 q → ¬ hit2601 q → ¬ hit2602 q → ¬ hit2603 q → ¬ hit2604 q → ¬ hit2605 q → ¬ hit2606 q → ¬ hit2607 q → ¬ hit2608 q → False
+  offer117 : ¬ hit232 q → ¬ hit233 q → ¬ hit234 q → ¬ hit236 q → ¬ hit1167 q → ¬ hit1182 q → ¬ hit1187 q → ¬ hit1190 q → ¬ hit1875 q → ¬ hit1891 q → ¬ hit1894 q → ¬ hit1960 q → ¬ hit1961 q → ¬ hit1962 q → ¬ hit1964 q → ¬ hit1966 q → ¬ hit1967 q → ¬ hit1971 q → ¬ hit1972 q → ¬ hit1973 q → ¬ hit1975 q → ¬ hit1976 q → ¬ hit1977 q → False
+  offer118 : ¬ hit241 q → ¬ hit1107 q → ¬ hit1115 q → ¬ hit1523 q → ¬ hit1527 q → ¬ hit2781 q → ¬ hit2787 q → ¬ hit2792 q → False
+  offer119 : ¬ hit248 q → ¬ hit249 q → ¬ hit250 q → ¬ hit251 q → ¬ hit1189 q → ¬ hit1190 q → ¬ hit1891 q → ¬ hit1897 q → ¬ hit1978 q → ¬ hit1983 q → ¬ hit1985 q → ¬ hit1988 q → ¬ hit1990 q → ¬ hit1994 q → ¬ hit1996 q → ¬ hit1998 q → ¬ hit1999 q → ¬ hit2000 q → ¬ hit2001 q → ¬ hit2002 q → False
+  offer120 : ¬ hit252 q → ¬ hit253 q → ¬ hit254 q → ¬ hit255 q → ¬ hit1523 q → ¬ hit1530 q → ¬ hit2775 q → ¬ hit2777 q → ¬ hit2784 q → ¬ hit2787 q → ¬ hit2796 q → False
+  offer121 : ¬ hit256 q → ¬ hit257 q → ¬ hit258 q → ¬ hit259 q → ¬ hit697 q → ¬ hit699 q → ¬ hit700 q → ¬ hit701 q → ¬ hit703 q → ¬ hit705 q → ¬ hit706 q → ¬ hit707 q → ¬ hit708 q → ¬ hit1590 q → ¬ hit1591 q → ¬ hit2777 q → ¬ hit2789 q → ¬ hit2791 q → ¬ hit2795 q → ¬ hit2815 q → False
+  offer122 : ¬ hit256 q → ¬ hit919 q → ¬ hit926 q → ¬ hit932 q → ¬ hit933 q → ¬ hit934 q → ¬ hit936 q → ¬ hit940 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit952 q → ¬ hit1590 q → ¬ hit1591 q → ¬ hit2789 q → ¬ hit2791 q → ¬ hit2795 q → False
+  offer123 : ¬ hit256 q → ¬ hit1191 q → ¬ hit1590 q → ¬ hit1591 q → ¬ hit2539 q → ¬ hit2540 q → ¬ hit2541 q → ¬ hit2542 q → ¬ hit2543 q → ¬ hit2544 q → ¬ hit2545 q → ¬ hit2546 q → ¬ hit2547 q → ¬ hit2548 q → ¬ hit2549 q → ¬ hit2550 q → ¬ hit2551 q → False
+  offer124 : ¬ hit260 q → ¬ hit261 q → ¬ hit262 q → ¬ hit263 q → ¬ hit1117 q → ¬ hit1281 q → ¬ hit1283 q → ¬ hit2789 q → ¬ hit2792 q → ¬ hit2796 q → False
+  offer125 : ¬ hit264 q → ¬ hit265 q → ¬ hit266 q → ¬ hit267 q → ¬ hit268 q → False
+  offer126 : ¬ hit269 q → ¬ hit270 q → ¬ hit271 q → ¬ hit272 q → ¬ hit273 q → ¬ hit839 q → ¬ hit845 q → ¬ hit2799 q → ¬ hit2840 q → False
+  offer127 : ¬ hit275 q → ¬ hit278 q → ¬ hit285 q → ¬ hit290 q → ¬ hit591 q → ¬ hit597 q → ¬ hit598 q → ¬ hit602 q → ¬ hit603 q → ¬ hit606 q → ¬ hit608 q → ¬ hit609 q → ¬ hit611 q → ¬ hit2799 q → ¬ hit2801 q → False
+  offer128 : ¬ hit275 q → ¬ hit279 q → ¬ hit284 q → ¬ hit288 q → ¬ hit293 q → ¬ hit641 q → ¬ hit648 q → ¬ hit649 q → ¬ hit655 q → ¬ hit657 q → ¬ hit658 q → ¬ hit660 q → ¬ hit1505 q → ¬ hit1509 q → ¬ hit2757 q → ¬ hit2763 q → ¬ hit2768 q → ¬ hit2799 q → ¬ hit2801 q → False
+  offer129 : ¬ hit275 q → ¬ hit278 q → ¬ hit289 q → ¬ hit294 q → ¬ hit668 q → ¬ hit673 q → ¬ hit674 q → ¬ hit684 q → ¬ hit686 q → ¬ hit687 q → ¬ hit688 q → ¬ hit2799 q → ¬ hit2801 q → False
+  offer130 : ¬ hit297 q → ¬ hit298 q → ¬ hit299 q → ¬ hit300 q → ¬ hit301 q → False
+  offer131 : ¬ hit302 q → ¬ hit303 q → ¬ hit304 q → ¬ hit305 q → ¬ hit306 q → ¬ hit841 q → ¬ hit847 q → ¬ hit2801 q → ¬ hit2843 q → False
+  offer132 : ¬ hit313 q → ¬ hit314 q → ¬ hit315 q → ¬ hit316 q → ¬ hit974 q → ¬ hit975 q → ¬ hit976 q → ¬ hit977 q → ¬ hit978 q → ¬ hit979 q → ¬ hit980 q → ¬ hit984 q → ¬ hit985 q → ¬ hit986 q → ¬ hit988 q → False
+  offer133 : ¬ hit317 q → ¬ hit318 q → ¬ hit319 q → ¬ hit320 q → ¬ hit919 q → ¬ hit923 q → ¬ hit925 q → ¬ hit926 q → ¬ hit932 q → ¬ hit937 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit952 q → False
+  offer134 : ¬ hit322 q → ¬ hit324 q → ¬ hit326 q → ¬ hit327 q → ¬ hit689 q → ¬ hit693 q → ¬ hit694 q → ¬ hit695 q → ¬ hit696 q → ¬ hit1541 q → ¬ hit2775 q → ¬ hit2814 q → False
+  offer135 : ¬ hit321 q → ¬ hit322 q → ¬ hit323 q → ¬ hit325 q → ¬ hit896 q → ¬ hit897 q → ¬ hit898 q → ¬ hit899 q → ¬ hit903 q → ¬ hit904 q → ¬ hit908 q → ¬ hit909 q → ¬ hit910 q → ¬ hit911 q → False
+  offer136 : ¬ hit321 q → ¬ hit322 q → ¬ hit323 q → ¬ hit325 q → ¬ hit2520 q → ¬ hit2521 q → ¬ hit2522 q → ¬ hit2523 q → ¬ hit2524 q → ¬ hit2525 q → ¬ hit2526 q → ¬ hit2527 q → ¬ hit2528 q → ¬ hit2529 q → ¬ hit2530 q → ¬ hit2531 q → False
+  offer137 : ¬ hit328 q → ¬ hit329 q → ¬ hit330 q → ¬ hit331 q → ¬ hit919 q → ¬ hit923 q → ¬ hit925 q → ¬ hit926 q → ¬ hit932 q → ¬ hit937 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit952 q → False
+  offer138 : ¬ hit332 q → ¬ hit333 q → ¬ hit334 q → ¬ hit336 q → ¬ hit591 q → ¬ hit600 q → ¬ hit601 q → ¬ hit602 q → ¬ hit603 q → ¬ hit606 q → ¬ hit608 q → ¬ hit609 q → ¬ hit611 q → ¬ hit1547 q → ¬ hit1548 q → ¬ hit2830 q → ¬ hit2832 q → False
+  offer139 : ¬ hit332 q → ¬ hit333 q → ¬ hit335 q → ¬ hit337 q → ¬ hit668 q → ¬ hit681 q → ¬ hit682 q → ¬ hit684 q → ¬ hit686 q → ¬ hit687 q → ¬ hit688 q → ¬ hit1547 q → ¬ hit1548 q → ¬ hit2830 q → ¬ hit2832 q → False
+  offer140 : ¬ hit345 q → ¬ hit434 q → ¬ hit449 q → ¬ hit464 q → ¬ hit465 q → ¬ hit466 q → ¬ hit469 q → ¬ hit471 q → ¬ hit472 q → ¬ hit473 q → ¬ hit475 q → ¬ hit476 q → ¬ hit477 q → ¬ hit1874 q → ¬ hit1908 q → ¬ hit1914 q → ¬ hit2485 q → ¬ hit2486 q → ¬ hit2491 q → ¬ hit2494 q → ¬ hit2497 q → ¬ hit2498 q → ¬ hit2499 q → ¬ hit2500 q → False
+  offer141 : ¬ hit345 q → ¬ hit464 q → ¬ hit467 q → ¬ hit468 q → ¬ hit472 q → ¬ hit473 q → ¬ hit474 q → ¬ hit475 q → ¬ hit476 q → ¬ hit477 q → ¬ hit1874 q → ¬ hit2501 q → ¬ hit2502 q → ¬ hit2507 q → ¬ hit2509 q → ¬ hit2511 q → ¬ hit2513 q → ¬ hit2515 q → ¬ hit2516 q → ¬ hit2517 q → ¬ hit2518 q → ¬ hit2519 q → False
+  offer142 : ¬ hit346 q → ¬ hit434 q → ¬ hit443 q → ¬ hit479 q → ¬ hit480 q → ¬ hit481 q → ¬ hit482 q → ¬ hit483 q → ¬ hit484 q → ¬ hit485 q → ¬ hit486 q → ¬ hit487 q → ¬ hit488 q → ¬ hit489 q → ¬ hit1875 q → ¬ hit1908 q → ¬ hit1912 q → ¬ hit2469 q → ¬ hit2470 q → ¬ hit2475 q → ¬ hit2478 q → ¬ hit2481 q → ¬ hit2482 q → ¬ hit2483 q → ¬ hit2484 q → False
+  offer143 : ¬ hit349 q → ¬ hit491 q → ¬ hit492 q → ¬ hit493 q → ¬ hit494 q → ¬ hit495 q → ¬ hit496 q → ¬ hit497 q → ¬ hit499 q → ¬ hit500 q → ¬ hit501 q → False
+  offer144 : ¬ hit387 q → ¬ hit416 q → ¬ hit567 q → ¬ hit568 q → ¬ hit569 q → ¬ hit570 q → ¬ hit571 q → ¬ hit572 q → ¬ hit573 q → ¬ hit574 q → ¬ hit575 q → ¬ hit576 q → ¬ hit577 q → ¬ hit578 q → ¬ hit2428 q → ¬ hit2434 q → False
+  offer145 : ¬ hit389 q → ¬ hit418 q → ¬ hit579 q → ¬ hit580 q → ¬ hit581 q → ¬ hit582 q → ¬ hit583 q → ¬ hit584 q → ¬ hit585 q → ¬ hit586 q → ¬ hit587 q → ¬ hit588 q → ¬ hit589 q → ¬ hit590 q → ¬ hit2429 q → ¬ hit2435 q → False
+  offer146 : ¬ hit450 q → ¬ hit452 q → ¬ hit591 q → ¬ hit600 q → ¬ hit601 q → ¬ hit602 q → ¬ hit603 q → ¬ hit606 q → ¬ hit608 q → ¬ hit609 q → ¬ hit611 q → ¬ hit1547 q → ¬ hit1548 q → ¬ hit2609 q → ¬ hit2612 q → ¬ hit2616 q → ¬ hit2620 q → ¬ hit2623 q → ¬ hit2626 q → ¬ hit2627 q → ¬ hit2630 q → ¬ hit2631 q → ¬ hit2632 q → ¬ hit2633 q → False
+  offer147 : ¬ hit455 q → ¬ hit457 q → ¬ hit591 q → ¬ hit602 q → ¬ hit603 q → ¬ hit604 q → ¬ hit605 q → ¬ hit606 q → ¬ hit608 q → ¬ hit609 q → ¬ hit611 q → ¬ hit2668 q → ¬ hit2671 q → ¬ hit2672 q → ¬ hit2675 q → ¬ hit2677 q → ¬ hit2679 q → ¬ hit2680 q → ¬ hit2682 q → ¬ hit2683 q → ¬ hit2684 q → ¬ hit2685 q → False
+  offer148 : ¬ hit367 q → ¬ hit370 q → ¬ hit375 q → ¬ hit455 q → ¬ hit459 q → ¬ hit625 q → ¬ hit626 q → ¬ hit627 q → ¬ hit630 q → ¬ hit631 q → ¬ hit633 q → ¬ hit635 q → ¬ hit2656 q → ¬ hit2657 q → ¬ hit2658 q → ¬ hit2659 q → ¬ hit2660 q → ¬ hit2661 q → ¬ hit2662 q → ¬ hit2663 q → ¬ hit2664 q → ¬ hit2665 q → ¬ hit2666 q → ¬ hit2667 q → False
+  offer149 : ¬ hit367 q → ¬ hit373 q → ¬ hit378 q → ¬ hit450 q → ¬ hit459 q → ¬ hit641 q → ¬ hit652 q → ¬ hit655 q → ¬ hit656 q → ¬ hit658 q → ¬ hit660 q → ¬ hit1830 q → ¬ hit1833 q → ¬ hit1834 q → ¬ hit1835 q → ¬ hit1838 q → ¬ hit1839 q → ¬ hit1841 q → ¬ hit1844 q → ¬ hit2072 q → ¬ hit2074 q → ¬ hit2076 q → ¬ hit2078 q → ¬ hit2080 q → ¬ hit2086 q → ¬ hit2088 q → ¬ hit2091 q → ¬ hit2095 q → ¬ hit2096 q → ¬ hit2097 q → ¬ hit2098 q → ¬ hit2099 q → ¬ hit2101 q → ¬ hit2102 q → ¬ hit2103 q → False
+  offer150 : ¬ hit367 q → ¬ hit373 q → ¬ hit378 q → ¬ hit641 q → ¬ hit655 q → ¬ hit658 q → ¬ hit660 q → ¬ hit1883 q → ¬ hit1885 q → ¬ hit2040 q → ¬ hit2041 q → ¬ hit2042 q → ¬ hit2043 q → ¬ hit2044 q → ¬ hit2045 q → ¬ hit2046 q → ¬ hit2049 q → ¬ hit2052 q → ¬ hit2053 q → ¬ hit2054 q → ¬ hit2056 q → ¬ hit2057 q → False
+  offer151 : ¬ hit416 q → ¬ hit418 q → ¬ hit668 q → ¬ hit673 q → ¬ hit674 q → ¬ hit684 q → ¬ hit686 q → ¬ hit687 q → ¬ hit688 q → ¬ hit2390 q → ¬ hit2391 q → ¬ hit2392 q → ¬ hit2393 q → ¬ hit2394 q → ¬ hit2395 q → ¬ hit2396 q → ¬ hit2397 q → ¬ hit2398 q → ¬ hit2399 q → ¬ hit2400 q → False
+  offer152 : ¬ hit444 q → ¬ hit446 q → ¬ hit668 q → ¬ hit677 q → ¬ hit678 q → ¬ hit684 q → ¬ hit686 q → ¬ hit687 q → ¬ hit688 q → ¬ hit1544 q → ¬ hit1545 q → ¬ hit2582 q → ¬ hit2583 q → ¬ hit2584 q → ¬ hit2585 q → ¬ hit2586 q → ¬ hit2587 q → ¬ hit2588 q → ¬ hit2589 q → ¬ hit2590 q → ¬ hit2591 q → ¬ hit2592 q → False
+  offer153 : ¬ hit450 q → ¬ hit452 q → ¬ hit668 q → ¬ hit681 q → ¬ hit682 q → ¬ hit684 q → ¬ hit686 q → ¬ hit687 q → ¬ hit688 q → ¬ hit1547 q → ¬ hit1548 q → ¬ hit2609 q → ¬ hit2612 q → ¬ hit2616 q → ¬ hit2622 q → ¬ hit2623 q → ¬ hit2626 q → ¬ hit2629 q → ¬ hit2630 q → ¬ hit2631 q → ¬ hit2632 q → ¬ hit2633 q → False
+  offer154 : ¬ hit444 q → ¬ hit459 q → ¬ hit668 q → ¬ hit677 q → ¬ hit684 q → ¬ hit685 q → ¬ hit687 q → ¬ hit688 q → ¬ hit1808 q → ¬ hit1813 q → ¬ hit1818 q → ¬ hit1819 q → ¬ hit1820 q → ¬ hit1823 q → ¬ hit2072 q → ¬ hit2073 q → ¬ hit2079 q → ¬ hit2080 q → ¬ hit2086 q → ¬ hit2090 q → ¬ hit2091 q → ¬ hit2093 q → ¬ hit2094 q → ¬ hit2095 q → ¬ hit2098 q → ¬ hit2099 q → ¬ hit2101 q → ¬ hit2102 q → ¬ hit2103 q → False
+  offer155 : ¬ hit450 q → ¬ hit459 q → ¬ hit668 q → ¬ hit681 q → ¬ hit684 q → ¬ hit685 q → ¬ hit687 q → ¬ hit688 q → ¬ hit1830 q → ¬ hit1832 q → ¬ hit1838 q → ¬ hit1840 q → ¬ hit1841 q → ¬ hit1844 q → ¬ hit2072 q → ¬ hit2073 q → ¬ hit2079 q → ¬ hit2080 q → ¬ hit2086 q → ¬ hit2090 q → ¬ hit2091 q → ¬ hit2095 q → ¬ hit2096 q → ¬ hit2097 q → ¬ hit2098 q → ¬ hit2099 q → ¬ hit2101 q → ¬ hit2102 q → ¬ hit2103 q → False
+  offer156 : ¬ hit389 q → ¬ hit457 q → ¬ hit709 q → ¬ hit711 q → ¬ hit712 q → ¬ hit713 q → ¬ hit714 q → ¬ hit715 q → ¬ hit716 q → ¬ hit717 q → ¬ hit719 q → ¬ hit720 q → ¬ hit2429 q → ¬ hit2437 q → False
+  offer157 : ¬ hit721 q → ¬ hit723 q → ¬ hit724 q → ¬ hit725 q → ¬ hit726 q → ¬ hit727 q → ¬ hit728 q → ¬ hit729 q → ¬ hit730 q → ¬ hit731 q → ¬ hit732 q → ¬ hit733 q → False
+  offer158 : ¬ hit387 q → ¬ hit389 q → ¬ hit392 q → ¬ hit400 q → ¬ hit406 q → ¬ hit1523 q → ¬ hit1527 q → ¬ hit2323 q → ¬ hit2324 q → ¬ hit2325 q → ¬ hit2326 q → ¬ hit2327 q → ¬ hit2328 q → ¬ hit2329 q → ¬ hit2330 q → ¬ hit2331 q → ¬ hit2332 q → False
+  offer159 : ¬ hit770 q → ¬ hit772 q → ¬ hit773 q → ¬ hit774 q → ¬ hit775 q → ¬ hit776 q → ¬ hit777 q → ¬ hit778 q → ¬ hit779 q → ¬ hit780 q → ¬ hit781 q → ¬ hit782 q → False
+  offer160 : ¬ hit349 q → ¬ hit392 q → ¬ hit396 q → ¬ hit402 q → ¬ hit784 q → ¬ hit785 q → ¬ hit787 q → ¬ hit789 q → ¬ hit790 q → ¬ hit791 q → ¬ hit792 q → ¬ hit1978 q → ¬ hit1980 q → ¬ hit1983 q → ¬ hit1986 q → ¬ hit1990 q → ¬ hit1991 q → ¬ hit1996 q → ¬ hit1998 q → ¬ hit1999 q → ¬ hit2000 q → ¬ hit2001 q → ¬ hit2002 q → False
+  offer161 : ¬ hit346 q → ¬ hit392 q → ¬ hit400 q → ¬ hit406 q → ¬ hit803 q → ¬ hit804 q → ¬ hit805 q → ¬ hit806 q → ¬ hit807 q → ¬ hit810 q → ¬ hit811 q → ¬ hit812 q → ¬ hit1875 q → ¬ hit1892 q → ¬ hit1895 q → ¬ hit1960 q → ¬ hit1961 q → ¬ hit1963 q → ¬ hit1965 q → ¬ hit1966 q → ¬ hit1968 q → ¬ hit1971 q → ¬ hit1972 q → ¬ hit1973 q → ¬ hit1975 q → ¬ hit1976 q → ¬ hit1977 q → False
+  offer162 : ¬ hit389 q → ¬ hit462 q → ¬ hit835 q → ¬ hit847 q → ¬ hit2268 q → ¬ hit2269 q → ¬ hit2270 q → ¬ hit2271 q → ¬ hit2272 q → ¬ hit2273 q → ¬ hit2274 q → ¬ hit2275 q → ¬ hit2276 q → ¬ hit2278 q → ¬ hit2279 q → False
+  offer163 : ¬ hit418 q → ¬ hit462 q → ¬ hit841 q → ¬ hit847 q → ¬ hit2401 q → ¬ hit2402 q → ¬ hit2403 q → ¬ hit2404 q → ¬ hit2405 q → ¬ hit2406 q → ¬ hit2407 q → ¬ hit2408 q → ¬ hit2409 q → ¬ hit2411 q → ¬ hit2412 q → False
+  offer164 : ¬ hit2714 q → ¬ hit2715 q → ¬ hit2716 q → ¬ hit2717 q → ¬ hit2718 q → ¬ hit2719 q → ¬ hit2720 q → ¬ hit2721 q → ¬ hit2722 q → ¬ hit2723 q → ¬ hit2725 q → ¬ hit2726 q → False
+  offer165 : ¬ hit387 q → ¬ hit459 q → ¬ hit833 q → ¬ hit845 q → ¬ hit2249 q → ¬ hit2250 q → ¬ hit2251 q → ¬ hit2252 q → ¬ hit2253 q → ¬ hit2254 q → ¬ hit2255 q → ¬ hit2256 q → ¬ hit2257 q → ¬ hit2259 q → ¬ hit2260 q → False
+  offer166 : ¬ hit416 q → ¬ hit459 q → ¬ hit839 q → ¬ hit845 q → ¬ hit2378 q → ¬ hit2379 q → ¬ hit2380 q → ¬ hit2381 q → ¬ hit2382 q → ¬ hit2383 q → ¬ hit2384 q → ¬ hit2385 q → ¬ hit2386 q → ¬ hit2388 q → ¬ hit2389 q → False
+  offer167 : ¬ hit2686 q → ¬ hit2687 q → ¬ hit2688 q → ¬ hit2689 q → ¬ hit2690 q → ¬ hit2691 q → ¬ hit2692 q → ¬ hit2693 q → ¬ hit2694 q → ¬ hit2695 q → ¬ hit2697 q → ¬ hit2698 q → False
+  offer168 : ¬ hit416 q → ¬ hit459 q → ¬ hit839 q → ¬ hit845 q → ¬ hit1718 q → ¬ hit1720 q → ¬ hit1721 q → ¬ hit1722 q → ¬ hit1723 q → ¬ hit1724 q → ¬ hit1725 q → ¬ hit1726 q → ¬ hit1729 q → ¬ hit2072 q → ¬ hit2080 q → ¬ hit2081 q → ¬ hit2084 q → ¬ hit2086 q → ¬ hit2087 q → ¬ hit2088 q → ¬ hit2089 q → ¬ hit2091 q → ¬ hit2092 q → ¬ hit2095 q → ¬ hit2098 q → ¬ hit2099 q → ¬ hit2101 q → ¬ hit2102 q → ¬ hit2103 q → False
+  offer169 : ¬ hit435 q → ¬ hit444 q → ¬ hit867 q → ¬ hit868 q → ¬ hit869 q → ¬ hit870 q → ¬ hit871 q → ¬ hit874 q → ¬ hit875 q → ¬ hit876 q → ¬ hit877 q → ¬ hit1293 q → ¬ hit1297 q → ¬ hit2634 q → ¬ hit2635 q → ¬ hit2636 q → ¬ hit2637 q → ¬ hit2638 q → ¬ hit2639 q → ¬ hit2640 q → ¬ hit2641 q → ¬ hit2642 q → ¬ hit2643 q → ¬ hit2644 q → ¬ hit2645 q → ¬ hit2646 q → ¬ hit2647 q → ¬ hit2648 q → False
+  offer170 : ¬ hit346 q → ¬ hit878 q → ¬ hit879 q → ¬ hit885 q → ¬ hit886 q → ¬ hit889 q → ¬ hit890 q → ¬ hit893 q → ¬ hit894 q → ¬ hit895 q → ¬ hit1875 q → ¬ hit1960 q → ¬ hit1966 q → ¬ hit1969 q → ¬ hit1970 q → ¬ hit1971 q → ¬ hit1972 q → ¬ hit1973 q → ¬ hit1974 q → ¬ hit1975 q → ¬ hit1976 q → ¬ hit1977 q → False
+  offer171 : ¬ hit444 q → ¬ hit450 q → ¬ hit919 q → ¬ hit920 q → ¬ hit925 q → ¬ hit926 q → ¬ hit931 q → ¬ hit932 q → ¬ hit939 q → ¬ hit943 q → ¬ hit946 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit952 q → ¬ hit1297 q → ¬ hit1299 q → ¬ hit2559 q → ¬ hit2560 q → ¬ hit2561 q → ¬ hit2562 q → ¬ hit2563 q → ¬ hit2564 q → ¬ hit2565 q → ¬ hit2566 q → ¬ hit2567 q → ¬ hit2568 q → ¬ hit2569 q → False
+  offer172 : ¬ hit919 q → ¬ hit920 q → ¬ hit925 q → ¬ hit926 q → ¬ hit931 q → ¬ hit932 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit952 q → ¬ hit2593 q → ¬ hit2594 q → ¬ hit2595 q → ¬ hit2596 q → ¬ hit2597 q → ¬ hit2598 q → ¬ hit2602 q → ¬ hit2604 q → ¬ hit2605 q → ¬ hit2606 q → ¬ hit2607 q → ¬ hit2608 q → False
+  offer173 : ¬ hit919 q → ¬ hit923 q → ¬ hit925 q → ¬ hit926 q → ¬ hit932 q → ¬ hit937 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit952 q → ¬ hit2570 q → ¬ hit2571 q → ¬ hit2572 q → ¬ hit2573 q → ¬ hit2574 q → ¬ hit2575 q → ¬ hit2576 q → ¬ hit2577 q → ¬ hit2578 q → ¬ hit2579 q → ¬ hit2580 q → ¬ hit2581 q → False
+  offer174 : ¬ hit444 q → ¬ hit459 q → ¬ hit919 q → ¬ hit926 q → ¬ hit932 q → ¬ hit942 q → ¬ hit943 q → ¬ hit948 q → ¬ hit949 q → ¬ hit950 q → ¬ hit951 q → ¬ hit952 q → ¬ hit1808 q → ¬ hit1818 q → ¬ hit1820 q → ¬ hit1823 q → ¬ hit2040 q → ¬ hit2044 q → ¬ hit2045 q → ¬ hit2049 q → ¬ hit2050 q → ¬ hit2051 q → ¬ hit2052 q → ¬ hit2053 q → ¬ hit2054 q → ¬ hit2055 q → ¬ hit2056 q → ¬ hit2057 q → False
+  offer175 : ¬ hit435 q → ¬ hit459 q → ¬ hit974 q → ¬ hit977 q → ¬ hit978 q → ¬ hit980 q → ¬ hit981 q → ¬ hit982 q → ¬ hit984 q → ¬ hit985 q → ¬ hit986 q → ¬ hit987 q → ¬ hit988 q → ¬ hit1777 q → ¬ hit1785 q → ¬ hit1786 q → ¬ hit1789 q → ¬ hit2040 q → ¬ hit2044 q → ¬ hit2045 q → ¬ hit2047 q → ¬ hit2048 q → ¬ hit2049 q → ¬ hit2052 q → ¬ hit2053 q → ¬ hit2054 q → ¬ hit2055 q → ¬ hit2056 q → ¬ hit2057 q → False
+  offer176 : ¬ hit1003 q → ¬ hit1004 q → ¬ hit1005 q → ¬ hit1006 q → ¬ hit1007 q → ¬ hit1008 q → ¬ hit1009 q → ¬ hit1010 q → ¬ hit1011 q → ¬ hit1012 q → ¬ hit1014 q → ¬ hit1015 q → False
+  offer177 : ¬ hit455 q → ¬ hit457 q → ¬ hit1028 q → ¬ hit1033 q → ¬ hit2207 q → ¬ hit2208 q → ¬ hit2209 q → ¬ hit2210 q → ¬ hit2211 q → ¬ hit2212 q → ¬ hit2213 q → ¬ hit2214 q → ¬ hit2215 q → ¬ hit2216 q → ¬ hit2217 q → False
+  offer178 : ¬ hit1049 q → ¬ hit1050 q → ¬ hit1051 q → ¬ hit1052 q → ¬ hit1053 q → ¬ hit1054 q → ¬ hit1055 q → ¬ hit1056 q → ¬ hit1057 q → ¬ hit1058 q → ¬ hit1060 q → ¬ hit1061 q → False
+  offer179 : ¬ hit1225 q → ¬ hit1227 q → ¬ hit1230 q → ¬ hit1237 q → False
+  offer180 : ¬ hit345 q → ¬ hit434 q → ¬ hit449 q → ¬ hit1070 q → ¬ hit1095 q → ¬ hit1141 q → ¬ hit1152 q → ¬ hit1240 q → ¬ hit1241 q → ¬ hit1244 q → ¬ hit1246 q → ¬ hit1252 q → ¬ hit2485 q → ¬ hit2486 q → ¬ hit2491 q → ¬ hit2494 q → ¬ hit2497 q → ¬ hit2498 q → ¬ hit2499 q → ¬ hit2500 q → False
+  offer181 : ¬ hit345 q → ¬ hit1070 q → ¬ hit1095 q → ¬ hit1242 q → ¬ hit1243 q → ¬ hit1249 q → ¬ hit1252 q → ¬ hit2501 q → ¬ hit2502 q → ¬ hit2507 q → ¬ hit2509 q → ¬ hit2511 q → ¬ hit2513 q → ¬ hit2515 q → ¬ hit2516 q → ¬ hit2517 q → ¬ hit2518 q → ¬ hit2519 q → False
+  offer182 : ¬ hit346 q → ¬ hit434 q → ¬ hit443 q → ¬ hit1071 q → ¬ hit1100 q → ¬ hit1141 q → ¬ hit1149 q → ¬ hit1258 q → ¬ hit1259 q → ¬ hit1262 q → ¬ hit1264 q → ¬ hit1270 q → ¬ hit2469 q → ¬ hit2470 q → ¬ hit2475 q → ¬ hit2478 q → ¬ hit2481 q → ¬ hit2482 q → ¬ hit2483 q → ¬ hit2484 q → False
+  offer183 : ¬ hit346 q → ¬ hit1071 q → ¬ hit1100 q → ¬ hit1260 q → ¬ hit1261 q → ¬ hit1267 q → ¬ hit1270 q → ¬ hit2501 q → ¬ hit2502 q → ¬ hit2508 q → ¬ hit2509 q → ¬ hit2512 q → ¬ hit2513 q → ¬ hit2515 q → ¬ hit2516 q → ¬ hit2517 q → ¬ hit2518 q → ¬ hit2519 q → False
+  offer184 : ¬ hit1106 q → ¬ hit2280 q → ¬ hit2281 q → ¬ hit2282 q → ¬ hit2283 q → ¬ hit2284 q → ¬ hit2285 q → ¬ hit2286 q → ¬ hit2287 q → ¬ hit2288 q → ¬ hit2289 q → ¬ hit2290 q → False
+  offer185 : ¬ hit1106 q → ¬ hit2333 q → ¬ hit2334 q → ¬ hit2335 q → ¬ hit2336 q → ¬ hit2337 q → ¬ hit2338 q → ¬ hit2339 q → ¬ hit2340 q → ¬ hit2341 q → ¬ hit2342 q → ¬ hit2343 q → False
+  offer186 : ¬ hit2357 q → ¬ hit2358 q → ¬ hit2359 q → ¬ hit2360 q → ¬ hit2361 q → ¬ hit2362 q → ¬ hit2363 q → ¬ hit2364 q → ¬ hit2365 q → ¬ hit2366 q → ¬ hit2367 q → False
+  offer187 : ¬ hit402 q → ¬ hit406 q → ¬ hit409 q → ¬ hit1117 q → ¬ hit1281 q → ¬ hit1283 q → ¬ hit2368 q → ¬ hit2369 q → ¬ hit2370 q → ¬ hit2371 q → ¬ hit2372 q → ¬ hit2373 q → ¬ hit2374 q → ¬ hit2375 q → ¬ hit2376 q → ¬ hit2377 q → False
+  offer188 : ¬ hit349 q → ¬ hit1315 q → ¬ hit1316 q → ¬ hit1318 q → ¬ hit1323 q → False
+  offer189 : ¬ hit345 q → ¬ hit434 q → ¬ hit449 q → ¬ hit1070 q → ¬ hit1141 q → ¬ hit1152 q → ¬ hit1326 q → ¬ hit1327 q → ¬ hit1328 q → ¬ hit1330 q → ¬ hit1335 q → ¬ hit2485 q → ¬ hit2489 q → ¬ hit2491 q → ¬ hit2496 q → ¬ hit2497 q → ¬ hit2498 q → ¬ hit2499 q → ¬ hit2500 q → False
+  offer190 : ¬ hit346 q → ¬ hit434 q → ¬ hit443 q → ¬ hit1071 q → ¬ hit1141 q → ¬ hit1149 q → ¬ hit1338 q → ¬ hit1339 q → ¬ hit1342 q → ¬ hit1344 q → ¬ hit1350 q → ¬ hit2469 q → ¬ hit2473 q → ¬ hit2475 q → ¬ hit2480 q → ¬ hit2481 q → ¬ hit2482 q → ¬ hit2483 q → ¬ hit2484 q → False
+  offer191 : ¬ hit346 q → ¬ hit1071 q → ¬ hit1340 q → ¬ hit1341 q → ¬ hit1347 q → ¬ hit1350 q → ¬ hit2501 q → ¬ hit2505 q → ¬ hit2508 q → ¬ hit2509 q → ¬ hit2513 q → ¬ hit2514 q → ¬ hit2515 q → ¬ hit2516 q → ¬ hit2517 q → ¬ hit2518 q → ¬ hit2519 q → False
+  offer192 : ¬ hit1087 q → ¬ hit1095 q → ¬ hit2171 q → ¬ hit2172 q → ¬ hit2173 q → ¬ hit2174 q → ¬ hit2175 q → ¬ hit2176 q → ¬ hit2177 q → ¬ hit2178 q → ¬ hit2179 q → ¬ hit2180 q → ¬ hit2181 q → False
+  offer193 : ¬ hit375 q → ¬ hit378 q → ¬ hit381 q → ¬ hit1096 q → ¬ hit1099 q → ¬ hit1102 q → ¬ hit1368 q → ¬ hit1370 q → ¬ hit2239 q → ¬ hit2240 q → ¬ hit2241 q → ¬ hit2242 q → ¬ hit2243 q → ¬ hit2244 q → ¬ hit2245 q → ¬ hit2246 q → ¬ hit2247 q → ¬ hit2248 q → False
+  offer194 : ¬ hit349 q → ¬ hit1397 q → ¬ hit1398 q → ¬ hit1400 q → ¬ hit1405 q → False
+  offer195 : ¬ hit443 q → ¬ hit449 q → ¬ hit1149 q → ¬ hit1152 q → ¬ hit1412 q → ¬ hit1413 q → ¬ hit1414 q → ¬ hit1416 q → ¬ hit1421 q → ¬ hit2552 q → ¬ hit2555 q → ¬ hit2556 q → ¬ hit2557 q → ¬ hit2558 q → False
+  offer196 : ¬ hit370 q → ¬ hit372 q → ¬ hit380 q → ¬ hit1091 q → ¬ hit1093 q → ¬ hit1101 q → ¬ hit1423 q → ¬ hit1424 q → ¬ hit1425 q → ¬ hit1431 q → ¬ hit1440 q → ¬ hit2218 q → ¬ hit2220 q → ¬ hit2222 q → ¬ hit2223 q → ¬ hit2224 q → False
+  offer197 : ¬ hit396 q → ¬ hit399 q → ¬ hit408 q → ¬ hit1111 q → ¬ hit1114 q → ¬ hit1427 q → ¬ hit1428 q → ¬ hit1429 q → ¬ hit1431 q → ¬ hit1440 q → ¬ hit2344 q → ¬ hit2346 q → ¬ hit2348 q → ¬ hit2349 q → ¬ hit2350 q → False
+  offer198 : ¬ hit434 q → ¬ hit449 q → ¬ hit1141 q → ¬ hit1152 q → ¬ hit1431 q → ¬ hit1432 q → ¬ hit1433 q → ¬ hit1435 q → ¬ hit1440 q → ¬ hit2485 q → ¬ hit2497 q → ¬ hit2498 q → ¬ hit2499 q → ¬ hit2500 q → False
+  offer199 : ¬ hit367 q → ¬ hit372 q → ¬ hit377 q → ¬ hit1088 q → ¬ hit1093 q → ¬ hit1098 q → ¬ hit1452 q → ¬ hit1453 q → ¬ hit1454 q → ¬ hit1459 q → ¬ hit1471 q → ¬ hit2193 q → ¬ hit2195 q → ¬ hit2197 q → ¬ hit2198 q → ¬ hit2199 q → False
+  offer200 : ¬ hit1087 q → ¬ hit1451 q → ¬ hit1455 q → ¬ hit1461 q → ¬ hit1471 q → ¬ hit2231 q → ¬ hit2232 q → ¬ hit2233 q → ¬ hit2234 q → ¬ hit2236 q → ¬ hit2237 q → ¬ hit2238 q → False
+  offer201 : ¬ hit434 q → ¬ hit443 q → ¬ hit1141 q → ¬ hit1149 q → ¬ hit1459 q → ¬ hit1460 q → ¬ hit1463 q → ¬ hit1465 q → ¬ hit1471 q → ¬ hit2469 q → ¬ hit2481 q → ¬ hit2482 q → ¬ hit2483 q → ¬ hit2484 q → False
+  offer202 : ¬ hit1461 q → ¬ hit1462 q → ¬ hit1468 q → ¬ hit1471 q → ¬ hit2501 q → ¬ hit2509 q → ¬ hit2513 q → ¬ hit2515 q → ¬ hit2516 q → ¬ hit2517 q → ¬ hit2518 q → ¬ hit2519 q → False
+  offer203 : ¬ hit352 q → ¬ hit354 q → ¬ hit357 q → ¬ hit369 q → ¬ hit395 q → ¬ hit1077 q → ¬ hit1079 q → ¬ hit1082 q → ¬ hit1090 q → ¬ hit1110 q → ¬ hit1491 q → ¬ hit1494 q → ¬ hit1502 q → ¬ hit1520 q → ¬ hit2109 q → ¬ hit2110 q → ¬ hit2113 q → ¬ hit2114 q → ¬ hit2116 q → ¬ hit2117 q → False
+  offer204 : ¬ hit353 q → ¬ hit354 q → ¬ hit359 q → ¬ hit371 q → ¬ hit398 q → ¬ hit1078 q → ¬ hit1079 q → ¬ hit1084 q → ¬ hit1092 q → ¬ hit1113 q → ¬ hit1491 q → ¬ hit1496 q → ¬ hit1504 q → ¬ hit1522 q → ¬ hit2118 q → ¬ hit2119 q → ¬ hit2123 q → ¬ hit2124 q → ¬ hit2127 q → ¬ hit2128 q → False
+  offer205 : ¬ hit351 q → ¬ hit373 q → ¬ hit400 q → ¬ hit1076 q → ¬ hit1094 q → ¬ hit1115 q → ¬ hit1505 q → ¬ hit1523 q → ¬ hit2129 q → ¬ hit2130 q → ¬ hit2131 q → ¬ hit2132 q → ¬ hit2133 q → ¬ hit2134 q → ¬ hit2135 q → False
+  offer206 : ¬ hit355 q → ¬ hit358 q → ¬ hit375 q → ¬ hit402 q → ¬ hit1080 q → ¬ hit1083 q → ¬ hit1096 q → ¬ hit1117 q → ¬ hit2136 q → ¬ hit2137 q → ¬ hit2138 q → ¬ hit2139 q → ¬ hit2140 q → ¬ hit2141 q → ¬ hit2142 q → False
+  offer207 : ¬ hit356 q → ¬ hit357 q → ¬ hit359 q → ¬ hit376 q → ¬ hit404 q → ¬ hit1081 q → ¬ hit1082 q → ¬ hit1084 q → ¬ hit1097 q → ¬ hit1119 q → ¬ hit1494 q → ¬ hit1496 q → ¬ hit1508 q → ¬ hit1526 q → ¬ hit2143 q → ¬ hit2144 q → ¬ hit2147 q → ¬ hit2148 q → ¬ hit2150 q → ¬ hit2151 q → False
+  offer208 : ¬ hit355 q → ¬ hit378 q → ¬ hit406 q → ¬ hit1080 q → ¬ hit1099 q → ¬ hit1509 q → ¬ hit1527 q → ¬ hit2152 q → ¬ hit2153 q → ¬ hit2154 q → ¬ hit2155 q → ¬ hit2156 q → ¬ hit2157 q → ¬ hit2158 q → False
+  offer209 : ¬ hit367 q → ¬ hit373 q → ¬ hit378 q → ¬ hit1088 q → ¬ hit1094 q → ¬ hit1099 q → ¬ hit1505 q → ¬ hit1509 q → ¬ hit2200 q → ¬ hit2201 q → ¬ hit2202 q → ¬ hit2203 q → ¬ hit2204 q → ¬ hit2205 q → ¬ hit2206 q → False
+  offer210 : ¬ hit392 q → ¬ hit396 q → ¬ hit402 q → ¬ hit1107 q → ¬ hit1111 q → ¬ hit1117 q → ¬ hit2297 q → ¬ hit2298 q → ¬ hit2300 q → ¬ hit2302 q → ¬ hit2303 q → False
+  offer211 : ¬ hit349 q → ¬ hit1106 q → ¬ hit1686 q → ¬ hit1687 q → ¬ hit1688 q → ¬ hit1690 q → ¬ hit1691 q → ¬ hit1692 q → ¬ hit1694 q → ¬ hit1695 q → ¬ hit1696 q → ¬ hit1978 q → ¬ hit1979 q → ¬ hit1989 q → ¬ hit1990 q → ¬ hit1995 q → ¬ hit1996 q → ¬ hit1998 q → ¬ hit1999 q → ¬ hit2000 q → ¬ hit2001 q → ¬ hit2002 q → False
+  offer212 : ¬ hit1704 q → ¬ hit1706 q → ¬ hit1707 q → ¬ hit1709 q → ¬ hit1710 q → ¬ hit1711 q → ¬ hit2028 q → ¬ hit2029 q → ¬ hit2030 q → ¬ hit2031 q → ¬ hit2032 q → ¬ hit2033 q → ¬ hit2034 q → ¬ hit2035 q → ¬ hit2036 q → ¬ hit2037 q → ¬ hit2038 q → ¬ hit2039 q → False
+  offer213 : ¬ hit349 q → ¬ hit1742 q → ¬ hit1743 q → ¬ hit1747 q → ¬ hit1750 q → ¬ hit1753 q → ¬ hit1754 q → ¬ hit1755 q → ¬ hit1978 q → ¬ hit1990 q → ¬ hit1991 q → ¬ hit1993 q → ¬ hit1994 q → ¬ hit1996 q → ¬ hit1997 q → ¬ hit1998 q → ¬ hit1999 q → ¬ hit2000 q → ¬ hit2001 q → ¬ hit2002 q → False
+  offer214 : ¬ hit346 q → ¬ hit1071 q → ¬ hit1100 q → ¬ hit1762 q → ¬ hit1763 q → ¬ hit1767 q → ¬ hit1770 q → ¬ hit1772 q → ¬ hit1773 q → ¬ hit1774 q → ¬ hit1775 q → ¬ hit1776 q → ¬ hit1960 q → ¬ hit1966 q → ¬ hit1969 q → ¬ hit1970 q → ¬ hit1971 q → ¬ hit1972 q → ¬ hit1973 q → ¬ hit1974 q → ¬ hit1975 q → ¬ hit1976 q → ¬ hit1977 q → False
+
+end Submission.Eleven.Thinb34231kb

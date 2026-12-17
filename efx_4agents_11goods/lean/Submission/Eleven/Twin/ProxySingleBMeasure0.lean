@@ -1,0 +1,110 @@
+import Submission.Eleven.Deals.Balance
+import Submission.Eleven.Twin.ProxySingleBAtoms
+
+open EFXSeed.Mahara.SG.Mahara Submission.FinishFunded Submission.Eleven.Deals
+
+namespace Submission.Eleven.Twin.ProxySingleB
+
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 4096
+
+open Submission.Eleven.Deals.Balance
+
+variable {q : Rates}
+
+theorem weigh_ (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,0,0,0⟩ = 0 := by
+  simp [mass]
+
+theorem weigh_d (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,1,0,0⟩ = rates 8 := by
+  simp [mass]
+
+theorem weigh_de (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,1,1,0⟩ = rates 8 + (rates 9) := by
+  simp [mass]
+
+theorem weigh_e (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,0,1,0⟩ = rates 9 := by
+  simp [mass]
+
+theorem weigh_g (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,0,0,1⟩ = rates 10 := by
+  simp [mass]
+
+theorem weigh_p (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,0,0,0,0,0,0⟩ = rates 4 := by
+  simp [mass]
+
+theorem weigh_pg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,0,0,0,0,0,1⟩ = rates 4 + (rates 10) := by
+  simp [mass]
+
+theorem weigh_q (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,0,0,0,0⟩ = rates 6 := by
+  simp [mass]
+
+theorem weigh_qz (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,1,0,0,0⟩ = rates 6 + (rates 7) := by
+  simp [mass]
+
+theorem weigh_u (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,0,0,0,0,0,0⟩ = rates 0 := by
+  simp [mass]
+
+theorem weigh_ug (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,0,0,0,0,0,1⟩ = rates 0 + (rates 10) := by
+  simp [mass]
+
+theorem weigh_uv (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,0,0,0,0,0,0,0,0⟩ = rates 0 + (rates 1) := by
+  simp [mass]
+
+theorem weigh_uvx (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,1,0,0,0,0,0,0,0,0⟩ = rates 0 + (rates 1 + (rates 2)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_ux (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,0,0,0,0,0,0,0,0⟩ = rates 0 + (rates 2) := by
+  simp [mass]
+
+theorem weigh_v (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,0,0,0,0,0,0⟩ = rates 1 := by
+  simp [mass]
+
+theorem weigh_vx (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,0,0,0,0,0,0,0,0⟩ = rates 1 + (rates 2) := by
+  simp [mass]
+
+theorem weigh_w (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,0,0,0,0,0⟩ = rates 3 := by
+  simp [mass]
+
+theorem weigh_wpy (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,1,1,0,0,0,0,0⟩ = rates 3 + (rates 4 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_wu (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,1,0,0,0,0,0,0,0⟩ = rates 3 + (rates 0) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_x (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,0,0,0,0,0,0⟩ = rates 2 := by
+  simp [mass]
+
+theorem weigh_y (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,0,0,0,0⟩ = rates 5 := by
+  simp [mass]
+
+theorem weigh_yg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,0,0,0,1⟩ = rates 5 + (rates 10) := by
+  simp [mass]
+
+theorem weigh_z (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,1,0,0,0⟩ = rates 7 := by
+  simp [mass]
+
+end Submission.Eleven.Twin.ProxySingleB

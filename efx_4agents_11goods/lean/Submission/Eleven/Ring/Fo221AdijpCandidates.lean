@@ -1,0 +1,107 @@
+import Submission.Eleven.Ring.Fo221AdijpMenu0
+import Submission.Eleven.Ring.Fo221AdijpMenu1
+import Submission.Eleven.Ring.Fo221AdijpMenu2
+import Submission.Eleven.Ring.Fo221AdijpMenu3
+import Submission.Eleven.Ring.Fo221AdijpMenu4
+import Submission.Eleven.Ring.Fo221AdijpMenu5
+import Submission.Eleven.Ring.Fo221AdijpMenu6
+import Submission.Eleven.Ring.Fo221AdijpMenu7
+import Submission.Eleven.Ring.Fo221AdijpMenu8
+import Submission.Eleven.Ring.Fo221AdijpMenu9
+import Submission.Eleven.Ring.Fo221AdijpResolution
+
+open EFXSeed.Mahara.SG.Mahara Submission.FinishFunded Submission.Eleven.Deals
+
+namespace Submission.Eleven.Ring.Fo221Adijp
+
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 4096
+
+variable {q : Rates}
+
+theorem all_miss (ctx : Setting q) : Misses q :=
+  ⟨miss0 ctx,
+    miss1 ctx,
+    miss2 ctx,
+    miss3 ctx,
+    miss4 ctx,
+    miss5 ctx,
+    miss6 ctx,
+    miss7 ctx,
+    miss8 ctx,
+    miss9 ctx,
+    miss10 ctx,
+    miss11 ctx,
+    miss12 ctx,
+    miss13 ctx,
+    miss14 ctx,
+    miss15 ctx,
+    miss16 ctx,
+    miss17 ctx,
+    miss18 ctx,
+    miss19 ctx,
+    miss20 ctx,
+    miss21 ctx,
+    miss22 ctx,
+    miss23 ctx,
+    miss24 ctx,
+    miss25 ctx,
+    miss26 ctx,
+    miss27 ctx,
+    miss28 ctx,
+    miss29 ctx,
+    miss30 ctx,
+    miss31 ctx,
+    miss32 ctx,
+    miss33 ctx,
+    miss34 ctx,
+    miss35 ctx,
+    miss36 ctx,
+    miss37 ctx,
+    miss38 ctx,
+    miss39 ctx,
+    miss40 ctx,
+    miss41 ctx,
+    miss42 ctx,
+    miss43 ctx,
+    miss44 ctx,
+    miss45 ctx,
+    miss46 ctx,
+    miss47 ctx,
+    miss48 ctx,
+    miss49 ctx,
+    miss50 ctx,
+    miss51 ctx,
+    miss52 ctx,
+    miss53 ctx,
+    miss54 ctx,
+    miss55 ctx,
+    miss56 ctx,
+    miss57 ctx,
+    miss58 ctx,
+    miss59 ctx,
+    miss60 ctx,
+    miss61 ctx,
+    miss62 ctx,
+    miss63 ctx,
+    miss64 ctx,
+    miss65 ctx,
+    miss66 ctx,
+    miss67 ctx,
+    miss68 ctx,
+    miss69 ctx,
+    miss70 ctx,
+    miss71 ctx,
+    miss72 ctx,
+    miss73 ctx,
+    miss74 ctx,
+    miss75 ctx,
+    miss76 ctx,
+    miss77 ctx,
+    miss78 ctx⟩
+
+theorem reject (ctx : Setting q) : False := impossible ⟨ctx.rows, all_miss ctx⟩
+
+#print axioms reject
+
+end Submission.Eleven.Ring.Fo221Adijp

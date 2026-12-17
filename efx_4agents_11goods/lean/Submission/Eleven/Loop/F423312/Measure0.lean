@@ -1,0 +1,630 @@
+import Submission.Eleven.Deals.Balance
+import Submission.Eleven.Loop.F423312.Atoms
+
+open EFXSeed.Mahara.SG.Mahara Submission.FinishFunded Submission.Eleven.Deals
+
+namespace Submission.Eleven.Loop.F423312
+
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 4096
+
+open Submission.Eleven.Deals.Balance
+
+variable {q : Rates}
+
+theorem weigh_ (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,0,0,0⟩ = 0 := by
+  simp [mass]
+
+theorem weigh_a (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,0,0,0,0,0,0⟩ = rates 0 := by
+  simp [mass]
+
+theorem weigh_ab (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,0,0,0,0,0,0,0,0⟩ = rates 0 + (rates 1) := by
+  simp [mass]
+
+theorem weigh_abc (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,1,0,0,0,0,0,0,0,0⟩ = rates 0 + (rates 1 + (rates 2)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abcd (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,1,1,0,0,0,0,0,0,0⟩ = rates 0 + (rates 1 + (rates 2 + (rates 3))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abcdg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,1,1,0,0,0,0,0,0,1⟩ = rates 0 + (rates 1 + (rates 2 + (rates 3 + (rates 10)))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abcf (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,1,0,0,1,0,0,0,0,0⟩ = rates 0 + (rates 1 + (rates 2 + (rates 5))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abcg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,1,0,0,0,0,0,0,0,1⟩ = rates 0 + (rates 1 + (rates 2 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abcj (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,1,0,0,0,0,0,1,0,0⟩ = rates 0 + (rates 1 + (rates 2 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abd (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,1,0,0,0,0,0,0,0⟩ = rates 0 + (rates 1 + (rates 3)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abdf (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,1,0,1,0,0,0,0,0⟩ = rates 0 + (rates 1 + (rates 3 + (rates 5))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abdg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,1,0,0,0,0,0,0,1⟩ = rates 0 + (rates 1 + (rates 3 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abf (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,0,0,1,0,0,0,0,0⟩ = rates 0 + (rates 1 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abfg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,0,0,1,0,0,0,0,1⟩ = rates 0 + (rates 1 + (rates 5 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,0,0,0,0,0,0,0,1⟩ = rates 0 + (rates 1 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_abj (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,1,0,0,0,0,0,0,1,0,0⟩ = rates 0 + (rates 1 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_acd (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,1,0,0,0,0,0,0,0⟩ = rates 0 + (rates 2 + (rates 3)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_acdg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,1,0,0,0,0,0,0,1⟩ = rates 0 + (rates 2 + (rates 3 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_acf (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,0,0,1,0,0,0,0,0⟩ = rates 0 + (rates 2 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_acfg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,0,0,1,0,0,0,0,1⟩ = rates 0 + (rates 2 + (rates 5 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_acfj (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,0,0,1,0,0,1,0,0⟩ = rates 0 + (rates 2 + (rates 5 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_acg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,0,0,0,0,0,0,0,1⟩ = rates 0 + (rates 2 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_acj (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,1,0,0,0,0,0,1,0,0⟩ = rates 0 + (rates 2 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_ad (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,1,0,0,0,0,0,0,0⟩ = rates 0 + (rates 3) := by
+  simp [mass]
+
+theorem weigh_adf (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,1,0,1,0,0,0,0,0⟩ = rates 0 + (rates 3 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_adg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,1,0,0,0,0,0,0,1⟩ = rates 0 + (rates 3 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_adj (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,1,0,0,0,0,1,0,0⟩ = rates 0 + (rates 3 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_ae (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,1,0,0,0,0,0,0⟩ = rates 0 + (rates 4) := by
+  simp [mass]
+
+theorem weigh_aef (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,1,1,0,0,0,0,0⟩ = rates 0 + (rates 4 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_af (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,1,0,0,0,0,0⟩ = rates 0 + (rates 5) := by
+  simp [mass]
+
+theorem weigh_afg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,1,0,0,0,0,1⟩ = rates 0 + (rates 5 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_afj (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,1,0,0,1,0,0⟩ = rates 0 + (rates 5 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_afjg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,1,0,0,1,0,1⟩ = rates 0 + (rates 5 + (rates 8 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_aj (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,0,0,0,1,0,0⟩ = rates 0 + (rates 8) := by
+  simp [mass]
+
+theorem weigh_ajg (rates : Fin 11 → ℝ) :
+    mass rates ⟨1,0,0,0,0,0,0,0,1,0,1⟩ = rates 0 + (rates 8 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_b (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,0,0,0,0,0,0⟩ = rates 1 := by
+  simp [mass]
+
+theorem weigh_bcd (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,1,0,0,0,0,0,0,0⟩ = rates 1 + (rates 2 + (rates 3)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bcdf (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,1,0,1,0,0,0,0,0⟩ = rates 1 + (rates 2 + (rates 3 + (rates 5))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bcdg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,1,0,0,0,0,0,0,1⟩ = rates 1 + (rates 2 + (rates 3 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bcdi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,1,0,0,0,1,0,0,0⟩ = rates 1 + (rates 2 + (rates 3 + (rates 7))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bcf (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,0,0,1,0,0,0,0,0⟩ = rates 1 + (rates 2 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bcg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,0,0,0,0,0,0,0,1⟩ = rates 1 + (rates 2 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bci (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,0,0,0,0,1,0,0,0⟩ = rates 1 + (rates 2 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bcj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,1,0,0,0,0,0,1,0,0⟩ = rates 1 + (rates 2 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bdf (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,1,0,1,0,0,0,0,0⟩ = rates 1 + (rates 3 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bdg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,1,0,0,0,0,0,0,1⟩ = rates 1 + (rates 3 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bdh (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,1,0,0,1,0,0,0,0⟩ = rates 1 + (rates 3 + (rates 6)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bdhg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,1,0,0,1,0,0,0,1⟩ = rates 1 + (rates 3 + (rates 6 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bdi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,1,0,0,0,1,0,0,0⟩ = rates 1 + (rates 3 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_be (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,1,0,0,0,0,0,0⟩ = rates 1 + (rates 4) := by
+  simp [mass]
+
+theorem weigh_bef (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,1,1,0,0,0,0,0⟩ = rates 1 + (rates 4 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bf (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,1,0,0,0,0,0⟩ = rates 1 + (rates 5) := by
+  simp [mass]
+
+theorem weigh_bfg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,1,0,0,0,0,1⟩ = rates 1 + (rates 5 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bfh (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,1,1,0,0,0,0⟩ = rates 1 + (rates 5 + (rates 6)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bfhj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,1,1,0,1,0,0⟩ = rates 1 + (rates 5 + (rates 6 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bfj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,1,0,0,1,0,0⟩ = rates 1 + (rates 5 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bhg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,0,1,0,0,0,1⟩ = rates 1 + (rates 6 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bhi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,0,1,1,0,0,0⟩ = rates 1 + (rates 6 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bhij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,0,1,1,1,0,0⟩ = rates 1 + (rates 6 + (rates 7 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bhj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,0,1,0,1,0,0⟩ = rates 1 + (rates 6 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_bij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,1,0,0,0,0,0,1,1,0,0⟩ = rates 1 + (rates 7 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_c (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,0,0,0,0,0,0⟩ = rates 2 := by
+  simp [mass]
+
+theorem weigh_cdf (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,1,0,1,0,0,0,0,0⟩ = rates 2 + (rates 3 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_cdg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,1,0,0,0,0,0,0,1⟩ = rates 2 + (rates 3 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_cdi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,1,0,0,0,1,0,0,0⟩ = rates 2 + (rates 3 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_ce (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,1,0,0,0,0,0,0⟩ = rates 2 + (rates 4) := by
+  simp [mass]
+
+theorem weigh_cef (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,1,1,0,0,0,0,0⟩ = rates 2 + (rates 4 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_cf (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,1,0,0,0,0,0⟩ = rates 2 + (rates 5) := by
+  simp [mass]
+
+theorem weigh_cfg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,1,0,0,0,0,1⟩ = rates 2 + (rates 5 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_cfj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,1,0,0,1,0,0⟩ = rates 2 + (rates 5 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_chi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,0,1,1,0,0,0⟩ = rates 2 + (rates 6 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_chij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,0,1,1,1,0,0⟩ = rates 2 + (rates 6 + (rates 7 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_chj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,0,1,0,1,0,0⟩ = rates 2 + (rates 6 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_cij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,1,0,0,0,0,1,1,0,0⟩ = rates 2 + (rates 7 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_d (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,0,0,0,0,0⟩ = rates 3 := by
+  simp [mass]
+
+theorem weigh_de (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,1,0,0,0,0,0,0⟩ = rates 3 + (rates 4) := by
+  simp [mass]
+
+theorem weigh_def (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,1,1,0,0,0,0,0⟩ = rates 3 + (rates 4 + (rates 5)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dej (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,1,0,0,0,1,0,0⟩ = rates 3 + (rates 4 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_df (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,1,0,0,0,0,0⟩ = rates 3 + (rates 5) := by
+  simp [mass]
+
+theorem weigh_dfh (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,1,1,0,0,0,0⟩ = rates 3 + (rates 5 + (rates 6)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dfhi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,1,1,1,0,0,0⟩ = rates 3 + (rates 5 + (rates 6 + (rates 7))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dfhj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,1,1,0,1,0,0⟩ = rates 3 + (rates 5 + (rates 6 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dfi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,1,0,1,0,0,0⟩ = rates 3 + (rates 5 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dfij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,1,0,1,1,0,0⟩ = rates 3 + (rates 5 + (rates 7 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dfj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,1,0,0,1,0,0⟩ = rates 3 + (rates 5 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dh (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,1,0,0,0,0⟩ = rates 3 + (rates 6) := by
+  simp [mass]
+
+theorem weigh_dhg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,1,0,0,0,1⟩ = rates 3 + (rates 6 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dhi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,1,1,0,0,0⟩ = rates 3 + (rates 6 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dhij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,1,1,1,0,0⟩ = rates 3 + (rates 6 + (rates 7 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dhj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,1,0,1,0,0⟩ = rates 3 + (rates 6 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_di (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,0,1,0,0,0⟩ = rates 3 + (rates 7) := by
+  simp [mass]
+
+theorem weigh_dij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,0,1,1,0,0⟩ = rates 3 + (rates 7 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_dj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,1,0,0,0,0,1,0,0⟩ = rates 3 + (rates 8) := by
+  simp [mass]
+
+theorem weigh_e (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,0,0,0,0,0,0⟩ = rates 4 := by
+  simp [mass]
+
+theorem weigh_ef (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,1,0,0,0,0,0⟩ = rates 4 + (rates 5) := by
+  simp [mass]
+
+theorem weigh_efg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,1,0,0,0,0,1⟩ = rates 4 + (rates 5 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_efj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,1,0,0,1,0,0⟩ = rates 4 + (rates 5 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_eg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,0,0,0,0,0,1⟩ = rates 4 + (rates 10) := by
+  simp [mass]
+
+theorem weigh_eh (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,0,1,0,0,0,0⟩ = rates 4 + (rates 6) := by
+  simp [mass]
+
+theorem weigh_ei (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,0,0,1,0,0,0⟩ = rates 4 + (rates 7) := by
+  simp [mass]
+
+theorem weigh_ej (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,1,0,0,0,1,0,0⟩ = rates 4 + (rates 8) := by
+  simp [mass]
+
+theorem weigh_f (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,0,0,0,0⟩ = rates 5 := by
+  simp [mass]
+
+theorem weigh_fg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,0,0,0,1⟩ = rates 5 + (rates 10) := by
+  simp [mass]
+
+theorem weigh_fh (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,1,0,0,0,0⟩ = rates 5 + (rates 6) := by
+  simp [mass]
+
+theorem weigh_fhg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,1,0,0,0,1⟩ = rates 5 + (rates 6 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fhi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,1,1,0,0,0⟩ = rates 5 + (rates 6 + (rates 7)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fhig (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,1,1,0,0,1⟩ = rates 5 + (rates 6 + (rates 7 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fhij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,1,1,1,0,0⟩ = rates 5 + (rates 6 + (rates 7 + (rates 8))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fhj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,1,0,1,0,0⟩ = rates 5 + (rates 6 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fhjg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,1,0,1,0,1⟩ = rates 5 + (rates 6 + (rates 8 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,1,0,0,0⟩ = rates 5 + (rates 7) := by
+  simp [mass]
+
+theorem weigh_fig (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,1,0,0,1⟩ = rates 5 + (rates 7 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,1,1,0,0⟩ = rates 5 + (rates 7 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fijg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,1,1,0,1⟩ = rates 5 + (rates 7 + (rates 8 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_fj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,0,1,0,0⟩ = rates 5 + (rates 8) := by
+  simp [mass]
+
+theorem weigh_fjg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,1,0,0,1,0,1⟩ = rates 5 + (rates 8 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_g (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,0,0,1⟩ = rates 10 := by
+  simp [mass]
+
+theorem weigh_h (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,0,0,0,0⟩ = rates 6 := by
+  simp [mass]
+
+theorem weigh_hg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,0,0,0,1⟩ = rates 6 + (rates 10) := by
+  simp [mass]
+
+theorem weigh_hi (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,1,0,0,0⟩ = rates 6 + (rates 7) := by
+  simp [mass]
+
+theorem weigh_hig (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,1,0,0,1⟩ = rates 6 + (rates 7 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_hij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,1,1,0,0⟩ = rates 6 + (rates 7 + (rates 8)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_hijg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,1,1,0,1⟩ = rates 6 + (rates 7 + (rates 8 + (rates 10))) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_hj (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,0,1,0,0⟩ = rates 6 + (rates 8) := by
+  simp [mass]
+
+theorem weigh_hjg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,1,0,1,0,1⟩ = rates 6 + (rates 8 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_i (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,1,0,0,0⟩ = rates 7 := by
+  simp [mass]
+
+theorem weigh_ig (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,1,0,0,1⟩ = rates 7 + (rates 10) := by
+  simp [mass]
+
+theorem weigh_ij (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,1,1,0,0⟩ = rates 7 + (rates 8) := by
+  simp [mass]
+
+theorem weigh_ijg (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,1,1,0,1⟩ = rates 7 + (rates 8 + (rates 10)) := by
+  simp [mass]
+  ac_rfl
+
+theorem weigh_j (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,1,0,0⟩ = rates 8 := by
+  simp [mass]
+
+theorem weigh_t (rates : Fin 11 → ℝ) :
+    mass rates ⟨0,0,0,0,0,0,0,0,0,1,0⟩ = rates 9 := by
+  simp [mass]
+
+end Submission.Eleven.Loop.F423312

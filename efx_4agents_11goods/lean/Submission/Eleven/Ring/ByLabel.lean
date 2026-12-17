@@ -1,0 +1,130 @@
+import Submission.Eleven.Ring.Tails
+
+open EFXSeed.Mahara.SG.Mahara EFXSeed.BCFF Submission.A9 Submission.A9.AnySize
+open Submission.Induction Submission.FinishThree Submission.FinishThree.Closing
+open Submission.A9.AnySize.TS52
+
+namespace Submission.Eleven.Ring
+
+variable {Goods : Type*} [DecidableEq Goods] {items : Finset Goods}
+    {weight : Fin 4 → Goods → ℝ} {bundles : Fin 4 → Finset Goods}
+    {low keeper left right winner source : Fin 4} {top gift : Goods}
+    {front middle rear packet : Finset Goods}
+
+open Submission.Eleven.Deals
+
+def Ordered {offers : Deal} (frame : Ledger offers items weight bundles gift) : Prop :=
+  (val frame.amounts 2 {5} ≤ val frame.amounts 2 {4}) ∧
+  (Demands frame 0 {3,7} ∨
+    ((∀ test ⊆ ({3,7,8} : Finset (Fin 11)), test.card ≤ 2 →
+       val frame.amounts 0 test ≤ val frame.amounts 0 (bodies 0)) ∧
+      val frame.amounts 1 {8} ≤ val frame.amounts 1 {7} ∧
+      (Demands frame 1 {3,7} ∨ Demands frame 1 {7,8})))
+
+theorem by_label (size : items.card = 11)
+    (first : (bundles low).card = 3) (second : (bundles left).card = 3)
+    (third : (bundles right).card = 3)
+    (ctx : Cycle items weight bundles low keeper left right top gift front middle rear)
+    (early : Quote weight bundles gift low left front)
+    (next : Quote weight bundles gift left right middle)
+    (last : Quote weight bundles gift right keeper rear)
+    (single : front.card = 1) (one : middle.card = 1) (finalOne : rear.card = 1) :
+    ∃ frame : Ledger bids111 items weight bundles gift, Ordered frame := by
+  have active := challenge111 ctx single
+  obtain ⟨root,middleEq⟩ := Finset.card_eq_one.mp one
+  obtain ⟨extra,finalPiece,lastRest,direction⟩ := choose_tail ctx active third finalOne root middleEq
+  obtain ⟨head,frontEq⟩ := Finset.card_eq_one.mp single
+  obtain ⟨other,small,_,rest⟩ := Finset.card_eq_two.mp
+    (show (bundles low \ front).card = 2 by rw [Finset.card_sdiff_of_subset early.bid.proper.1,first,single])
+  have packA := (Finset.union_sdiff_of_subset early.bid.proper.1).symm
+  rw [rest,frontEq,Finset.singleton_union] at packA
+  obtain ⟨piece,lastPiece,pieces,order⟩ :
+      ∃ piece lastPiece, bundles left \ middle = {piece,lastPiece} ∧
+        weight right lastPiece ≤ weight right piece := by
+    obtain ⟨earlyPart,latePart,_,inside⟩ := Finset.card_eq_two.mp
+      (show (bundles left \ middle).card = 2 by
+        rw [Finset.card_sdiff_of_subset next.bid.proper.1,second,one])
+    rcases le_total (weight right latePart) (weight right earlyPart) with earlier | later
+    · exact ⟨_,_,inside,earlier⟩
+    exact ⟨_,_,inside.trans (Finset.pair_comm _ _),later⟩
+  have packB := (Finset.union_sdiff_of_subset next.bid.proper.1).symm
+  rw [pieces,middleEq,Finset.singleton_union] at packB
+  obtain ⟨tip,rearEq⟩ := Finset.card_eq_one.mp finalOne
+  have packC := (Finset.union_sdiff_of_subset last.bid.proper.1).symm
+  rw [lastRest,rearEq,Finset.singleton_union] at packC
+  let tag : Fin 11 → Goods :=
+    ![head,other,small,root,piece,lastPiece,tip,extra,finalPiece,top,gift]
+  obtain ⟨frame,lowEq,leftEq,rightEq,_,tagEq⟩ :=
+    Ledger.construct (offers := bids111) size ctx early next last tag rfl rfl
+      (by change ({0,1,2} : Finset (Fin 11)).image tag = _
+          rw [Finset.image_insert,Finset.image_insert,Finset.image_singleton]
+          exact packA.symm)
+      (by change ({3,4,5} : Finset (Fin 11)).image tag = _
+          rw [Finset.image_insert,Finset.image_insert,Finset.image_singleton]
+          exact packB.symm)
+      (by change ({6,7,8} : Finset (Fin 11)).image tag = _
+          rw [Finset.image_insert,Finset.image_insert,Finset.image_singleton]
+          exact packC.symm)
+      (by change ({0} : Finset (Fin 11)).image tag = _
+          rw [Finset.image_singleton]
+          exact frontEq.symm)
+      (by change ({3} : Finset (Fin 11)).image tag = _
+          rw [Finset.image_singleton]
+          exact middleEq.symm)
+      (by change ({6} : Finset (Fin 11)).image tag = _
+          rw [Finset.image_singleton]
+          exact rearEq.symm)
+  have eastImg : ({3,7,8} : Finset (Fin 11)).image frame.tag = East bundles right middle rear := by
+    rw [tagEq,Finset.image_insert,Finset.image_insert,Finset.image_singleton,East,Join,
+      middleEq,lastRest,Finset.singleton_union]
+    rfl
+  have firstImg : ({3,7} : Finset (Fin 11)).image frame.tag = {root,extra} := by
+    rw [tagEq,Finset.image_insert,Finset.image_singleton]; rfl
+  have secondImg : ({7,8} : Finset (Fin 11)).image frame.tag = {extra,finalPiece} := by
+    rw [tagEq,Finset.image_insert,Finset.image_singleton]; rfl
+  have rearImg : (bids111 2).image frame.tag = rear := by
+    rw [tagEq]
+    change ({6} : Finset (Fin 11)).image tag = _
+    rw [Finset.image_singleton]
+    exact rearEq.symm
+  have sub (group : Finset (Fin 11)) (mem : group ⊆ ({3,7,8} : Finset (Fin 11))) :
+      group.image frame.tag ⊆ East bundles right middle rear := by
+    rw [← eastImg]
+    exact Finset.image_mono _ mem
+  have cost (group : Finset (Fin 11)) (mem : group ⊆ ({3,7,8} : Finset (Fin 11))) (few : group.card ≤ 2) :
+      val frame.amounts 2 group ≤ val frame.amounts 2 (bodies 2) := by
+    rw [frame.originalValue,frame.value,rightEq]
+    exact active.quiet _ (sub group mem) (Finset.card_image_le.trans few)
+  refine ⟨frame,?_,?_⟩
+  · rw [frame.value,frame.value,tagEq,rightEq,Finset.image_singleton,Finset.image_singleton,
+      val_singleton,val_singleton]
+    exact order
+  rcases direction with earlyGain | ⟨sort,noLow,mix | restGain⟩
+  · left
+    refine ⟨cost _ (by decide) (by decide),?_⟩
+    rw [ite_eq_left rfl,frame.originalValue,frame.value,firstImg,lowEq]
+    exact le_of_lt earlyGain
+  · right
+    refine ⟨?_,?_,.inl ⟨cost _ (by decide) (by decide),?_⟩⟩
+    · intro test inside few
+      rw [frame.originalValue,frame.value,lowEq]
+      exact noLow _ (sub test inside) (Finset.card_image_le.trans few)
+    · rw [frame.value,frame.value,tagEq,leftEq,Finset.image_singleton,Finset.image_singleton,
+        val_singleton,val_singleton]
+      exact sort
+    rw [ite_eq_right (by decide),frame.valueGift,rearImg,frame.value,firstImg,leftEq]
+    exact max_le_iff.mp mix.le
+  right
+  refine ⟨?_,?_,.inr ⟨cost _ (by decide) (by decide),?_⟩⟩
+  · intro test inside few
+    rw [frame.originalValue,frame.value,lowEq]
+    exact noLow _ (sub test inside) (Finset.card_image_le.trans few)
+  · rw [frame.value,frame.value,tagEq,leftEq,Finset.image_singleton,Finset.image_singleton,
+      val_singleton,val_singleton]
+    exact sort
+  rw [ite_eq_right (by decide),frame.valueGift,rearImg,frame.value,secondImg,leftEq]
+  exact max_le_iff.mp restGain.le
+
+#print axioms by_label
+
+end Submission.Eleven.Ring
