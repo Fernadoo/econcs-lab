@@ -77,7 +77,7 @@ Run `python3 audit.py` from this directory to recount the 2,155,898 lines of rea
 
 ## Paper
 
-The [paper](../papers/efx4x10/main.pdf) is an anonymous EC-format draft. Appendix C maps the proof to the Lean modules in this directory. The historical archive digest there identifies the original verification snapshot. Use the checked-in Lean sources for replay.
+The [paper](../papers/efx4x10/main.pdf) is an EC-format manuscript by Fengming Zhu. Appendix C maps the proof to the Lean modules in this directory. The historical archive digest there identifies the original verification snapshot. Use the checked-in Lean sources for replay.
 
 ## Source provenance
 
